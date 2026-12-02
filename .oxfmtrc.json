@@ -1,10 +1,7 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "singleQuote": true,
-  "sortTailwindcss": {
-    "preserveDuplicates": true,
-    "preserveWhitespace": true
-  },
+  "sortTailwindcss": true,
   "sortImports": {
     "newlinesBetween": false
   },

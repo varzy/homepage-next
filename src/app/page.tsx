@@ -44,14 +44,14 @@ export default function Home() {
       <div className="flex items-end text-5xl font-bold">
         <h1 className="italic">贼歪</h1>
       </div>
-      <h2 className="mt-3">🧑‍💻Developer. 📝Blogger. ⚪Minimalist.</h2>
+      <h2 className="mt-3">Developer. Blogger. Minimalist.</h2>
 
       {/* Links */}
       <nav aria-label="首页菜单">
         <ul className="mt-12 space-y-2.5">
           {links.map((link, index) => (
             <li key={index}>
-              <span>/&nbsp;</span>
+              {/* <span>/&nbsp;</span> */}
               <Link
                 href={link.href}
                 target={link.target}

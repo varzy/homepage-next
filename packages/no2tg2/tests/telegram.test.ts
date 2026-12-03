@@ -3,9 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { createTelegramProxyAgent, sendToChannel } from '../src/telegram.js';
 import type { TelegramApi } from '../src/telegram.js';
 
-vi.mock('../src/config.ts', () => ({
-  config: { telegram: { chatId: 'test-channel' } },
-}));
+vi.mock('../src/config.ts', () => ({ config: { telegram: { chatId: 'test-channel' } } }));
 
 vi.mock('@zy/image-compression', () => ({
   compressImage: vi.fn(async (buffer: Buffer) => ({

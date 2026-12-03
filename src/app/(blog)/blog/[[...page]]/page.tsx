@@ -7,10 +7,7 @@ import { getAllPosts } from '@/app/_lib/post-loader';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: '文章',
-  icons: getEmojiFavicon('✏️'),
-};
+export const metadata: Metadata = { title: '文章', icons: getEmojiFavicon('✏️') };
 
 export async function generateStaticParams() {
   const allPosts = await getAllPosts();

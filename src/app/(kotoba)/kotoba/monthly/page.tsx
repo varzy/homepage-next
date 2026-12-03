@@ -5,10 +5,7 @@ import { getAllKotobaMonths } from '@/app/_lib/kotoba-loader';
 import { formatYearMonth } from '@/utils/date';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: '月刊',
-  icons: getEmojiFavicon('📅'),
-};
+export const metadata: Metadata = { title: '月刊', icons: getEmojiFavicon('📅') };
 
 export default async function KotobaMonthlyPage() {
   const months = await getAllKotobaMonths();

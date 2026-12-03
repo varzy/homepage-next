@@ -22,11 +22,7 @@ export async function generateMetadata({ params }: PageProps) {
   const post = await getPostBySlug(slug);
   if (!post) return {};
 
-  return {
-    title: post.title,
-    description: post.summary,
-    icons: getEmojiFavicon(post.icon),
-  };
+  return { title: post.title, description: post.summary, icons: getEmojiFavicon(post.icon) };
 }
 
 export async function generateStaticParams() {

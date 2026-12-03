@@ -1,11 +1,7 @@
 import Link from 'next/link';
 import { SITE_CONFIG } from '@/site.config';
 
-export type FooterLink = {
-  label: string;
-  href: string;
-  target?: '_self' | '_blank';
-};
+export type FooterLink = { label: string; href: string; target?: '_self' | '_blank' };
 
 export default function SiteFooter({ links = [] }: { links?: FooterLink[] }) {
   const footerLinks = [...links];

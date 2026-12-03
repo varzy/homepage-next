@@ -11,10 +11,7 @@ export const config = {
     token: requireEnv('NOTION_API_SECRET'),
     dataSourceId: requireEnv('NOTION_KOTOBA_DATABASE_ID'),
   },
-  telegram: {
-    botToken: requireEnv('TELEGRAM_BOT_TOKEN'),
-    chatId: requireEnv('TELEGRAM_CHAT_ID'),
-  },
+  telegram: { botToken: requireEnv('TELEGRAM_BOT_TOKEN'), chatId: requireEnv('TELEGRAM_CHAT_ID') },
   r2: {
     accountId: requireEnv('R2_ACCOUNT_ID'),
     accessKeyId: requireEnv('R2_ACCESS_KEY_ID'),

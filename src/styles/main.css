@@ -41,7 +41,7 @@
     color: var(--color-ink);
   }
   a {
-    @apply cursor-pointer underline-offset-4;
+    @apply cursor-pointer decoration-1 underline-offset-4;
   }
 }
 
@@ -60,7 +60,7 @@
 }
 
 @utility g-with-prose {
-  @apply prose dark:prose-invert prose-code:before:content-none prose-code:after:content-none prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-img:block max-w-none text-base leading-loose wrap-break-word;
+  @apply prose dark:prose-invert prose-h1:font-semibold prose-h2:font-semibold prose-code:before:content-none prose-code:after:content-none prose-a:underline-offset-4 prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-img:block max-w-none text-base leading-loose wrap-break-word;
 }
 
 @utility g-plain-button {

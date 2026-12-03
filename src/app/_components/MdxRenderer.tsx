@@ -64,12 +64,7 @@ export default function MdxRenderer({ source, withProse = true }: MdxRendererPro
   const inner = (
     <MDXRemote
       source={source}
-      components={{
-        code: SmartCode,
-        pre: CustomPre,
-        a: CustomLink,
-        img: LightboxImage,
-      }}
+      components={{ code: SmartCode, pre: CustomPre, a: CustomLink, img: LightboxImage }}
     />
   );
 

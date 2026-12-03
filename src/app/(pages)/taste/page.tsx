@@ -5,10 +5,7 @@ import { getAllTasteItemsWithContent, groupTasteByCategory } from '@/app/_lib/ta
 import { getEmojiFavicon } from '@/utils/favicon';
 import TasteGallery, { type TasteCategory } from './_components/TasteGallery';
 
-export const metadata: Metadata = {
-  title: '书影音',
-  icons: getEmojiFavicon('🎬'),
-};
+export const metadata: Metadata = { title: '书影音', icons: getEmojiFavicon('🎬') };
 
 const CATEGORIES: TasteCategory[] = [
   { name: '书', aspect: 2 / 3 },

@@ -1,10 +1,6 @@
 import Link from 'next/link';
 
-export type HeaderLink = {
-  label: string;
-  href: string;
-  target?: '_self' | '_blank';
-};
+export type HeaderLink = { label: string; href: string; target?: '_self' | '_blank' };
 
 export default function SiteHeader({ links = [] }: { links?: HeaderLink[] }) {
   return (

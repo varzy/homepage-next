@@ -19,10 +19,7 @@ export async function generateMetadata({
   params: Promise<{ tag: string }>;
 }): Promise<Metadata> {
   const { tag } = await params;
-  return {
-    title: `#${safeDecodeTag(tag)}`,
-    icons: getEmojiFavicon('🎟️'),
-  };
+  return { title: `#${safeDecodeTag(tag)}`, icons: getEmojiFavicon('🎟️') };
 }
 
 export default async function Tag({

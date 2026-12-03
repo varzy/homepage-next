@@ -62,7 +62,7 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "@types/rss": "^0.0.32",
     "@vitest/coverage-v8": "^5.1.0",
-    "oxfmt": "^0.78.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.93.0",
     "postcss": "^8.5.32",
     "raw-loader": "^4.0.2",

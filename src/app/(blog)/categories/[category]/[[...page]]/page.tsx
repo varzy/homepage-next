@@ -19,10 +19,7 @@ export async function generateMetadata({
   const { category } = await params;
   if (!isCategoryKey(category)) return {};
   const categoryCtx = SITE_CONFIG.categories[category];
-  return {
-    title: categoryCtx.alias,
-    icons: getEmojiFavicon(categoryCtx.favicon),
-  };
+  return { title: categoryCtx.alias, icons: getEmojiFavicon(categoryCtx.favicon) };
 }
 
 export async function generateStaticParams() {

@@ -1,9 +1,6 @@
 const IMAGE_REGEX = /!\[([^\]]*)\]\(([^)]+)\)/g;
 
-export function extractImagesFromMdx(content: string): {
-  images: string[];
-  cleanContent: string;
-} {
+export function extractImagesFromMdx(content: string): { images: string[]; cleanContent: string } {
   const images: string[] = [];
 
   const withoutImages = content.replace(IMAGE_REGEX, (_, _alt, url: string) => {

@@ -8,10 +8,7 @@ import { getEmojiFavicon } from '@/utils/favicon';
 import BlogSection from '../_components/BlogSection';
 import PostItemArchive from '../_components/PostItemArchive';
 
-export const metadata: Metadata = {
-  title: '栏目',
-  icons: getEmojiFavicon('📰'),
-};
+export const metadata: Metadata = { title: '栏目', icons: getEmojiFavicon('📰') };
 
 export default async function ColumnsPage() {
   const allPosts = await getAllPosts();
@@ -20,11 +17,7 @@ export default async function ColumnsPage() {
   const categoriesConfig = SITE_CONFIG.categories;
   const categoryLinks = Object.keys(categoriesConfig).map((key) => {
     const category = categoriesConfig[key as keyof typeof categoriesConfig];
-    return {
-      label: category.alias,
-      href: `/categories/${key}`,
-      desc: category.description,
-    };
+    return { label: category.alias, href: `/categories/${key}`, desc: category.description };
   });
 
   const tagsWithPostsCount = tags.map((tag) => {
@@ -42,7 +35,7 @@ export default async function ColumnsPage() {
       <BlogSection title="Categories">
         {categoryLinks.map((category, index) => (
           <div className="mt-5" key={index}>
-            <h3 className="text-base font-bold">
+            <h3 className="text-base font-semibold">
               「
               <Link className="hover:underline" href={category.href}>
                 {category.label}

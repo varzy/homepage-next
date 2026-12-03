@@ -73,10 +73,7 @@ class NotionDatabaseFetcher<T extends SyncMetadata> {
   ) {
     this.notion = new Client({ auth: token });
     this.markdown = new NotionToMarkdown({ notionClient: this.notion });
-    this.images = new NotionImageProcessor({
-      notion: this.notion,
-      label: config.collection,
-    });
+    this.images = new NotionImageProcessor({ notion: this.notion, label: config.collection });
     this.outputDir = path.join(process.cwd(), 'content', config.collection);
   }
 

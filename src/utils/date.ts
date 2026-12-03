@@ -21,10 +21,7 @@ export function getYearMonth(dateStr: string): { year: string; month: string } |
   const date = dayjs(dateStr).tz('Asia/Shanghai');
   if (!date.isValid()) return null;
 
-  return {
-    year: String(date.year()),
-    month: String(date.month() + 1).padStart(2, '0'),
-  };
+  return { year: String(date.year()), month: String(date.month() + 1).padStart(2, '0') };
 }
 
 export function formatYearMonth(

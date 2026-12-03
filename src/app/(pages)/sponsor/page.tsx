@@ -3,10 +3,7 @@ import LightboxImage from '@/app/_components/LightboxImage';
 import Prose from '@/app/_components/Prose';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: `Buy me a Coffee`,
-  icons: getEmojiFavicon('☕️'),
-};
+export const metadata: Metadata = { title: `Buy me a Coffee`, icons: getEmojiFavicon('☕️') };
 
 export default async function Sponsor() {
   return (

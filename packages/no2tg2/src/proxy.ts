@@ -22,9 +22,7 @@ export function createNodeProxyAgent(env: NodeJS.ProcessEnv = process.env): Agen
     return null;
   }
 
-  return new NodeProxyAgent({
-    getProxyForUrl: () => proxyUrl,
-  });
+  return new NodeProxyAgent({ getProxyForUrl: () => proxyUrl });
 }
 
 function getProxyDispatcher(proxyUrl: string): UndiciProxyAgent {

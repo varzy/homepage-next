@@ -28,7 +28,7 @@ export default function Comments() {
 
   return (
     <section className="mt-14">
-      <div className="font-extrabold" aria-label="评论">
+      <div className="font-bold" aria-label="评论">
         {!isShowComments && (
           <button
             type="button"

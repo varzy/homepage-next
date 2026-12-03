@@ -56,11 +56,7 @@ export default function ImageSet({ src, sizes, className, ...rest }: ImageSetPro
   const finalSizes = sizes ?? DEFAULT_SIZES;
   // 非 CDN 图只返回原始 src（不附带 srcset/sizes）
   const imgProps = isCdnImage(src)
-    ? {
-        src: transformImageUrl(src, 1024),
-        srcSet: buildImageSrcset(src),
-        sizes: finalSizes,
-      }
+    ? { src: transformImageUrl(src, 1024), srcSet: buildImageSrcset(src), sizes: finalSizes }
     : { src };
 
   // 加载完成前通过 g-img-loading 显示 shimmer 占位；解码完成后图片像素自然覆盖占位背景

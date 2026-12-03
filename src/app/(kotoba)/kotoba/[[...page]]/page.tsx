@@ -8,10 +8,7 @@ import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
 import KotobaContainer from '../../_components/KotobaContainer';
 
-export const metadata: Metadata = {
-  title: '贼歪说',
-  icons: getEmojiFavicon('🍃'),
-};
+export const metadata: Metadata = { title: '贼歪说', icons: getEmojiFavicon('🍃') };
 
 export async function generateStaticParams() {
   const posts = await getAllKotobaPosts();
@@ -33,16 +30,16 @@ export default async function KotobaPage({ params }: { params: Promise<{ page?: 
         title="贼歪说"
         after={
           <div>
-            我的日常碎片和随口说说。Telegram 频道「
+            我的日常碎片和随口说说。
             <Link
               href="https://t.me/aboutzy"
               target="_blank"
               rel="noopener noreferrer"
               className="underline"
             >
-              贼歪说
-            </Link>
-            」会在第一时间更新，欢迎订阅。
+              Telegram
+            </Link>{' '}
+            频道会在第一时间更新，欢迎订阅。
           </div>
         }
       />

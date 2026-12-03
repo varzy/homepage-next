@@ -4,10 +4,7 @@ import PageHero from '@/app/_components/PageHero';
 import { getAllKotobaPosts, getAllKotobaTags } from '@/app/_lib/kotoba-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: '标签',
-  icons: getEmojiFavicon('🏷️'),
-};
+export const metadata: Metadata = { title: '标签', icons: getEmojiFavicon('🏷️') };
 
 export default async function KotobaTagsPage() {
   const [allPosts, tags] = await Promise.all([getAllKotobaPosts(), getAllKotobaTags()]);

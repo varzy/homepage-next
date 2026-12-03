@@ -136,26 +136,11 @@ export async function queryReadyPage(): Promise<NotionPage | null> {
       data_source_id: dataSourceId,
       filter: {
         and: [
-          {
-            property: 'status',
-            select: {
-              equals: 'Ready',
-            },
-          },
-          {
-            property: 'title',
-            title: {
-              is_not_empty: true,
-            },
-          },
+          { property: 'status', select: { equals: 'Ready' } },
+          { property: 'title', title: { is_not_empty: true } },
         ],
       },
-      sorts: [
-        {
-          property: 'created_time',
-          direction: 'ascending',
-        },
-      ],
+      sorts: [{ property: 'created_time', direction: 'ascending' }],
       page_size: 1,
     });
   } catch (error: unknown) {
@@ -227,10 +212,7 @@ export async function getPageContent(pageId: string): Promise<PageContent> {
     nextCursor = response.has_more ? (response.next_cursor ?? undefined) : undefined;
   } while (nextCursor);
 
-  return {
-    paragraphs,
-    imageUrls,
-  };
+  return { paragraphs, imageUrls };
 }
 
 function getTodayInUTC8(): string {
@@ -241,17 +223,8 @@ export async function markAsPublished(pageId: string): Promise<void> {
   await notionClient.pages.update({
     page_id: pageId,
     properties: {
-      status: {
-        select: {
-          name: 'Published',
-        },
-      },
-      published_time: {
-        date: {
-          start: getTodayInUTC8(),
-          time_zone: 'Asia/Shanghai',
-        },
-      },
+      status: { select: { name: 'Published' } },
+      published_time: { date: { start: getTodayInUTC8(), time_zone: 'Asia/Shanghai' } },
     },
   });
   logger.info({ pageId }, '已标记为 Published 并写入 published_time');

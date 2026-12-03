@@ -59,10 +59,7 @@ async function downloadImageForUpload(
 
   logger.info({ index, url, uploadSize: image.buffer.length, filename }, '图片准备上传 Telegram');
 
-  return {
-    source: image.buffer,
-    filename,
-  } as UploadPhoto;
+  return { source: image.buffer, filename } as UploadPhoto;
 }
 
 export async function sendToChannel(
@@ -98,18 +95,10 @@ export async function sendToChannel(
     const mediaGroup: Parameters<TelegramApi['sendMediaGroup']>[1] = uploads.map(
       (upload, index) => {
         if (index === 0) {
-          return {
-            type: 'photo',
-            media: upload,
-            caption: text,
-            parse_mode: 'MarkdownV2',
-          };
+          return { type: 'photo', media: upload, caption: text, parse_mode: 'MarkdownV2' };
         }
 
-        return {
-          type: 'photo',
-          media: upload,
-        };
+        return { type: 'photo', media: upload };
       },
     );
 

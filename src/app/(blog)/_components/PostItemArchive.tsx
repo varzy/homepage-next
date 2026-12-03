@@ -7,7 +7,7 @@ export default function PostItem({
   ...post
 }: PostMetaData & { dateTpl?: string }) {
   return (
-    <article className="mb-3 block last:mb-0">
+    <article className="text-paragraph mb-3 block last:mb-0">
       <div className="flex gap-3">
         <time className="text-secondary pt-0.5 text-sm" dateTime={post.date}>
           {formatAbsoluteDate(post.date, dateTpl)}

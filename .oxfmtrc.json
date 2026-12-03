@@ -1,16 +1,11 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "singleQuote": true,
+  "printWidth": 100,
+  "objectWrap": "collapse",
   "sortTailwindcss": true,
-  "sortImports": {
-    "newlinesBetween": false
-  },
+  "sortImports": { "newlinesBetween": false },
   "overrides": [
-    {
-      "files": ["**/*.md", "**/*.mdx"],
-      "options": {
-        "embeddedLanguageFormatting": "off"
-      }
-    }
+    { "files": ["**/*.md", "**/*.mdx"], "options": { "embeddedLanguageFormatting": "off" } }
   ]
 }

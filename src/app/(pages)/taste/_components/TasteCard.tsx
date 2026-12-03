@@ -25,7 +25,7 @@ export default function TasteCard({
         </div>
       )}
       {/* title */}
-      <h3 className="m-0 text-sm font-bold">
+      <h3 className="m-0 text-sm font-semibold">
         <span>{item.title}</span>
         {showExtra && item.alias && (
           <span className="text-secondary font-extralight"> ({item.alias})</span>

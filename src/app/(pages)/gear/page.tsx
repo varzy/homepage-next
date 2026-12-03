@@ -4,10 +4,7 @@ import MdxRenderer from '@/app/_components/MdxRenderer';
 import { getPageWithContent } from '@/app/_lib/page-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: `器用`,
-  icons: getEmojiFavicon('⚙️'),
-};
+export const metadata: Metadata = { title: `器用`, icons: getEmojiFavicon('⚙️') };
 
 export default async function Readme() {
   const postWithContent = await getPageWithContent('gear');

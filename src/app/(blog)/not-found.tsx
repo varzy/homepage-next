@@ -3,10 +3,7 @@ import Link from 'next/link';
 import Prose from '@/app/_components/Prose';
 import { getEmojiFavicon } from '@/utils/favicon';
 
-export const metadata: Metadata = {
-  title: '404',
-  icons: getEmojiFavicon('😵'),
-};
+export const metadata: Metadata = { title: '404', icons: getEmojiFavicon('😵') };
 
 export default function NotFound() {
   return (

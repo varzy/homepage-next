@@ -53,26 +53,18 @@ export async function GET() {
 
     const rssXml = generateRSSFeed(posts);
 
-    return new NextResponse(rssXml, {
-      status: 200,
-      headers: generateRSSHeaders(),
-    });
+    return new NextResponse(rssXml, { status: 200, headers: generateRSSHeaders() });
   } catch (error) {
     console.error('Error generating RSS feed:', error);
 
     return new NextResponse('Internal Server Error', {
       status: 500,
-      headers: {
-        'Content-Type': 'text/plain',
-      },
+      headers: { 'Content-Type': 'text/plain' },
     });
   }
 }
 
 // 为了兼容性，也处理其他 HTTP 方法
 export async function HEAD() {
-  return new NextResponse(null, {
-    status: 200,
-    headers: generateRSSHeaders(),
-  });
+  return new NextResponse(null, { status: 200, headers: generateRSSHeaders() });
 }

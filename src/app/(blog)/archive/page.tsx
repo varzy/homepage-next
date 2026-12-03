@@ -6,10 +6,7 @@ import BlogPageContainer from '../_components/BlogPageContainer';
 import BlogSection from '../_components/BlogSection';
 import PostItemArchive from '../_components/PostItemArchive';
 
-export const metadata: Metadata = {
-  title: '归档',
-  icons: getEmojiFavicon('🗂️'),
-};
+export const metadata: Metadata = { title: '归档', icons: getEmojiFavicon('🗂️') };
 
 function groupPostsByYear(posts: PostMeta[]): Record<string, PostMeta[]> {
   const groups: Record<string, PostMeta[]> = {};

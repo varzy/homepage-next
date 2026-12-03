@@ -1,16 +1,16 @@
 ---
-title: '开启 iMac 风格的独特主题色'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['MacOS']
-date: '2022-11-25'
-slug: 'macos-theme'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:31.278Z'
-page_id: '76501d7c-d8a7-413d-90d6-3b2e31f8afb7'
-icon: '🎟️'
+title: "开启 iMac 风格的独特主题色"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["MacOS"]
+date: "2022-11-25"
+slug: "macos-theme"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:31.278Z"
+page_id: "76501d7c-d8a7-413d-90d6-3b2e31f8afb7"
+icon: "🎟️"
 ---
 
 参考：[Use iMac M1 accent colours on any Mac](https://georgegarside.com/blog/macos/imac-m1-accent-colours-any-mac/#:~:text=The%20accent%20colour%20configuration%20is,usually)

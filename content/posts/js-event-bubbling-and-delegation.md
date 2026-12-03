@@ -1,16 +1,16 @@
 ---
-title: '冒泡，捕获；事件绑定，事件监听，事件委托'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript', '八股文']
-date: '2020-05-11'
-slug: 'js-event-bubbling-and-delegation'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:25.336Z'
-page_id: '1b119ff4-ab59-424b-9831-b836ea4982c8'
-icon: '💷'
+title: "冒泡，捕获；事件绑定，事件监听，事件委托"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript", "八股文"]
+date: "2020-05-11"
+slug: "js-event-bubbling-and-delegation"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:25.336Z"
+page_id: "1b119ff4-ab59-424b-9831-b836ea4982c8"
+icon: "💷"
 ---
 
 关于事件监听，W3C规范中定义了3个事件阶段，依次是捕获阶段、目标阶段、冒泡阶段。事件发生时会先从外到内发生捕获，触发事件后再从内到外进行冒泡。
@@ -20,7 +20,7 @@ icon: '💷'
 ### 方案一：为元素直接绑定事件
 
 ```javascript
-document.getElementById('btn').onclick = function () {};
+document.getElementById("btn").onclick = function () {};
 ```
 
 但这样的方案存在缺点，即只能执行最后绑定的事件，且不可取消绑定。
@@ -28,7 +28,7 @@ document.getElementById('btn').onclick = function () {};
 ### 方案二：通过 addEventListener 绑定事件
 
 ```javascript
-document.getElementById('btn').addEventListener('click', function () {});
+document.getElementById("btn").addEventListener("click", function () {});
 ```
 
 这样可以给 DOM 添加多个事件，并且可以通过 removeEventListener 解除绑定。

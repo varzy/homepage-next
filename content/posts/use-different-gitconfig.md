@@ -1,16 +1,16 @@
 ---
-title: '不同工作目录应用不同的 .gitconfig'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2021-11-28'
-slug: 'use-different-gitconfig'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:12.632Z'
-page_id: '621ffe9f-028d-4a9b-9f2f-0636defce6f2'
-icon: '🏏'
+title: "不同工作目录应用不同的 .gitconfig"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2021-11-28"
+slug: "use-different-gitconfig"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:12.632Z"
+page_id: "621ffe9f-028d-4a9b-9f2f-0636defce6f2"
+icon: "🏏"
 ---
 
 我们经常需要在一台电脑上同时开发公司项目和个人项目，不同的项目应该配置不同的 `user.name` 和 `user.email`。

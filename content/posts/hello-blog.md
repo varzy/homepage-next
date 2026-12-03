@@ -1,16 +1,16 @@
 ---
-title: 'hello, blog'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '个人主页']
-date: '2015-12-31'
-slug: 'hello-blog'
-summary: '我的人生注定少不了折腾。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:39.377Z'
-page_id: 'f9b0eed9-60fd-4c0f-8e86-d8943d665f5e'
-icon: '⛸️'
+title: "hello, blog"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "个人主页"]
+date: "2015-12-31"
+slug: "hello-blog"
+summary: "我的人生注定少不了折腾。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:39.377Z"
+page_id: "f9b0eed9-60fd-4c0f-8e86-d8943d665f5e"
+icon: "⛸️"
 ---
 
 2015 年，我开始折腾博客。从 Wordpress 起步，没多久便换到了 Typecho，接着是 Farbox，最终到 Jekyll 和现在的 Hexo。博客平台愈发轻量和自由，而我也在折腾中获益匪浅。

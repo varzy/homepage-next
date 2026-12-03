@@ -1,16 +1,16 @@
 ---
-title: 'Git Merge & Rebase'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2020-04-09'
-slug: 'git-merge-rebase'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:36.414Z'
-page_id: 'cc358d04-7cf2-4686-b900-777e3ea1f309'
-icon: '🎆'
+title: "Git Merge & Rebase"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2020-04-09"
+slug: "git-merge-rebase"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:36.414Z"
+page_id: "cc358d04-7cf2-4686-b900-777e3ea1f309"
+icon: "🎆"
 ---
 
 - 绝不要在公共分支上使用 rebase

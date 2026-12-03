@@ -1,16 +1,16 @@
 ---
-title: '回顾公司的 CS1.6 内部赛：直播方案'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', 'Windows']
-date: '2026-09-21'
-slug: 'recap-company-cs16-internal-tournament-live-streaming-plan'
-summary: '写在公司的 CS1.6 内部赛大成功之后。'
-last_edited_time: '2026-09-23T09:06:00.000Z'
-last_fetched_time: '2026-09-23T09:08:44.704Z'
-page_id: '3e2dc9c0-364a-8024-9a0f-e70e411ab659'
-icon: '⛳'
+title: "回顾公司的 CS1.6 内部赛：直播方案"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "Windows"]
+date: "2026-09-21"
+slug: "recap-company-cs16-internal-tournament-live-streaming-plan"
+summary: "写在公司的 CS1.6 内部赛大成功之后。"
+last_edited_time: "2026-09-23T09:06:00.000Z"
+last_fetched_time: "2026-09-23T09:08:44.704Z"
+page_id: "3e2dc9c0-364a-8024-9a0f-e70e411ab659"
+icon: "⛳"
 ---
 
 前段时间公司要办一次 CS1.6 内部赛，在最初的设想中，需要同时采集游戏画面、俯拍的选手视角，以及比赛现场画面，并推送到 Bilibili 直播，除此以外还需要在现场连一块大电视做线下观赛区。

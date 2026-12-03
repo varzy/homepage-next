@@ -1,16 +1,16 @@
 ---
-title: 'sin, cos, tan'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2024-06-05'
-slug: 'sin-cos-tan'
-summary: '人不能同时拥有当下和对当下的理解。'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:00:47.195Z'
-page_id: '43e005fb-df6f-4be5-8999-283267d11b79'
-icon: '📐'
+title: "sin, cos, tan"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2024-06-05"
+slug: "sin-cos-tan"
+summary: "人不能同时拥有当下和对当下的理解。"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:00:47.195Z"
+page_id: "43e005fb-df6f-4be5-8999-283267d11b79"
+icon: "📐"
 ---
 
 最近在 B 站刷到一个短视频，开头问，你还记得 a平方 - b平方如何展开吗？我愣了一下，果真不记得，接着视频用图像的形式解释了这个公式，豁然开朗。感谢这位 UP，我想我就算是得了阿兹海默也不会忘记这个公式了。

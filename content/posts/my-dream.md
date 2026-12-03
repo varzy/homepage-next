@@ -1,16 +1,16 @@
 ---
-title: '我总是做梦'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['梦', '随想']
-date: '2024-03-22'
-slug: 'my-dream'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:54.979Z'
-page_id: 'f096dc95-0a50-4818-b6ea-90b90fb12607'
-icon: '💭'
+title: "我总是做梦"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["梦", "随想"]
+date: "2024-03-22"
+slug: "my-dream"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:54.979Z"
+page_id: "f096dc95-0a50-4818-b6ea-90b90fb12607"
+icon: "💭"
 ---
 
 我总是做梦，每晚好几个，并且我能记住这些梦很久很久。

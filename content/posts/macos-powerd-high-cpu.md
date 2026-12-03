@@ -1,16 +1,16 @@
 ---
-title: '解决 MacOS powerd 进程 CPU 占用过高'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['MacOS']
-date: '2022-08-03'
-slug: 'macos-powerd-high-cpu'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:38.512Z'
-page_id: '5c39bc5e-2fd9-404c-9564-3943c1a296e2'
-icon: '⏳'
+title: "解决 MacOS powerd 进程 CPU 占用过高"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["MacOS"]
+date: "2022-08-03"
+slug: "macos-powerd-high-cpu"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:38.512Z"
+page_id: "5c39bc5e-2fd9-404c-9564-3943c1a296e2"
+icon: "⏳"
 ---
 
 `sudo pmset schedule cancelall`

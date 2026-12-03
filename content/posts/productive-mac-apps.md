@@ -1,16 +1,16 @@
 ---
-title: '分享一下自己在用的 Mac 生产力软件和使用心得'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['生产力', '软件', 'MacOS']
-date: '2022-09-02'
-slug: 'productive-mac-apps'
-summary: '用 Mac 这么多年，我也折腾过许许多多软件，然而现在已经返璞归真了。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:37.084Z'
-page_id: 'fbe5853e-092b-4f46-ad2b-206186d0a514'
-icon: '🪐'
+title: "分享一下自己在用的 Mac 生产力软件和使用心得"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["生产力", "软件", "MacOS"]
+date: "2022-09-02"
+slug: "productive-mac-apps"
+summary: "用 Mac 这么多年，我也折腾过许许多多软件，然而现在已经返璞归真了。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:37.084Z"
+page_id: "fbe5853e-092b-4f46-ad2b-206186d0a514"
+icon: "🪐"
 ---
 
 用 Mac 这么多年，我也折腾过许许多多软件，然而现在已经返璞归真了，开机自启的软件只留下 6 个：

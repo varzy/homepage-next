@@ -1,16 +1,16 @@
 ---
-title: '微信小程序页面中获取 app.js 中的异步数据'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2021-01-29'
-slug: 'miniprogram-get-async-data-from-app'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:04.866Z'
-page_id: 'df1bc672-2b17-4a7d-9101-0c97dbef01c9'
-icon: '🎭'
+title: "微信小程序页面中获取 app.js 中的异步数据"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2021-01-29"
+slug: "miniprogram-get-async-data-from-app"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:04.866Z"
+page_id: "df1bc672-2b17-4a7d-9101-0c97dbef01c9"
+icon: "🎭"
 ---
 
 微信小程序的 app.js 和刚进入时首次展示的 page.js 将同步执行，因此有些时候在 page.js 中需要获取 app.js 中异步数据时，就需要一些奇淫巧技。在微信小程序的初始 Demo 中展示了页面中获取 app.js 中用户信息的逻辑，本质是在 app 实例中添加了一个回调：
@@ -20,7 +20,7 @@ icon: '🎭'
 // 获取用户信息
 wx.getSetting({
   success: (res) => {
-    if (res.authSetting['scope.userInfo']) {
+    if (res.authSetting["scope.userInfo"]) {
       wx.getUserInfo({
         success: (res) => {
           this.globalData.userInfo = res.userInfo;

@@ -1,16 +1,16 @@
 ---
-title: '使用脚本在 Github Pages 部署静态页面'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['CICD']
-date: '2020-03-28'
-slug: 'github-pages-deploy-static-page'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:33.416Z'
-page_id: '7c7d4b50-2427-4465-aa1b-754d479ad349'
-icon: '🎌'
+title: "使用脚本在 Github Pages 部署静态页面"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["CICD"]
+date: "2020-03-28"
+slug: "github-pages-deploy-static-page"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:33.416Z"
+page_id: "7c7d4b50-2427-4465-aa1b-754d479ad349"
+icon: "🎌"
 ---
 
 ## Updated At 2021.03.15

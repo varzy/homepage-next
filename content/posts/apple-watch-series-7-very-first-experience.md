@@ -1,16 +1,16 @@
 ---
-title: 'Apple Watch 7 初体验'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['评测', 'Apple', '数码产品', '流水账']
-date: '2021-12-13'
-slug: 'apple-watch-series-7-very-first-experience'
-summary: '当我设置好用 Apple Watch 解锁手机，戴上口罩，点亮屏幕，上滑，看到主屏的那一瞬间，泪水不争气得射了出来（'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:02:11.262Z'
-page_id: 'f79f116b-843a-4085-a1e3-423fe8352d3a'
-icon: '⌚'
+title: "Apple Watch 7 初体验"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["评测", "Apple", "数码产品", "流水账"]
+date: "2021-12-13"
+slug: "apple-watch-series-7-very-first-experience"
+summary: "当我设置好用 Apple Watch 解锁手机，戴上口罩，点亮屏幕，上滑，看到主屏的那一瞬间，泪水不争气得射了出来（"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:02:11.262Z"
+page_id: "f79f116b-843a-4085-a1e3-423fe8352d3a"
+icon: "⌚"
 ---
 
 🍜 上周和某位就职于苹果的大佬一起吃饭，他表示手头的 Apple Watch 85 折还有名额，这就又刺挠起了我购买 AW 的想法。

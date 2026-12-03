@@ -1,16 +1,16 @@
 ---
-title: '《卡罗尔与星期二》'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['动画', '音乐']
-date: '2022-01-21'
-slug: 'carole-and-tuesday'
-summary: '补番的这几天，我的上下班路途也都循环着原声辑里的三十多首歌。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:59.001Z'
-page_id: '44b7afd2-1b91-4c06-b74d-278e3d94cec2'
-icon: '🎙️'
+title: "《卡罗尔与星期二》"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["动画", "音乐"]
+date: "2022-01-21"
+slug: "carole-and-tuesday"
+summary: "补番的这几天，我的上下班路途也都循环着原声辑里的三十多首歌。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:59.001Z"
+page_id: "44b7afd2-1b91-4c06-b74d-278e3d94cec2"
+icon: "🎙️"
 ---
 
 《卡罗尔与星期二》是动画制作公司骨头社(BONES)的 20 周年，音乐公司 Flying DOG 10 周年的纪念作。动画的争议比较大，我的个人评分也在 4 星和 5 星之间摇摆许久，最终还是给了 5 星。

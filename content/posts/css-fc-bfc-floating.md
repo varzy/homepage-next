@@ -1,16 +1,16 @@
 ---
-title: 'FC，BFC，浮动，清除浮动'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['CSS', '八股文']
-date: '2020-04-03'
-slug: 'css-fc-bfc-floating'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:54.370Z'
-page_id: '4126a3e5-cbc3-4f06-8ea6-6ded178779c7'
-icon: '🤽‍♀️'
+title: "FC，BFC，浮动，清除浮动"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["CSS", "八股文"]
+date: "2020-04-03"
+slug: "css-fc-bfc-floating"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:54.370Z"
+page_id: "4126a3e5-cbc3-4f06-8ea6-6ded178779c7"
+icon: "🤽‍♀️"
 ---
 
 ## FC & BFC
@@ -88,7 +88,7 @@ FC 有以下几种：
 /* 伪类方案 */
 .floated::after {
   clear: both;
-  content: ' ';
+  content: " ";
   display: block;
 }
 ```
@@ -112,7 +112,7 @@ FC 有以下几种：
 .cf:before,
 .cf:after {
   /* 让 css 伪元素能够显示 */
-  content: ' ';
+  content: " ";
   /* table 能够自动生成带 bfc 的元素防止边距合并与穿透 */
   display: table;
 }

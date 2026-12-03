@@ -1,16 +1,16 @@
 ---
-title: 'Braid'
-category: 'Nebulous'
-type: 'Post'
-status: 'Published'
-tags: ['梦', '精选']
-date: '2024-05-19'
-slug: 'braid'
-summary: '他蜷缩着身子，翅膀被扯掉了一半，丑陋不堪。'
-last_edited_time: '2026-08-19T12:04:00.000Z'
-last_fetched_time: '2026-08-19T12:49:48.758Z'
-page_id: '73da2548-707d-4d4e-a505-54b6dd010321'
-icon: '🔓'
+title: "Braid"
+category: "Nebulous"
+type: "Post"
+status: "Published"
+tags: ["梦", "精选"]
+date: "2024-05-19"
+slug: "braid"
+summary: "他蜷缩着身子，翅膀被扯掉了一半，丑陋不堪。"
+last_edited_time: "2026-08-19T12:04:00.000Z"
+last_fetched_time: "2026-08-19T12:49:48.758Z"
+page_id: "73da2548-707d-4d4e-a505-54b6dd010321"
+icon: "🔓"
 ---
 
 不知为何，今年夏天的小飞虫格外得多。

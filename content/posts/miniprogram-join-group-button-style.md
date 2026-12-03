@@ -1,16 +1,16 @@
 ---
-title: '微信小程序中定制「加入群聊」插件的样式'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2023-07-20'
-slug: 'miniprogram-join-group-button-style'
-summary: ''
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:01:09.305Z'
-page_id: 'c6499b75-9fc3-4f8a-a138-80a670d53b32'
-icon: '🎊'
+title: "微信小程序中定制「加入群聊」插件的样式"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2023-07-20"
+slug: "miniprogram-join-group-button-style"
+summary: ""
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:01:09.305Z"
+page_id: "c6499b75-9fc3-4f8a-a138-80a670d53b32"
+icon: "🎊"
 ---
 
 微信小程序中可以接入「加入群聊」插件，实现用户一键加入企业微信群的功能。相关文档：

@@ -1,16 +1,16 @@
 ---
-title: 'Ubuntu 18.04 安装搜狗输入法'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Linux']
-date: '2020-03-27'
-slug: 'ubuntu-install-sogou-input'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:37.861Z'
-page_id: 'd8e8999a-e83d-46b0-b242-7ddf5322046b'
-icon: '🤺'
+title: "Ubuntu 18.04 安装搜狗输入法"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Linux"]
+date: "2020-03-27"
+slug: "ubuntu-install-sogou-input"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:37.861Z"
+page_id: "d8e8999a-e83d-46b0-b242-7ddf5322046b"
+icon: "🤺"
 ---
 
 来源: [https://www.jianshu.com/p/c936a8a2180e](https://www.jianshu.com/p/c936a8a2180e)

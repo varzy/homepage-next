@@ -1,16 +1,16 @@
 ---
-title: '主页 3.0'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['个人主页']
-date: '2026-05-28'
-slug: 'my-homepage-3'
-summary: '我希望我的网站是安静的，不喧嚣的，是简洁而不失条理的。'
-last_edited_time: '2026-09-23T04:33:00.000Z'
-last_fetched_time: '2026-09-23T05:37:48.697Z'
-page_id: '36edc9c0-364a-80cf-aadf-e6fccdd6d094'
-icon: '✉️'
+title: "主页 3.0"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["个人主页"]
+date: "2026-05-28"
+slug: "my-homepage-3"
+summary: "我希望我的网站是安静的，不喧嚣的，是简洁而不失条理的。"
+last_edited_time: "2026-09-23T04:33:00.000Z"
+last_fetched_time: "2026-09-23T05:37:48.697Z"
+page_id: "36edc9c0-364a-80cf-aadf-e6fccdd6d094"
+icon: "✉️"
 ---
 
 去年 8 月份，我对自己的主页做了一次大改版，写下了一篇心路历程：[我的新版主页设计](https://varzy.me/posts/all-new-design-homepage)。

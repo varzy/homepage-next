@@ -1,16 +1,16 @@
 ---
-title: '科技圈的热寂'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2026-06-29'
-slug: 'sans-la-liberte-de-blamer-il-nest-point-deloge-flatteur'
-summary: '当一个有理想的人，被冠以「理想主义者」之名的时候，说明他的理想已经死了。'
-last_edited_time: '2026-08-18T17:41:00.000Z'
-last_fetched_time: '2026-08-18T17:59:49.613Z'
-page_id: '38edc9c0-364a-80b6-ab6d-f10e28ab3bd7'
-icon: '🧭'
+title: "科技圈的热寂"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2026-06-29"
+slug: "sans-la-liberte-de-blamer-il-nest-point-deloge-flatteur"
+summary: "当一个有理想的人，被冠以「理想主义者」之名的时候，说明他的理想已经死了。"
+last_edited_time: "2026-08-18T17:41:00.000Z"
+last_fetched_time: "2026-08-18T17:59:49.613Z"
+page_id: "38edc9c0-364a-80b6-ab6d-f10e28ab3bd7"
+icon: "🧭"
 ---
 
 [FView Friday](https://www.bilibili.com/video/BV1Dk7L66EkG) 停播了。

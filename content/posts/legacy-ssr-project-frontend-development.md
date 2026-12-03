@@ -1,16 +1,16 @@
 ---
-title: '前后端不分离，也要优雅得写前端！'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript', '工程化']
-date: '2021-03-13'
-slug: 'legacy-ssr-project-frontend-development'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:59.130Z'
-page_id: 'dadd4c37-7881-4ba1-99f4-cd51210c3922'
-icon: '🚎'
+title: "前后端不分离，也要优雅得写前端！"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript", "工程化"]
+date: "2021-03-13"
+slug: "legacy-ssr-project-frontend-development"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:59.130Z"
+page_id: "dadd4c37-7881-4ba1-99f4-cd51210c3922"
+icon: "🚎"
 ---
 
 实不相瞒我已经很久没有写过前后端不分离的项目了，几乎都是 `vue create xxx` 一把梭。我喜欢前后端分离的开发模式，好处是不会相互干扰，各干各的，前端不需要装 PHP 或者 Python 才能把项目跑起来，后端也不需要再去套模板渲染数据。但往往处于 SEO 等各种需求，有些项目还真就不能前后端分离了事，这种情况下怎么优雅得编写前端代码就是个大坑。
@@ -120,21 +120,21 @@ mkdir -p resources/{js,scss}
 在 `webpack.mix.js` 中进行基础的 Laravel-Mix 配置。详细的配置可以参考 Laravel-Mix 的官方文档。
 
 ```javascript
-const mix = require('laravel-mix');
+const mix = require("laravel-mix");
 
 const calcSrcPath = (path) => `./resources/${path}`;
 const calcDistPath = (path) => `./jgmsys/static/${path}`;
 // 此处请根据自己的 ip 地址进行替换。本机开发一般为 localhost
 // 端口与 Django 开发环境的端口号一致。如果使用了 nginx，则与该站点的 nginx 端口一致
-const djangoServer = '0.0.0.0:8000';
+const djangoServer = "0.0.0.0:8000";
 
 mix
-  .js(calcSrcPath('js/bootstrap.js'), calcDistPath('js'))
-  .js(calcSrcPath('js/app.js'), calcDistPath('js'))
-  .sass(calcSrcPath('scss/app.scss'), calcDistPath('css'))
-  .copy(calcSrcPath('favicon.ico'), calcDistPath('favicon.ico'))
-  .copyDirectory(calcSrcPath('vendor'), calcDistPath('vendor'))
-  .extract(['jquery', 'bootstrap', 'lodash', 'normalize.css', 'vue', 'popper.js']);
+  .js(calcSrcPath("js/bootstrap.js"), calcDistPath("js"))
+  .js(calcSrcPath("js/app.js"), calcDistPath("js"))
+  .sass(calcSrcPath("scss/app.scss"), calcDistPath("css"))
+  .copy(calcSrcPath("favicon.ico"), calcDistPath("favicon.ico"))
+  .copyDirectory(calcSrcPath("vendor"), calcDistPath("vendor"))
+  .extract(["jquery", "bootstrap", "lodash", "normalize.css", "vue", "popper.js"]);
 
 mix.setPublicPath(calcDistPath()).disableSuccessNotifications().browserSync(djangoServer);
 
@@ -213,10 +213,10 @@ if (mix.inProduction()) mix.version();
 `bootstrap.js` 用于注册全局都需要使用的、需要预先加载的功能模块。
 
 ```javascript
-window._ = require('lodash');
-window.$ = window.jQuery = require('jquery');
-require('popper.js');
-require('bootstrap');
+window._ = require("lodash");
+window.$ = window.jQuery = require("jquery");
+require("popper.js");
+require("bootstrap");
 ```
 
 `app.js` 和 `loader.js` 需要着重讲解一下。为了能让所有的 JS 逻辑都尽可能得被打包工具进行处理，因此我们需要把不同的功能拆分成 JS 模块在 `app.js` 中统一引入。但有些功能可能仅用于一部分页面，并且可能会出现复用的情况，因此我们不可能只靠引入 `app.js` 解决所有问题。
@@ -233,15 +233,15 @@ require('bootstrap');
 
 ```javascript
 // 功能加载器
-import './loader';
+import "./loader";
 // 所有的功能
-import './features/main';
+import "./features/main";
 // Vue 相关
-import Vue from 'vue';
-import HelloWorld from './components/HelloWorld';
+import Vue from "vue";
+import HelloWorld from "./components/HelloWorld";
 
 new Vue({
-  el: '#app',
+  el: "#app",
   components: { HelloWorld },
 });
 ```
@@ -260,7 +260,7 @@ window.onload = function () {
 `features/main.js`。注册全量的功能模块，每一个模块都必须是一个方法。
 
 ```javascript
-import { ChangeBgc } from './ChangeBgc';
+import { ChangeBgc } from "./ChangeBgc";
 
 window.Features.ChangeBgc = (...args) => {
   new ChangeBgc(...args);
@@ -274,7 +274,7 @@ window.Features.Demo = () => {
 `features/ChangeBgc.js`。这是一个使用面向对象的例子。
 
 ```javascript
-import $ from 'jquery';
+import $ from "jquery";
 
 export class ChangeBgc {
   constructor(trigger, bgc) {
@@ -283,7 +283,7 @@ export class ChangeBgc {
   }
 
   triggeredClick() {
-    $('body').css('background-color', this.bgc);
+    $("body").css("background-color", this.bgc);
   }
 }
 ```

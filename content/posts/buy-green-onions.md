@@ -1,16 +1,16 @@
 ---
-title: '人类的本质是复读机'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '流水账']
-date: '2022-05-13'
-slug: 'buy-green-onions'
-summary: '我就把海淀区融科 B 座有确诊，我在搜狐媒体大厦上班，海淀区昨天给我打电话，你们要我三天两测所以我今天来领抗原的事情又又完整阐述了一遍。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:47.546Z'
-page_id: '07a1eec3-f7d4-47e4-8f45-7cd210a35adc'
-icon: '🚿'
+title: "人类的本质是复读机"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "流水账"]
+date: "2022-05-13"
+slug: "buy-green-onions"
+summary: "我就把海淀区融科 B 座有确诊，我在搜狐媒体大厦上班，海淀区昨天给我打电话，你们要我三天两测所以我今天来领抗原的事情又又完整阐述了一遍。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:47.546Z"
+page_id: "07a1eec3-f7d4-47e4-8f45-7cd210a35adc"
+icon: "🚿"
 ---
 
 🔗 [「孙越买葱」](https://www.bilibili.com/video/BV1XE41147WF)

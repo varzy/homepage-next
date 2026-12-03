@@ -1,16 +1,16 @@
 ---
-title: 'Nuxt2 框架开发准备'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Nuxt']
-date: '2022-04-11'
-slug: 'nuxt2-basic-usage'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:56.145Z'
-page_id: 'a51f70e4-8d64-456a-9266-fad7eb1841ce'
-icon: '🎉'
+title: "Nuxt2 框架开发准备"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Nuxt"]
+date: "2022-04-11"
+slug: "nuxt2-basic-usage"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:56.145Z"
+page_id: "a51f70e4-8d64-456a-9266-fad7eb1841ce"
+icon: "🎉"
 ---
 
 ## 框架调优
@@ -21,7 +21,7 @@ icon: '🎉'
 
 ```javascript
 export default {
-  srcDir: 'src/',
+  srcDir: "src/",
 };
 ```
 
@@ -30,9 +30,9 @@ export default {
 ```javascript
 module.exports = {
   moduleNameMapper: {
-    '^@/(.*)$': '<rootDir>/src/$1', // <rootDir>/$1 => <rootDir>/src/$1
+    "^@/(.*)$": "<rootDir>/src/$1", // <rootDir>/$1 => <rootDir>/src/$1
     // '^~/(.*)$': '<rootDir>/$1',
-    '^vue$': 'vue/dist/vue.common.js',
+    "^vue$": "vue/dist/vue.common.js",
   },
 };
 ```
@@ -107,7 +107,7 @@ styleResources: {
 ```javascript
 export default {
   // Global CSS: https://go.nuxtjs.dev/config-css
-  css: ['@/assets/css/main.scss'],
+  css: ["@/assets/css/main.scss"],
 };
 ```
 

@@ -1,16 +1,16 @@
 ---
-title: '周末闪现回了趟家'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['小形迹', '流水账']
-date: '2023-09-04'
-slug: 'home-trip'
-summary: '真的，各种意义上的，好累啊。'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:01:06.173Z'
-page_id: 'c992d407-16fa-496f-9ada-16a470b84fa5'
-icon: '🏛️'
+title: "周末闪现回了趟家"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["小形迹", "流水账"]
+date: "2023-09-04"
+slug: "home-trip"
+summary: "真的，各种意义上的，好累啊。"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:01:06.173Z"
+page_id: "c992d407-16fa-496f-9ada-16a470b84fa5"
+icon: "🏛️"
 ---
 
 怕十一假期买不到回家的票，所以这周末先回了趟家。从北京到洛阳有两趟蛮合适的晚间车，于是就周五软卧回，周日硬卧来了。

@@ -1,16 +1,16 @@
 ---
-title: '二〇二三：寻获与失落'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['年终总结']
-date: '2023-12-31'
-slug: '2023-summary'
-summary: '有什么想做的就去做吧，且将新火试新茶，诗酒趁年华。'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:01:01.688Z'
-page_id: '32553026-a035-4c96-9988-4a0e63ba50b0'
-icon: '⛵'
+title: "二〇二三：寻获与失落"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["年终总结"]
+date: "2023-12-31"
+slug: "2023-summary"
+summary: "有什么想做的就去做吧，且将新火试新茶，诗酒趁年华。"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:01:01.688Z"
+page_id: "32553026-a035-4c96-9988-4a0e63ba50b0"
+icon: "⛵"
 ---
 
 今年就换个形式，按照我正在践行的 P.A.R.A 工作流中的几个 Area 来总结吧。

@@ -1,16 +1,16 @@
 ---
-title: '主页 3.2'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['个人主页']
-date: '2026-09-24'
-slug: 'my-homepage-3-2'
-summary: '体验提升，小修小补。'
-last_edited_time: '2026-09-25T04:03:00.000Z'
-last_fetched_time: '2026-09-25T07:19:02.818Z'
-page_id: '3e4dc9c0-364a-80b1-aa1d-eeb1abb7f9ee'
-icon: '🏓'
+title: "主页 3.2"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["个人主页"]
+date: "2026-09-24"
+slug: "my-homepage-3-2"
+summary: "体验提升，小修小补。"
+last_edited_time: "2026-09-25T04:03:00.000Z"
+last_fetched_time: "2026-09-25T07:19:02.818Z"
+page_id: "3e4dc9c0-364a-80b1-aa1d-eeb1abb7f9ee"
+icon: "🏓"
 ---
 
 上个版本的更新日志：[主页 3.1](https://varzy.me/posts/my-homepage-3-1)。

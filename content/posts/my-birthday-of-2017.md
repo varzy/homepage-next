@@ -1,16 +1,16 @@
 ---
-title: '落雨记'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '流水账']
-date: '2017-06-23'
-slug: 'my-birthday-of-2017'
-summary: '2017 年生日之丧。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:33.634Z'
-page_id: '6e8689c0-54d0-42cd-8978-727b8374523f'
-icon: '🏰'
+title: "落雨记"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "流水账"]
+date: "2017-06-23"
+slug: "my-birthday-of-2017"
+summary: "2017 年生日之丧。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:33.634Z"
+page_id: "6e8689c0-54d0-42cd-8978-727b8374523f"
+icon: "🏰"
 ---
 
 昨天是我生日。

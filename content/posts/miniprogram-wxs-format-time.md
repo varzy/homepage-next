@@ -1,38 +1,38 @@
 ---
-title: '微信小程序中使用 wxs 格式化时间'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2021-03-18'
-slug: 'miniprogram-wxs-format-time'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:52.213Z'
-page_id: 'c1a9149b-9c3b-4034-9a64-81657b9c5818'
-icon: '⛴️'
+title: "微信小程序中使用 wxs 格式化时间"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2021-03-18"
+slug: "miniprogram-wxs-format-time"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:52.213Z"
+page_id: "c1a9149b-9c3b-4034-9a64-81657b9c5818"
+icon: "⛴️"
 ---
 
 完整代码：
 
 ```javascript
 var _utcToDate = function (utc) {
-  return getDate(utc.slice(0, -5) + 'Z');
+  return getDate(utc.slice(0, -5) + "Z");
 };
 
 var _formatNumber = function (num) {
-  return +num < 10 ? '0' + num : '' + num;
+  return +num < 10 ? "0" + num : "" + num;
 };
 
 // 关于 getDate 方法的使用
 // <https://developers.weixin.qq.com/miniprogram/dev/reference/wxs/06datatype.html#date>
 var _getRegularDate = function (date, type) {
   var realDate;
-  if (type === 'UTC') {
+  if (type === "UTC") {
     realDate = _utcToDate(date);
-  } else if (type === 'TimestampByS') {
+  } else if (type === "TimestampByS") {
     realDate = getDate(date * 1000);
-  } else if (type === 'TimestampByMS') {
+  } else if (type === "TimestampByMS") {
     realDate = getDate(date);
   } else {
     realDate = getDate(date);
@@ -41,31 +41,31 @@ var _getRegularDate = function (date, type) {
   return realDate;
 };
 
-var stringifyDate = function (date, type, format = 'yyyy-MM-dd hh:mm:ss') {
+var stringifyDate = function (date, type, format = "yyyy-MM-dd hh:mm:ss") {
   var realDate = _getRegularDate(date, type);
 
   var date = [
-    ['M+', _formatNumber(realDate.getMonth() + 1)],
-    ['d+', _formatNumber(realDate.getDate())],
-    ['h+', _formatNumber(realDate.getHours())],
-    ['m+', _formatNumber(realDate.getMinutes())],
-    ['s+', _formatNumber(realDate.getSeconds())],
-    ['q+', Math.floor((realDate.getMonth() + 3) / 3)],
-    ['S+', realDate.getMilliseconds()],
+    ["M+", _formatNumber(realDate.getMonth() + 1)],
+    ["d+", _formatNumber(realDate.getDate())],
+    ["h+", _formatNumber(realDate.getHours())],
+    ["m+", _formatNumber(realDate.getMinutes())],
+    ["s+", _formatNumber(realDate.getSeconds())],
+    ["q+", Math.floor((realDate.getMonth() + 3) / 3)],
+    ["S+", realDate.getMilliseconds()],
   ];
-  var regYear = getRegExp('(y+)', 'i');
+  var regYear = getRegExp("(y+)", "i");
   var reg1 = regYear.exec(format);
   if (reg1) {
-    format = format.replace(reg1[1], (realDate.getFullYear() + '').substring(4 - reg1[1].length));
+    format = format.replace(reg1[1], (realDate.getFullYear() + "").substring(4 - reg1[1].length));
   }
   for (var i = 0; i < date.length; i++) {
     var k = date[i][0];
     var v = date[i][1];
-    var reg2 = getRegExp('(' + k + ')').exec(format);
+    var reg2 = getRegExp("(" + k + ")").exec(format);
     if (reg2) {
       format = format.replace(
         reg2[1],
-        reg2[1].length == 1 ? v : ('00' + v).substring(('' + v).length),
+        reg2[1].length == 1 ? v : ("00" + v).substring(("" + v).length),
       );
     }
   }

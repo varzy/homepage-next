@@ -1,16 +1,16 @@
 ---
-title: '《天使爱美丽》'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['电影', '我记得']
-date: '2023-04-24'
-slug: 'amelie'
-summary: '如果说起我小腿控的起源，艾米丽绝对占一份功劳。'
-last_edited_time: '2026-08-18T17:44:00.000Z'
-last_fetched_time: '2026-08-18T18:01:14.448Z'
-page_id: '7ee31462-dbcd-4cf5-830f-7c548703bc73'
-icon: '🏐'
+title: "《天使爱美丽》"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["电影", "我记得"]
+date: "2023-04-24"
+slug: "amelie"
+summary: "如果说起我小腿控的起源，艾米丽绝对占一份功劳。"
+last_edited_time: "2026-08-18T17:44:00.000Z"
+last_fetched_time: "2026-08-18T18:01:14.448Z"
+page_id: "7ee31462-dbcd-4cf5-830f-7c548703bc73"
+icon: "🏐"
 ---
 
 如果说起我小腿控的起源，艾米丽绝对占一份功劳🫣。

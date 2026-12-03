@@ -1,16 +1,16 @@
 ---
-title: '深沪之行'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['小形迹', '我记得']
-date: '2025-11-13'
-slug: 'trip-to-shenzhen-and-shanghai'
-summary: '这一天我一共走了 25.32km，27994 步。'
-last_edited_time: '2026-08-18T17:42:00.000Z'
-last_fetched_time: '2026-08-18T18:00:03.698Z'
-page_id: '2aadc9c0-364a-80d5-87a2-ed84b31e23f6'
-icon: '🏐'
+title: "深沪之行"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["小形迹", "我记得"]
+date: "2025-11-13"
+slug: "trip-to-shenzhen-and-shanghai"
+summary: "这一天我一共走了 25.32km，27994 步。"
+last_edited_time: "2026-08-18T17:42:00.000Z"
+last_fetched_time: "2026-08-18T18:00:03.698Z"
+page_id: "2aadc9c0-364a-80d5-87a2-ed84b31e23f6"
+icon: "🏐"
 ---
 
 11 月 5 日，我乘上了飞往深圳宝安的航班。这次出差要在一周时间内先后去深圳、常熟、上海三个城市，任务量还是蛮重的。

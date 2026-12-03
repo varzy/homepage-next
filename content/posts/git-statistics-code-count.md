@@ -1,16 +1,16 @@
 ---
-title: '通过 Git 一键统计代码量'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2020-03-27'
-slug: 'git-statistics-code-count'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:01.098Z'
-page_id: '17848162-2358-4506-925f-15b95de05e42'
-icon: '📋'
+title: "通过 Git 一键统计代码量"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2020-03-27"
+slug: "git-statistics-code-count"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:01.098Z"
+page_id: "17848162-2358-4506-925f-15b95de05e42"
+icon: "📋"
 ---
 
 ```bash

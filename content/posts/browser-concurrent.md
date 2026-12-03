@@ -1,16 +1,16 @@
 ---
-title: '浏览器允许的并发请求数'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['浏览器', '八股文']
-date: '2020-04-03'
-slug: 'browser-concurrent'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:48.390Z'
-page_id: '778bf9c4-87cb-4953-acda-e13f8f24a144'
-icon: '📫'
+title: "浏览器允许的并发请求数"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["浏览器", "八股文"]
+date: "2020-04-03"
+slug: "browser-concurrent"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:48.390Z"
+page_id: "778bf9c4-87cb-4953-acda-e13f8f24a144"
+icon: "📫"
 ---
 
 ## 结论

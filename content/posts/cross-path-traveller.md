@@ -1,16 +1,16 @@
 ---
-title: '过客'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2023-08-02'
-slug: 'cross-path-traveller'
-summary: 'Farewell～'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:07.613Z'
-page_id: 'c8ef0f62-8fa5-4ac2-80d8-835d11ba514f'
-icon: '🏕️'
+title: "过客"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2023-08-02"
+slug: "cross-path-traveller"
+summary: "Farewell～"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:07.613Z"
+page_id: "c8ef0f62-8fa5-4ac2-80d8-835d11ba514f"
+icon: "🏕️"
 ---
 
 今天终于发现她离职了，刚开始觉得放松，然后又一下子开始难过。

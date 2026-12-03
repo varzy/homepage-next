@@ -1,16 +1,16 @@
 ---
-title: 'CSS 实现图片占位'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['CSS']
-date: '2020-03-27'
-slug: 'css-placeholder'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:50.281Z'
-page_id: '06a2bebd-59b6-4181-b30b-ca4528261c32'
-icon: '🥊'
+title: "CSS 实现图片占位"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["CSS"]
+date: "2020-03-27"
+slug: "css-placeholder"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:50.281Z"
+page_id: "06a2bebd-59b6-4181-b30b-ca4528261c32"
+icon: "🥊"
 ---
 
 图片占位是指在图片还没有加载完毕时，页面中预设好图片的宽高，以免图片加载完毕后重新布局导致页面闪烁。

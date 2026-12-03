@@ -1,16 +1,16 @@
 ---
-title: 'Hades 和《Good Riddance》背后的故事'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '音乐', '精选']
-date: '2022-01-06'
-slug: 'hades-good-riddance'
-summary: '虽然不记得俄耳甫斯和欧律狄刻这两个复杂的人名字，可我一直对这段神话故事的印象非常深刻。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:02:02.325Z'
-page_id: 'eaa803b6-85a8-4a39-9587-3c339ce4d2de'
-icon: '🥦'
+title: "Hades 和《Good Riddance》背后的故事"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "音乐", "精选"]
+date: "2022-01-06"
+slug: "hades-good-riddance"
+summary: "虽然不记得俄耳甫斯和欧律狄刻这两个复杂的人名字，可我一直对这段神话故事的印象非常深刻。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:02:02.325Z"
+page_id: "eaa803b6-85a8-4a39-9587-3c339ce4d2de"
+icon: "🥦"
 ---
 
 《Good Riddance》是游戏 Hades 里的一支原声乐曲，你可以先在[网易云](https://music.163.com/song?id=1498595177)上挂个后台播放，再继续阅读后面的文字。

@@ -1,16 +1,16 @@
 ---
-title: '三体原著小说的删减'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['书', '我记得']
-date: '2022-12-18'
-slug: 'three-body'
-summary: '如果我的记忆没有出现偏差，以上就是我找到的删改内容，仅三处。'
-last_edited_time: '2026-08-18T17:44:00.000Z'
-last_fetched_time: '2026-08-18T18:01:23.191Z'
-page_id: '4001fd0e-6523-426e-b711-d28a9a827b7f'
-icon: '🪐'
+title: "三体原著小说的删减"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["书", "我记得"]
+date: "2022-12-18"
+slug: "three-body"
+summary: "如果我的记忆没有出现偏差，以上就是我找到的删改内容，仅三处。"
+last_edited_time: "2026-08-18T17:44:00.000Z"
+last_fetched_time: "2026-08-18T18:01:23.191Z"
+page_id: "4001fd0e-6523-426e-b711-d28a9a827b7f"
+icon: "🪐"
 ---
 
 最近 B 站满屏都是三体剧集的广告，搞得我不厌其烦。我对三体的改编从不抱希望，也不打算去看，核心原因便是大陆影视作品的标配——“惨遭龙标”。删减于我就像是别人嚼过一遍又吐出来出来的玩意儿🤮，我个人着实难以接受。

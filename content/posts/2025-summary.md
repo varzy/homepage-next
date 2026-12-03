@@ -1,16 +1,16 @@
 ---
-title: '二〇二五：庸碌'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['年终总结']
-date: '2026-02-12'
-slug: '2025-summary'
-summary: '今年的相册或许不如以往那么精彩，2026 年的事情谁又说得准呢？'
-last_edited_time: '2026-08-18T17:42:00.000Z'
-last_fetched_time: '2026-08-18T17:59:57.617Z'
-page_id: '2b0dc9c0-364a-80c6-a0b1-d8050fe942f4'
-icon: '🧶'
+title: "二〇二五：庸碌"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["年终总结"]
+date: "2026-02-12"
+slug: "2025-summary"
+summary: "今年的相册或许不如以往那么精彩，2026 年的事情谁又说得准呢？"
+last_edited_time: "2026-08-18T17:42:00.000Z"
+last_fetched_time: "2026-08-18T17:59:57.617Z"
+page_id: "2b0dc9c0-364a-80c6-a0b1-d8050fe942f4"
+icon: "🧶"
 ---
 
 hi，这是我的第八篇年终总结，比往年来得更晚一些。25 年的 12 月非常忙，26 年初又要去迪拜出趟大差，很长一段时间都没空闲时间，不过至少还是赶在农历春节前发了出来。

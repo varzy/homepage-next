@@ -1,16 +1,16 @@
 ---
-title: '至京思'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2017-03-11'
-slug: 'travel-to-beijing'
-summary: '自此，我也成为了一名北漂。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:35.009Z'
-page_id: '45504b86-d40f-4069-ba1c-7253475f51bf'
-icon: '🎾'
+title: "至京思"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2017-03-11"
+slug: "travel-to-beijing"
+summary: "自此，我也成为了一名北漂。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:35.009Z"
+page_id: "45504b86-d40f-4069-ba1c-7253475f51bf"
+icon: "🎾"
 ---
 
 2017 年 3 月 4 日 22:37 分，我乘上了从新乡开往北京西的火车，而现在是 2017 年 3 月 11 日 0 点 11 分，时至此时此刻我才得空写下这段文字。

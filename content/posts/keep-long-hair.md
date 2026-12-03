@@ -1,16 +1,16 @@
 ---
-title: '决定留长发的第二个月'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['流水账']
-date: '2021-09-08'
-slug: 'keep-long-hair'
-summary: '决定把头发留长几乎就是一瞬间的想法，我称之为迟到的叛逆。'
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:02:33.230Z'
-page_id: '008942a8-ec5c-49eb-8201-df1bb00fb7ab'
-icon: '🪡'
+title: "决定留长发的第二个月"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["流水账"]
+date: "2021-09-08"
+slug: "keep-long-hair"
+summary: "决定把头发留长几乎就是一瞬间的想法，我称之为迟到的叛逆。"
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:02:33.230Z"
+page_id: "008942a8-ec5c-49eb-8201-df1bb00fb7ab"
+icon: "🪡"
 ---
 
 上一次剪头发是 7 月 3 号，之后我就决定把头发留长一次试试看。迫于脸型的原因，我一直喜欢稍长一点的头发，但从小到大家里和学校都无法让我如愿。大一时期我终于把头发留的足够长了一次，可和老妈打视频电话第一句话永远都是让我去剪头发💇。于是大一上学期的冬天，我终于确定了未来几年两边推掉，顶上打薄的发型（这么一想似乎大部分男生都是这种发型）。

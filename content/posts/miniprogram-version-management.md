@@ -1,16 +1,16 @@
 ---
-title: '如何更优雅得管理小程序版本'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序', 'Node.js', '工程化', 'CICD']
-date: '2021-03-12'
-slug: 'miniprogram-version-management'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:03.340Z'
-page_id: 'bd24e5bb-1a14-4947-b458-fbf4d902db35'
-icon: '🏓'
+title: "如何更优雅得管理小程序版本"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序", "Node.js", "工程化", "CICD"]
+date: "2021-03-12"
+slug: "miniprogram-version-management"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:03.340Z"
+page_id: "bd24e5bb-1a14-4947-b458-fbf4d902db35"
+icon: "🏓"
 ---
 
 最近我也是从头开发了一个小程序，其中最 boring 的大概就是发版。而在开发过程中，我也在发布版本这件事上琢磨了很久，目前总算是搞了个似乎不赖的方法。下面就按照开发流程讲一下我的心路历程。
@@ -22,11 +22,11 @@ icon: '🏓'
 ```javascript
 // config/env.js
 // 可以根据自己的需要定义各种环境。比如我们定义了 DEV, STAGING, PROD 三种
-export const ENV = 'DEV';
+export const ENV = "DEV";
 
 // config/constnts.js
-import { ENV } from './env';
-export const BASE_URL_API = ENV === 'DEV' ? 测试接口 : 正式接口;
+import { ENV } from "./env";
+export const BASE_URL_API = ENV === "DEV" ? 测试接口 : 正式接口;
 ```
 
 每次发布新版时，都只需要更改 `ENV` 的值即可实现环境切换。
@@ -51,8 +51,8 @@ export const BASE_URL_API = ENV === 'DEV' ? 测试接口 : 正式接口;
 因此 `config/env.js` 中需要维护两个常量：
 
 ```javascript
-export const ENV = 'DEV';
-export const VERSION = '2.1.3.d1';
+export const ENV = "DEV";
+export const VERSION = "2.1.3.d1";
 ```
 
 至此，测试人员可以精确得针对某个版本的 Bug 进行记录，开发人员修复后，也可以记录在哪个版本修复完毕，方便进行回测。Nice！
@@ -95,43 +95,43 @@ export const VERSION = '2.1.3.d1';
 话不多说直接放代码。脚本非常简单，就不做过多解释了。
 
 ```javascript
-const fs = require('fs');
-const ci = require('miniprogram-ci');
-const { appid } = require('./project.config.json');
-const { ENV, MAJOR_VERSION, ADORN_VERSION } = require('./src/config/env.cjs');
+const fs = require("fs");
+const ci = require("miniprogram-ci");
+const { appid } = require("./project.config.json");
+const { ENV, MAJOR_VERSION, ADORN_VERSION } = require("./src/config/env.cjs");
 
 // =============================================================================
 // 计算版本
 // =============================================================================
 
-const specifiedEnv = process.argv[2] || 'DEV';
+const specifiedEnv = process.argv[2] || "DEV";
 const specifiedMajorVersion = process.argv[3];
 const specifiedAdornVersion = process.argv[4];
 
 const buildFullVersion = (env, major, adorn) => `${env}-${major}-${adorn}`;
 
 console.log(
-  '\x1b[36m%s\x1b[0m',
+  "\x1b[36m%s\x1b[0m",
   `Original Version: ${buildFullVersion(ENV, MAJOR_VERSION, ADORN_VERSION)}`,
 );
 
 const nextEnv = (() => {
   if (!specifiedEnv) return ENV;
 
-  if (['DEV', 'd', '1'].includes(specifiedEnv)) {
-    return 'DEV';
-  } else if (['STAGING', 's', '2'].includes(specifiedEnv)) {
-    return 'STAGING';
-  } else if (['PROD', 'p', '3'].includes(specifiedEnv)) {
-    return 'PROD';
+  if (["DEV", "d", "1"].includes(specifiedEnv)) {
+    return "DEV";
+  } else if (["STAGING", "s", "2"].includes(specifiedEnv)) {
+    return "STAGING";
+  } else if (["PROD", "p", "3"].includes(specifiedEnv)) {
+    return "PROD";
   } else {
-    throw 'ERROR ENV!';
+    throw "ERROR ENV!";
   }
 })();
 const nextMajorVersion = specifiedMajorVersion ? specifiedMajorVersion : MAJOR_VERSION;
 const nextAdornVersion = (() => {
   // 如果是生产环境，则此版本号永远为 0
-  if (nextEnv === 'PROD') {
+  if (nextEnv === "PROD") {
     return 0;
   }
   // 判断主版本和环境是否变化，如果变化，则重置为 1
@@ -145,16 +145,16 @@ const nextAdornVersion = (() => {
 })();
 
 const nextFullVersion = buildFullVersion(nextEnv, nextMajorVersion, nextAdornVersion);
-console.log('\x1b[36m%s\x1b[0m', `Next Version: ${nextFullVersion}\n`);
+console.log("\x1b[36m%s\x1b[0m", `Next Version: ${nextFullVersion}\n`);
 
 // =============================================================================
 // 生成环境变量的配置文件
 // =============================================================================
 
-console.log('\x1b[36m%s\x1b[0m', `Generating the env configuration file...`);
+console.log("\x1b[36m%s\x1b[0m", `Generating the env configuration file...`);
 
 fs.writeFileSync(
-  './src/config/env.cjs',
+  "./src/config/env.cjs",
   `module.exports = {
   ENV: '${nextEnv}',
   MAJOR_VERSION: '${nextMajorVersion}',
@@ -163,26 +163,26 @@ fs.writeFileSync(
 );
 
 fs.writeFileSync(
-  'src/config/env.js',
+  "src/config/env.js",
   `export const ENV = '${nextEnv}';
 export const MAJOR_VERSION = '${nextMajorVersion}';
 export const ADORN_VERSION = '${nextAdornVersion}';\n`,
 );
 
-console.log('\x1b[32m%s\x1b[0m', `Configuration file generated!\n`);
+console.log("\x1b[32m%s\x1b[0m", `Configuration file generated!\n`);
 
 // =============================================================================
 // 上传
 // =============================================================================
 
-console.log('\x1b[36m%s\x1b[0m', `Ready to upload...`);
+console.log("\x1b[36m%s\x1b[0m", `Ready to upload...`);
 
 const project = new ci.Project({
   appid,
-  type: 'miniProgram',
-  projectPath: './src',
-  privateKeyPath: './mp-upload.private.key',
-  ignores: ['**/*.d.ts', '**/*.md'],
+  type: "miniProgram",
+  projectPath: "./src",
+  privateKeyPath: "./mp-upload.private.key",
+  ignores: ["**/*.d.ts", "**/*.md"],
 });
 
 (async () => {
@@ -200,7 +200,7 @@ const project = new ci.Project({
     onProgressUpdate() {},
   });
 
-  console.log('\x1b[32m%s\x1b[0m', `Uploaded! New version is: ${nextFullVersion}`);
+  console.log("\x1b[32m%s\x1b[0m", `Uploaded! New version is: ${nextFullVersion}`);
 
   process.exit();
 })();
@@ -209,9 +209,9 @@ const project = new ci.Project({
 因此 `config/env.js` 内容也就变成了：
 
 ```javascript
-export const ENV = 'DEV';
-export const MAJOR_VERSION = '2.1.3';
-export const ADORN_VERSION = '2';
+export const ENV = "DEV";
+export const MAJOR_VERSION = "2.1.3";
+export const ADORN_VERSION = "2";
 ```
 
 接着，我们可以在 package.json 中添加一条命令，这样就可以通过 npm 调用了：

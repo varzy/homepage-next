@@ -1,16 +1,16 @@
 ---
-title: '再寻 Through The Dark'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['音乐', '精选']
-date: '2021-09-27'
-slug: 'threejs-demo-through-the-dark'
+title: "再寻 Through The Dark"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["音乐", "精选"]
+date: "2021-09-27"
+slug: "threejs-demo-through-the-dark"
 summary: "‘Through The Dark’ was written by Hilltop Hoods' Pressure (aka Dan Smith) for his young son Liam who was diagnosed with leukaemia."
-last_edited_time: '2026-08-18T17:46:00.000Z'
-last_fetched_time: '2026-08-18T18:02:27.889Z'
-page_id: '5a559705-8971-4fe2-95d6-7518f19b9204'
-icon: '🌑'
+last_edited_time: "2026-08-18T17:46:00.000Z"
+last_fetched_time: "2026-08-18T18:02:27.889Z"
+page_id: "5a559705-8971-4fe2-95d6-7518f19b9204"
+icon: "🌑"
 ---
 
 今天和同事偶然聊起 [Three.js](http://threejs.org/) 这个框架，突然回忆起第一次进入官网时的某个 Demo 给我留下的震撼。

@@ -1,16 +1,16 @@
 ---
-title: 'Vue (Router) 项目在子路径部署'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Vue', 'CICD']
-date: '2020-03-27'
-slug: 'vue-router-deploy-sub-dir'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:49.017Z'
-page_id: '19275676-eee2-4b8d-8d42-7b744a0b2197'
-icon: '🎬'
+title: "Vue (Router) 项目在子路径部署"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Vue", "CICD"]
+date: "2020-03-27"
+slug: "vue-router-deploy-sub-dir"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:49.017Z"
+page_id: "19275676-eee2-4b8d-8d42-7b744a0b2197"
+icon: "🎬"
 ---
 
 ## 方案一：hash 模式

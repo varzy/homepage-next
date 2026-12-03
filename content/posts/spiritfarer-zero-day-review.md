@@ -1,16 +1,16 @@
 ---
-title: 'Spiritfarer 零日评测'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '评测']
-date: '2021-09-04'
-slug: 'spiritfarer-zero-day-review'
-summary: '一款让我这种不太能玩得动的老年人一下子肝了 8 个小时的宝藏游戏。'
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:02:34.527Z'
-page_id: 'a662a70a-2baf-4c28-860e-e4f93bebceeb'
-icon: '🕹️'
+title: "Spiritfarer 零日评测"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "评测"]
+date: "2021-09-04"
+slug: "spiritfarer-zero-day-review"
+summary: "一款让我这种不太能玩得动的老年人一下子肝了 8 个小时的宝藏游戏。"
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:02:34.527Z"
+page_id: "a662a70a-2baf-4c28-860e-e4f93bebceeb"
+icon: "🕹️"
 ---
 
 买了个 Steam 游戏 Spiritfarer，中文译名灵魂摆渡者 / 灵魂旅人。从买到现在玩了 8 个小时，我也斗胆做个简单的零日评测。

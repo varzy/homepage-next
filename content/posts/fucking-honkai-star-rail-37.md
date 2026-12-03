@@ -1,16 +1,16 @@
 ---
-title: '爆笑向锐评星穹铁道 3.7'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '评测']
-date: '2026-04-17'
-slug: 'fucking-honkai-star-rail-37'
-summary: '崩铁项目组的 AI 已经脱离了 Transformer 模型的限制，有了真正的思想。'
-last_edited_time: '2026-08-18T17:41:00.000Z'
-last_fetched_time: '2026-08-18T17:59:55.844Z'
-page_id: '345dc9c0-364a-8036-a803-f1b58b643b96'
-icon: '🎈'
+title: "爆笑向锐评星穹铁道 3.7"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "评测"]
+date: "2026-04-17"
+slug: "fucking-honkai-star-rail-37"
+summary: "崩铁项目组的 AI 已经脱离了 Transformer 模型的限制，有了真正的思想。"
+last_edited_time: "2026-08-18T17:41:00.000Z"
+last_fetched_time: "2026-08-18T17:59:55.844Z"
+page_id: "345dc9c0-364a-8036-a803-f1b58b643b96"
+icon: "🎈"
 ---
 
 3.7 的剧情我点开又关掉反反复复好几遍了，折磨，太特么折磨了。这会刚把铁墓打完，咱也是亲自品尝了这坨不明所以的狗屎，实在是力竭了，后面的剧情以后再说吧。

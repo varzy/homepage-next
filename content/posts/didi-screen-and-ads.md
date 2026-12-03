@@ -1,16 +1,16 @@
 ---
-title: '网约车副驾后面的屏幕'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['流水账']
-date: '2021-08-27'
-slug: 'didi-screen-and-ads'
-summary: '我不得不一边感到烦躁，一边感叹某些无良产品经理的鬼才。'
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:02:36.469Z'
-page_id: '2a14eb34-6ff8-480d-b329-80f6bf6af014'
-icon: '👑'
+title: "网约车副驾后面的屏幕"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["流水账"]
+date: "2021-08-27"
+slug: "didi-screen-and-ads"
+summary: "我不得不一边感到烦躁，一边感叹某些无良产品经理的鬼才。"
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:02:36.469Z"
+page_id: "2a14eb34-6ff8-480d-b329-80f6bf6af014"
+icon: "👑"
 ---
 
 今晚打车回家，我像往常一样坐在后排，却发现滴滴给副驾后面挂了块屏幕，轮播滴滴的内部宣传视频和一些正能量视频。我不是个很喜欢抠手机的人，更何况白天对着电脑工作了一天，晚上更是一刻都不想再看任何会发出光电辐射的玩意儿。可我摸了一圈，当然找不到把屏幕关闭的按钮，问司机师傅，师傅也表示这玩意关不掉。好家伙，合着是《1984》里的电幕啊！

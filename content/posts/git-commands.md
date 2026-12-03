@@ -1,16 +1,16 @@
 ---
-title: 'Git 命令速览'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2020-03-27'
-slug: 'git-commands'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:05.313Z'
-page_id: '4adbd600-cca4-4c09-845b-0790d95916e2'
-icon: '🛤️'
+title: "Git 命令速览"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2020-03-27"
+slug: "git-commands"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:05.313Z"
+page_id: "4adbd600-cca4-4c09-845b-0790d95916e2"
+icon: "🛤️"
 ---
 
 以 `{}` 包裹的为必填参数，以 `[]` 包裹的为可选参数。

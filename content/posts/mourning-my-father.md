@@ -1,16 +1,16 @@
 ---
-title: '悼念父亲'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2025-05-24'
-slug: 'mourning-my-father'
-summary: '父亲是个伟大的人吗？不是。我能比父亲做得更好吗？绝对不能。'
-last_edited_time: '2026-08-18T17:42:00.000Z'
-last_fetched_time: '2026-08-18T18:00:36.428Z'
-page_id: '1fcdc9c0-364a-80d9-a9fa-cddf9158d6d8'
-icon: '☁️'
+title: "悼念父亲"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2025-05-24"
+slug: "mourning-my-father"
+summary: "父亲是个伟大的人吗？不是。我能比父亲做得更好吗？绝对不能。"
+last_edited_time: "2026-08-18T17:42:00.000Z"
+last_fetched_time: "2026-08-18T18:00:36.428Z"
+page_id: "1fcdc9c0-364a-80d9-a9fa-cddf9158d6d8"
+icon: "☁️"
 ---
 
 现在是 2025 年 5 月 23 日晚上 9 点半，过去的 36 小时对我来说就像梦一样漫长和不真切。

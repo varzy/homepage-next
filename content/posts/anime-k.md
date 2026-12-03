@@ -1,16 +1,16 @@
 ---
-title: '《K》'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['动画']
-date: '2022-05-11'
-slug: 'anime-k'
-summary: '我的中二病至今仍未痊愈，大概已经是终生顽疾了。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:48.893Z'
-page_id: 'ae72fbe9-f112-4854-a090-3b741f35fd2f'
-icon: '⛱️'
+title: "《K》"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["动画"]
+date: "2022-05-11"
+slug: "anime-k"
+summary: "我的中二病至今仍未痊愈，大概已经是终生顽疾了。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:48.893Z"
+page_id: "ae72fbe9-f112-4854-a090-3b741f35fd2f"
+icon: "⛱️"
 ---
 
 > 我的中二病至今仍未痊愈，大概已经是终生顽疾了。

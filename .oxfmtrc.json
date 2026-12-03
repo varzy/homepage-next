@@ -6,6 +6,15 @@
   "sortTailwindcss": true,
   "sortImports": { "newlinesBetween": false },
   "overrides": [
-    { "files": ["**/*.md", "**/*.mdx"], "options": { "embeddedLanguageFormatting": "off" } }
+    {
+      "files": ["**/*.md", "**/*.mdx"],
+      "options": {
+        "objectWrap": "preserve",
+        "sortTailwindcss": true,
+        "sortImports": false,
+        "singleQuote": false,
+        "embeddedLanguageFormatting": "auto"
+      }
+    }
   ]
 }

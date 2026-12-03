@@ -1,16 +1,16 @@
 ---
-title: '节流，防抖'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript']
-date: '2020-05-11'
-slug: 'js-debounce-throttle'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:28.092Z'
-page_id: '2e170469-d4be-446e-bfc2-5c462e74c33b'
-icon: '❄️'
+title: "节流，防抖"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript"]
+date: "2020-05-11"
+slug: "js-debounce-throttle"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:28.092Z"
+page_id: "2e170469-d4be-446e-bfc2-5c462e74c33b"
+icon: "❄️"
 ---
 
 ## 防抖(debounce)

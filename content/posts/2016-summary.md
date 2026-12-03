@@ -1,16 +1,16 @@
 ---
-title: '2016 年度总结'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['年终总结']
-date: '2016-12-31'
-slug: '2016-summary'
-summary: '我的第一篇年度总结。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:38.069Z'
-page_id: 'a65902e3-cfbd-4bf3-8980-bd1b2624681e'
-icon: '🔍'
+title: "2016 年度总结"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["年终总结"]
+date: "2016-12-31"
+slug: "2016-summary"
+summary: "我的第一篇年度总结。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:38.069Z"
+page_id: "a65902e3-cfbd-4bf3-8980-bd1b2624681e"
+icon: "🔍"
 ---
 
 其实写这篇文章也算是跟风。平时关注的一些博主也都在写年度总结，各种 App 也推出自家的年终总结活动。我大致回想了一下今年发生的事情，其实感觉还是蛮精彩的。小李子终获小金人，魏则西，雷洋，守望先锋发售，魔兽电影，快播二审，魔兽世界推出月卡，和女友一起看了《你的名字。》，考研当晚被困电梯半小时……这么多有趣的事情，索性我也写一篇自己的总结吧。

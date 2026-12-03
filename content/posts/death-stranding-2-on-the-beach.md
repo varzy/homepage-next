@@ -1,16 +1,16 @@
 ---
-title: '死亡搁浅2：好玩，且让一代跌上神坛'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '评测']
-date: '2025-08-11'
-slug: 'death-stranding-2-on-the-beach'
-summary: '玩二代之前，我给一代打 10 分。玩二代之后，我给二代打 10 分，给一代打 11 分。'
-last_edited_time: '2026-08-18T17:42:00.000Z'
-last_fetched_time: '2026-08-18T18:00:25.259Z'
-page_id: '23fdc9c0-364a-80d7-9ed6-f3bebfc700df'
-icon: '🚲'
+title: "死亡搁浅2：好玩，且让一代跌上神坛"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "评测"]
+date: "2025-08-11"
+slug: "death-stranding-2-on-the-beach"
+summary: "玩二代之前，我给一代打 10 分。玩二代之后，我给二代打 10 分，给一代打 11 分。"
+last_edited_time: "2026-08-18T17:42:00.000Z"
+last_fetched_time: "2026-08-18T18:00:25.259Z"
+page_id: "23fdc9c0-364a-80d7-9ed6-f3bebfc700df"
+icon: "🚲"
 ---
 
 ![92lOZa5pdNWfE8V.jpg](https://cdn.varzy.me/legacy/2025/08/11/92lOZa5pdNWfE8V.jpg)

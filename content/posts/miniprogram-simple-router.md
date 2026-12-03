@@ -1,16 +1,16 @@
 ---
-title: '微信小程序构建简单的路由系统'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2021-01-28'
-slug: 'miniprogram-simple-router'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:06.581Z'
-page_id: '78d0d43e-be92-4e50-8b1b-2823d5c13d57'
-icon: '🥈'
+title: "微信小程序构建简单的路由系统"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2021-01-28"
+slug: "miniprogram-simple-router"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:06.581Z"
+page_id: "78d0d43e-be92-4e50-8b1b-2823d5c13d57"
+icon: "🥈"
 ---
 
 ## 痛点 & 目标
@@ -50,7 +50,7 @@ export const Routes = {
 新建 `utils/route.js`。
 
 ```javascript
-import { Routes } from '../config/routes';
+import { Routes } from "../config/routes";
 
 /**
  * 构建 url 参数
@@ -59,8 +59,8 @@ import { Routes } from '../config/routes';
 export const buildParams = (params) => {
   let fullParamStr;
   if (!params) {
-    fullParamStr = '';
-  } else if (typeof params === 'string') {
+    fullParamStr = "";
+  } else if (typeof params === "string") {
     fullParamStr = params;
   } else {
     fullParamStr = Object.keys(params)
@@ -68,7 +68,7 @@ export const buildParams = (params) => {
         const prefix = index === 0 ? `?` : `&`;
         return `${prefix}${key}=${params[key]}`;
       })
-      .join('');
+      .join("");
   }
 
   return fullParamStr;
@@ -81,7 +81,7 @@ export const buildParams = (params) => {
 const generateRoute = (method) => (routeName, params, events) => {
   const routePath = Routes[routeName];
   if (!routePath) {
-    console.error(`The RouteName must be one of: ${Object.keys(Routes).join(', ')}`);
+    console.error(`The RouteName must be one of: ${Object.keys(Routes).join(", ")}`);
     return;
   }
 
@@ -107,18 +107,18 @@ export default { switchTab, reLaunch, navigateTo, redirectTo };
 使用示例：
 
 ```javascript
-import { navigateTo, reLaunch } from '../utils/route';
+import { navigateTo, reLaunch } from "../utils/route";
 
 // 简单跳转
-navigateTo('Register');
+navigateTo("Register");
 
 // 传入字符型作为参数
-reLaunch('Index', `?withMessage=${this.data.message}`);
+reLaunch("Index", `?withMessage=${this.data.message}`);
 
 // 传入对象作为参数。同时支持 eventChannel 配置
 navigateTo(
-  'Address',
-  { id: this.data.id, pageType: 'EDIT', jumpBack: 'Y' },
+  "Address",
+  { id: this.data.id, pageType: "EDIT", jumpBack: "Y" },
   // 需要在 Address 中触发 eventChannel.emit('edited')
   { edited: this.refreshAddress.bind(this) },
 );

@@ -1,16 +1,16 @@
 ---
-title: '《十三机兵防卫圈》'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '评测']
-date: '2026-07-11'
-slug: '13-sentinels-aegis-rim'
-summary: '多说无益，我向全世界安利《十三机兵防卫圈》，期待你 to the last battle.'
-last_edited_time: '2026-08-18T17:41:00.000Z'
-last_fetched_time: '2026-08-18T17:59:41.255Z'
-page_id: '39adc9c0-364a-8080-b388-dcdc44f78d56'
-icon: '🤖'
+title: "《十三机兵防卫圈》"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "评测"]
+date: "2026-07-11"
+slug: "13-sentinels-aegis-rim"
+summary: "多说无益，我向全世界安利《十三机兵防卫圈》，期待你 to the last battle."
+last_edited_time: "2026-08-18T17:41:00.000Z"
+last_fetched_time: "2026-08-18T17:59:41.255Z"
+page_id: "39adc9c0-364a-8080-b388-dcdc44f78d56"
+icon: "🤖"
 ---
 
 > 如有有一天有人跟我说，“这个世界上没有游戏是不能做解说视频的”，我会毫不犹豫的告诉他，《十三机兵防卫圈》 —— [只属于电子游戏“满分奇迹“，向全世界安利《十三机兵防卫圈》！](https://www.bilibili.com/video/BV1GU4y1g7Mt)

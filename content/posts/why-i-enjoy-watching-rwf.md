@@ -1,16 +1,16 @@
 ---
-title: '我为什么喜欢看魔兽团本首杀'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '游戏人生']
-date: '2026-09-04'
-slug: 'why-i-enjoy-watching-rwf'
-summary: '除了工作，我们很难看到 25 个人一起克服同一个难题。'
-last_edited_time: '2026-09-04T08:11:00.000Z'
-last_fetched_time: '2026-09-04T08:11:32.583Z'
-page_id: '3d0dc9c0-364a-8005-a14a-cafa3a051d2b'
-icon: '🥇'
+title: "我为什么喜欢看魔兽团本首杀"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "游戏人生"]
+date: "2026-09-04"
+slug: "why-i-enjoy-watching-rwf"
+summary: "除了工作，我们很难看到 25 个人一起克服同一个难题。"
+last_edited_time: "2026-09-04T08:11:00.000Z"
+last_fetched_time: "2026-09-04T08:11:32.583Z"
+page_id: "3d0dc9c0-364a-8005-a14a-cafa3a051d2b"
+icon: "🥇"
 ---
 
 首先祝贺 Liquid 拿下 12.1 团本首杀，赢得五连冠。

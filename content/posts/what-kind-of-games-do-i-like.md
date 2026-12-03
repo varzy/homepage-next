@@ -1,16 +1,16 @@
 ---
-title: '我喜欢什么样的游戏'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '随想']
-date: '2024-07-25'
-slug: 'what-kind-of-games-do-i-like'
-summary: '届到了，我届到了。'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:00:45.599Z'
-page_id: '0648e3e8-274a-4b88-a994-d53dbd16f0dd'
-icon: '🛤️'
+title: "我喜欢什么样的游戏"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "随想"]
+date: "2024-07-25"
+slug: "what-kind-of-games-do-i-like"
+summary: "届到了，我届到了。"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:00:45.599Z"
+page_id: "0648e3e8-274a-4b88-a994-d53dbd16f0dd"
+icon: "🛤️"
 ---
 
 前几天终于通关了死亡搁浅导剪版，通关的那天震撼至极，不能平复，以至于后面几天的通勤路上一直在循环播放死亡搁浅的 OST。

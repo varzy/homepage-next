@@ -1,16 +1,16 @@
 ---
-title: '我的桌面工程学'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['软件', '生产力', '外设']
-date: '2019-12-22'
-slug: 'my-desktop'
-summary: '当我第一次注重桌面体验。'
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:05:23.230Z'
-page_id: '45c832f0-49a6-46b8-9285-e28315fd9dbb'
-icon: '♠️'
+title: "我的桌面工程学"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["软件", "生产力", "外设"]
+date: "2019-12-22"
+slug: "my-desktop"
+summary: "当我第一次注重桌面体验。"
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:05:23.230Z"
+page_id: "45c832f0-49a6-46b8-9285-e28315fd9dbb"
+icon: "♠️"
 ---
 
 ## **硬件篇**

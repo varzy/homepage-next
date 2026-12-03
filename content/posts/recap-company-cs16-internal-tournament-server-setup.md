@@ -1,16 +1,16 @@
 ---
-title: '回顾公司的 CS1.6 内部赛：服务器架设'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', 'Windows']
-date: '2026-09-23'
-slug: 'recap-company-cs16-internal-tournament-server-setup'
-summary: '上一篇聊完了我们是怎么把比赛现场播出去的，这一篇来聊聊怎么玩起来。'
-last_edited_time: '2026-09-23T09:30:00.000Z'
-last_fetched_time: '2026-09-23T09:30:47.946Z'
-page_id: '3e2dc9c0-364a-809a-ab43-c22c54274ccf'
-icon: '⛸️'
+title: "回顾公司的 CS1.6 内部赛：服务器架设"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "Windows"]
+date: "2026-09-23"
+slug: "recap-company-cs16-internal-tournament-server-setup"
+summary: "上一篇聊完了我们是怎么把比赛现场播出去的，这一篇来聊聊怎么玩起来。"
+last_edited_time: "2026-09-23T09:30:00.000Z"
+last_fetched_time: "2026-09-23T09:30:47.946Z"
+page_id: "3e2dc9c0-364a-809a-ab43-c22c54274ccf"
+icon: "⛸️"
 ---
 
 上一篇 [回顾公司的 CS1.6 内部赛：直播方案](https://varzy.me/posts/recap-company-cs16-internal-tournament-live-streaming-plan) 聊完了我们是怎么把比赛现场播出去的，这一篇来聊聊怎么玩起来。

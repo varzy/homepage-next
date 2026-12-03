@@ -1,16 +1,16 @@
 ---
-title: '使用 Colima 替代 Docker Desktop'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Docker', 'MacOS']
-date: '2022-06-09'
-slug: 'colima-replace-docker-desktop'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:41.454Z'
-page_id: 'a1f214cb-8dfa-4644-ad8c-c90e00b969ea'
-icon: '🎴'
+title: "使用 Colima 替代 Docker Desktop"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Docker", "MacOS"]
+date: "2022-06-09"
+slug: "colima-replace-docker-desktop"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:41.454Z"
+page_id: "a1f214cb-8dfa-4644-ad8c-c90e00b969ea"
+icon: "🎴"
 ---
 
 Dcoker Desktop 前段时间开始对企业用户收费了，由于我都是使用自己的 Mac 笔记本办公，这就导致我也不能在公司使用 Docker Desktop，因此我就开始寻求 Docker Desktop 的替代品。

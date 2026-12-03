@@ -1,16 +1,16 @@
 ---
-title: '回忆一份「痛苦」的工作经历'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '我记得', '工作']
-date: '2022-08-02'
-slug: 'painful-work-experience'
-summary: '在我离开 Z 再次工作两年有余，我却开始觉得那次选择似乎也没有错得那么离谱。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:39.866Z'
-page_id: 'a93779a5-9151-44e4-ad3f-78bd5e36cff7'
-icon: '🧨'
+title: "回忆一份「痛苦」的工作经历"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "我记得", "工作"]
+date: "2022-08-02"
+slug: "painful-work-experience"
+summary: "在我离开 Z 再次工作两年有余，我却开始觉得那次选择似乎也没有错得那么离谱。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:39.866Z"
+page_id: "a93779a5-9151-44e4-ad3f-78bd5e36cff7"
+icon: "🧨"
 ---
 
 熟悉我的人都知道，我常把天津某公司 (后文简称 Z) 的工作经历视为工作以来做过的最错误的选择。那一年里我经历了极其严重的 PUA 和加班，更蛋疼的是，当时团队里最差(sha)劲(x)的人正好是我的直属领导。而且因为天津的低工资，我重新回到北京找工作时也很难要到满意的薪资。

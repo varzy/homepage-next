@@ -1,16 +1,16 @@
 ---
-title: '更改 Git 提交记录中的名称和邮箱'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2020-03-27'
-slug: 'git-change-history-name-and-email'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:03.770Z'
-page_id: '9fdf779b-45fe-4a6a-96f3-d182aaba9e5e'
-icon: '⛵'
+title: "更改 Git 提交记录中的名称和邮箱"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2020-03-27"
+slug: "git-change-history-name-and-email"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:03.770Z"
+page_id: "9fdf779b-45fe-4a6a-96f3-d182aaba9e5e"
+icon: "⛵"
 ---
 
 ```bash

@@ -1,16 +1,16 @@
 ---
-title: '世界需要七休日'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '随想']
-date: '2025-08-12'
-slug: 'sunday-everyday'
-summary: '快乐的猪，还是痛苦的苏格拉底？'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:23.002Z'
-page_id: '1ecdc9c0-364a-80b9-ad60-ef46255ba761'
-icon: '🛫'
+title: "世界需要七休日"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "随想"]
+date: "2025-08-12"
+slug: "sunday-everyday"
+summary: "快乐的猪，还是痛苦的苏格拉底？"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:23.002Z"
+page_id: "1ecdc9c0-364a-80b9-ad60-ef46255ba761"
+icon: "🛫"
 ---
 
 我常在游戏影视作品里看到一类相似的故事，比如《火影忍者》里的大筒木辉夜的无限月读，《女神异闻录5》中丸喜拓人执意要创造的新世界，《新世纪福音战士》里的橙汁计划，《黑客帝国》中的红蓝药丸，以及《崩坏：星穹铁道》匹诺康尼版本中星期日尝试借助秩序星神塑造的美梦。而今年上半年发售的《光与影：33号远征队》似乎又演绎了一遍这样的主题。

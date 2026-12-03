@@ -1,16 +1,16 @@
 ---
-title: '逼仄感'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2026-02-09'
-slug: 'four-dimensional-space'
-summary: '我们有独属于我们的「四维空泡」，我仅希望这些空泡能慢一些划过这片土地。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T17:59:58.989Z'
-page_id: '301dc9c0-364a-803a-a0d4-d09722cf72cc'
-icon: '💉'
+title: "逼仄感"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2026-02-09"
+slug: "four-dimensional-space"
+summary: "我们有独属于我们的「四维空泡」，我仅希望这些空泡能慢一些划过这片土地。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T17:59:58.989Z"
+page_id: "301dc9c0-364a-803a-a0d4-d09722cf72cc"
+icon: "💉"
 ---
 
 最近我的梯子挂掉了，全线飘红，唯一可用的手段就是常年插在备用机里的一张香港流量卡。我一瞬间感受到了一种逼仄感。

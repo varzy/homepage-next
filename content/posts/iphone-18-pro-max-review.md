@@ -1,16 +1,16 @@
 ---
-title: 'iPhone 18 Pro Max 上手体验'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['评测', 'Apple', '数码产品']
-date: '2026-10-09'
-slug: 'iphone-18-pro-max-review'
-summary: '这是一次「违心」的换机。'
-last_edited_time: '2026-10-09T07:04:00.000Z'
-last_fetched_time: '2026-10-09T08:38:42.121Z'
-page_id: '3f3dc9c0-364a-8027-b44c-fa0edb00d248'
-icon: '🛖'
+title: "iPhone 18 Pro Max 上手体验"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["评测", "Apple", "数码产品"]
+date: "2026-10-09"
+slug: "iphone-18-pro-max-review"
+summary: "这是一次「违心」的换机。"
+last_edited_time: "2026-10-09T07:04:00.000Z"
+last_fetched_time: "2026-10-09T08:38:42.121Z"
+page_id: "3f3dc9c0-364a-8027-b44c-fa0edb00d248"
+icon: "🛖"
 ---
 
 这是一次「违心」的换机。

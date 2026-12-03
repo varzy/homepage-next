@@ -1,16 +1,16 @@
 ---
-title: '乐土号'
-category: 'Nebulous'
-type: 'Post'
-status: 'Published'
-tags: ['梦']
-date: '2025-09-08'
-slug: 'elysium-oasis-ocean-liner'
-summary: '约翰掀开邮箱的盖子，里面空无一物。约翰拿起闹钟，拧了几圈发条，定了个半小时的倒计时。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:09.602Z'
-page_id: 'b7aac74c-41a4-4e09-ba4a-d5a7e339a198'
-icon: '🚢'
+title: "乐土号"
+category: "Nebulous"
+type: "Post"
+status: "Published"
+tags: ["梦"]
+date: "2025-09-08"
+slug: "elysium-oasis-ocean-liner"
+summary: "约翰掀开邮箱的盖子，里面空无一物。约翰拿起闹钟，拧了几圈发条，定了个半小时的倒计时。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:09.602Z"
+page_id: "b7aac74c-41a4-4e09-ba4a-d5a7e339a198"
+icon: "🚢"
 ---
 
 约翰敲了敲布朗中校的房门，女佣人开门的一瞬间，一股浓重的霉味和臭味扑面而来，约翰觉得自己又经历了一遍死亡。他下意识地想掩住鼻子，可抬手的那一瞬间又觉得这样有些失礼，于是假装挠了一下脖子。

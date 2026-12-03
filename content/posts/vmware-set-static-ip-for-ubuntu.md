@@ -1,16 +1,16 @@
 ---
-title: 'VMware 下给 Ubuntu 18.04 设置静态 IP'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Linux']
-date: '2020-03-27'
-slug: 'vmware-set-static-ip-for-ubuntu'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:39.341Z'
-page_id: 'd3dfd778-7e0f-4072-8cb7-b77c47e573c4'
-icon: '✒️'
+title: "VMware 下给 Ubuntu 18.04 设置静态 IP"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Linux"]
+date: "2020-03-27"
+slug: "vmware-set-static-ip-for-ubuntu"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:39.341Z"
+page_id: "d3dfd778-7e0f-4072-8cb7-b77c47e573c4"
+icon: "✒️"
 ---
 
 参考文章:

@@ -1,16 +1,16 @@
 ---
-title: '拿到了 Notion Essentials Badge'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['软件', 'Notion']
-date: '2022-05-30'
-slug: 'notion-essentials-badge'
-summary: 'Notion Certified is a program for Notion power users to validate their skills for clients and peers.'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:46.082Z'
-page_id: '99c26cbc-8f55-4abb-834c-97fbd7cc4807'
-icon: '🥳'
+title: "拿到了 Notion Essentials Badge"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["软件", "Notion"]
+date: "2022-05-30"
+slug: "notion-essentials-badge"
+summary: "Notion Certified is a program for Notion power users to validate their skills for clients and peers."
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:46.082Z"
+page_id: "99c26cbc-8f55-4abb-834c-97fbd7cc4807"
+icon: "🥳"
 ---
 
 > Notion Certified is a program for Notion power users to validate their skills for clients and peers. Get certified and earn credentials to display across your digital footprints like email, Slack, LinkedIn, Reddit, and personal websites.

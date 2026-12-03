@@ -1,16 +1,16 @@
 ---
-title: 'JS 事件循环；宏任务，微任务，setTimeout'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript', '八股文']
-date: '2020-04-07'
-slug: 'js-eventloop'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:39.161Z'
-page_id: '19432983-024c-4bda-b71d-1318eb406037'
-icon: '🥎'
+title: "JS 事件循环；宏任务，微任务，setTimeout"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript", "八股文"]
+date: "2020-04-07"
+slug: "js-eventloop"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:39.161Z"
+page_id: "19432983-024c-4bda-b71d-1318eb406037"
+icon: "🥎"
 ---
 
 ## JS 事件循环
@@ -34,10 +34,10 @@ $.ajax({
   url: www.javascript.com,
   data: data,
   success: () => {
-    console.log('发送成功!');
+    console.log("发送成功!");
   },
 });
-console.log('代码执行结束');
+console.log("代码执行结束");
 ```
 
 1. ajax 请求进入 Event Table
@@ -58,24 +58,24 @@ console.log('代码执行结束');
 举例1：
 
 ```javascript
-setTimeout(() => console.log('setTimeout-1'), 0);
+setTimeout(() => console.log("setTimeout-1"), 0);
 
 async function todo1(params) {
-  console.log('todo1-await-above');
+  console.log("todo1-await-above");
   await Promise.resolve(99);
-  console.log('todo1-await-under');
+  console.log("todo1-await-under");
 }
 
 todo1();
 
 new Promise((resolve, reject) => {
-  console.log('promise-1');
+  console.log("promise-1");
   resolve();
 }).then((data) => {
-  console.log('promise-then-1');
+  console.log("promise-then-1");
 });
 
-console.log('end');
+console.log("end");
 
 // todo1-await-above
 // promise-1
@@ -108,25 +108,25 @@ console.log('end');
 举例2：
 
 ```javascript
-setTimeout(() => console.log('setTimeout-1'));
+setTimeout(() => console.log("setTimeout-1"));
 
 async function todo1(params) {
-  console.log('todo1-await-above');
+  console.log("todo1-await-above");
   // await Promise.resolve(99)
   await 123;
-  console.log('todo1-await-under');
+  console.log("todo1-await-under");
 }
 
 todo1();
 
 new Promise((resolve, reject) => {
-  console.log('promise-1');
+  console.log("promise-1");
   resolve();
 }).then((data) => {
-  console.log('promise-then-1');
+  console.log("promise-then-1");
 });
 
-console.log('end');
+console.log("end");
 
 // todo1-await-above
 // promise-1

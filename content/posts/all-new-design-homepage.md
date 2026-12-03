@@ -1,16 +1,16 @@
 ---
-title: '我的新版主页设计'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['个人主页']
-date: '2025-08-09'
-slug: 'all-new-design-homepage'
-summary: '希望你喜欢我的主页风格。'
-last_edited_time: '2026-08-18T17:42:00.000Z'
-last_fetched_time: '2026-08-18T18:00:26.851Z'
-page_id: '24adc9c0-364a-8006-bb2c-c9d392d67a62'
-icon: '🖨️'
+title: "我的新版主页设计"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["个人主页"]
+date: "2025-08-09"
+slug: "all-new-design-homepage"
+summary: "希望你喜欢我的主页风格。"
+last_edited_time: "2026-08-18T17:42:00.000Z"
+last_fetched_time: "2026-08-18T18:00:26.851Z"
+page_id: "24adc9c0-364a-8006-bb2c-c9d392d67a62"
+icon: "🖨️"
 ---
 
 最近给主页做了一次大的升级，代码层面的已经写了一篇文章：[升级了个人主页架构](https://varzy.me/posts/homepage-upgrading)，有兴趣的欢迎去看一看。相较于此，我更想聊一聊这一次在风格上的改进。

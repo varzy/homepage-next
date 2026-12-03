@@ -1,16 +1,16 @@
 ---
-title: '27 岁，我要重新活一遍'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2023-03-31'
-slug: 'my-27-years-of-age'
-summary: '明天又是个周六，我已经准备再找个公园走一走了。'
-last_edited_time: '2026-08-18T17:44:00.000Z'
-last_fetched_time: '2026-08-18T18:01:15.864Z'
-page_id: '4fe92f31-b090-4e9e-9ccc-c513b4d3eee7'
-icon: '💟'
+title: "27 岁，我要重新活一遍"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2023-03-31"
+slug: "my-27-years-of-age"
+summary: "明天又是个周六，我已经准备再找个公园走一走了。"
+last_edited_time: "2026-08-18T17:44:00.000Z"
+last_fetched_time: "2026-08-18T18:01:15.864Z"
+page_id: "4fe92f31-b090-4e9e-9ccc-c513b4d3eee7"
+icon: "💟"
 ---
 
 最近停更太久了，不管是 Telegram，Newsletter，还是这个博客，甚至是我的技术笔记。其实我没有重大的变故，我还是过着平平无奇的生活，但我也正在悄然改变。

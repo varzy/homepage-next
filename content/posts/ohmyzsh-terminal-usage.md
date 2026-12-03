@@ -1,16 +1,16 @@
 ---
-title: '使用 ohmyzsh 提升终端使用体验'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Terminal']
-date: '2021-11-27'
-slug: 'ohmyzsh-terminal-usage'
-summary: ''
-last_edited_time: '2026-08-18T17:46:00.000Z'
-last_fetched_time: '2026-08-18T18:02:14.313Z'
-page_id: '332a9dfa-7231-40af-899e-43639847c192'
-icon: '🧨'
+title: "使用 ohmyzsh 提升终端使用体验"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Terminal"]
+date: "2021-11-27"
+slug: "ohmyzsh-terminal-usage"
+summary: ""
+last_edited_time: "2026-08-18T17:46:00.000Z"
+last_fetched_time: "2026-08-18T18:02:14.313Z"
+page_id: "332a9dfa-7231-40af-899e-43639847c192"
+icon: "🧨"
 ---
 
 ## 安装 ohmyzsh

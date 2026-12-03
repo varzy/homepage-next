@@ -1,16 +1,16 @@
 ---
-title: 'iPhone 13 Pro 上手试玩'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['Apple', '评测', '数码产品', '流水账']
-date: '2021-09-24'
-slug: 'iphone-13-pro-review'
-summary: '希望我能陪伴这台手机多一点时间，也希望我能真的用上这三枚目前摸起来突兀无比的镜头，多记录一些值得老来下酒的回忆吧。'
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:02:30.000Z'
-page_id: '4fa43419-4ec9-4338-9649-378a8d583904'
-icon: '📱'
+title: "iPhone 13 Pro 上手试玩"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["Apple", "评测", "数码产品", "流水账"]
+date: "2021-09-24"
+slug: "iphone-13-pro-review"
+summary: "希望我能陪伴这台手机多一点时间，也希望我能真的用上这三枚目前摸起来突兀无比的镜头，多记录一些值得老来下酒的回忆吧。"
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:02:30.000Z"
+page_id: "4fa43419-4ec9-4338-9649-378a8d583904"
+icon: "📱"
 ---
 
 迫于老妈的手机已经旧的不能使了，我又想在这次十一回家之际把老妈的手机给置办好 (否则她就要去买华为、Vivo、Oppo)，因此这次“被逼无奈”只得赶在 13 系列首发之际进行换机，然后把我的 11 给我老妈用。

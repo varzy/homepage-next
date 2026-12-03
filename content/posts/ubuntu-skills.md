@@ -1,16 +1,16 @@
 ---
-title: 'Ubuntu 使用技巧及软件'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Linux']
-date: '2020-03-27'
-slug: 'ubuntu-skills'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:44.067Z'
-page_id: '6d832d86-e56a-4498-b391-012db20a8b25'
-icon: '🎸'
+title: "Ubuntu 使用技巧及软件"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Linux"]
+date: "2020-03-27"
+slug: "ubuntu-skills"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:44.067Z"
+page_id: "6d832d86-e56a-4498-b391-012db20a8b25"
+icon: "🎸"
 ---
 
 ## Fuck GFW

@@ -1,16 +1,16 @@
 ---
-title: '打工人如何应付 PPT'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['软件', '生产力']
-date: '2022-05-31'
-slug: 'how-to-make-ppt'
-summary: '不管做 PPT 是因为什么，总之希望同为打工人的你我一切顺利！🤗'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:44.604Z'
-page_id: '45fbf175-7b59-4884-8ed5-d071b86b7aed'
-icon: '👜'
+title: "打工人如何应付 PPT"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["软件", "生产力"]
+date: "2022-05-31"
+slug: "how-to-make-ppt"
+summary: "不管做 PPT 是因为什么，总之希望同为打工人的你我一切顺利！🤗"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:44.604Z"
+page_id: "45fbf175-7b59-4884-8ed5-d071b86b7aed"
+icon: "👜"
 ---
 
 不管是忽悠客户还是述职晋升，只要从事的工作需要和电脑打交道，就大概率逃不过偶尔做个 PPT 的命运。今年上半年我参加了公司的晋升答辩，自然也要做个 PPT，时间紧任务重，制作这个 PPT 几乎穷尽了我从大学开始积累的全部 PPT 经验。今天斗胆整理出来，希望能对同样可能面对 PPT 的你带来一些帮助。

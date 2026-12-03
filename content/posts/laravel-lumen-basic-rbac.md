@@ -1,16 +1,16 @@
 ---
-title: 'Laravel / Lumen 构建一个简单的 RBAC 系统'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Laravel', 'PHP']
-date: '2020-03-27'
-slug: 'laravel-lumen-basic-rbac'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:56.129Z'
-page_id: '6866dba4-df89-434a-9e1c-bdf259223549'
-icon: '🌇'
+title: "Laravel / Lumen 构建一个简单的 RBAC 系统"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Laravel", "PHP"]
+date: "2020-03-27"
+slug: "laravel-lumen-basic-rbac"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:56.129Z"
+page_id: "6866dba4-df89-434a-9e1c-bdf259223549"
+icon: "🌇"
 ---
 
 ## 分析

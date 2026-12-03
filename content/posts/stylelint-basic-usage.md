@@ -1,16 +1,16 @@
 ---
-title: '使用 Stylelint 规范样式代码'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['CSS', '工程化']
-date: '2021-10-05'
-slug: 'stylelint-basic-usage'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:23.512Z'
-page_id: 'daf51441-5527-4fca-b73b-cb1615d57093'
-icon: '🎣'
+title: "使用 Stylelint 规范样式代码"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["CSS", "工程化"]
+date: "2021-10-05"
+slug: "stylelint-basic-usage"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:23.512Z"
+page_id: "daf51441-5527-4fca-b73b-cb1615d57093"
+icon: "🎣"
 ---
 
 Stylelint 是一个强大和现代的 CSS 审查工具，有助于开发者推行统一的代码规范，避免样式错误，目前已经原生支持 CSS、Less、Sass 等语法。Stylelint 的 API 与 ESLint 高度一致，如果你使用过 ESLint，那么应该很容易就可以上手 Stylelint。
@@ -31,7 +31,7 @@ yarn add -D stylelint stylelint-config-standard
 
 ```javascript
 module.exports = {
-  extends: ['stylelint-config-standard'],
+  extends: ["stylelint-config-standard"],
 };
 ```
 
@@ -70,8 +70,8 @@ yarn add -D stylelint-order
 ```javascript
 // .stylelintrc.js
 module.exports = {
-  extends: ['stylelint-config-standard'],
-  plugins: ['stylelint-order'],
+  extends: ["stylelint-config-standard"],
+  plugins: ["stylelint-order"],
 };
 ```
 
@@ -80,11 +80,11 @@ module.exports = {
 ```javascript
 // .stylelintrc.js
 module.exports = {
-  extends: ['stylelint-config-standard'],
-  plugins: ['stylelint-order'],
+  extends: ["stylelint-config-standard"],
+  plugins: ["stylelint-order"],
   rules: {
-    'order/order': ['custom-properties', 'declarations'],
-    'order/properties-order': ['width', 'height'],
+    "order/order": ["custom-properties", "declarations"],
+    "order/properties-order": ["width", "height"],
   },
 };
 ```
@@ -106,8 +106,8 @@ stylelint-config-recess-order
 ```javascript
 // .stylelintrc.js
 module.exports = {
-  extends: ['stylelint-config-standard', 'stylelint-config-recess-order'],
-  plugins: ['stylelint-order'],
+  extends: ["stylelint-config-standard", "stylelint-config-recess-order"],
+  plugins: ["stylelint-order"],
 };
 ```
 
@@ -121,17 +121,17 @@ module.exports = {
 
 ```javascript
 module.exports = {
-  extends: ['stylelint-config-standard', 'stylelint-config-recess-order'],
-  plugins: ['stylelint-order'],
+  extends: ["stylelint-config-standard", "stylelint-config-recess-order"],
+  plugins: ["stylelint-order"],
   rules: {
     // 兼容微信小程序的自定义组件
-    'selector-type-no-unknown': [true, { ignoreTypes: ['page', 'scroll-view', 'block'] }],
+    "selector-type-no-unknown": [true, { ignoreTypes: ["page", "scroll-view", "block"] }],
     // 兼容 rpx 单位
-    'unit-no-unknown': [true, { ignoreUnits: ['rpx'] }],
+    "unit-no-unknown": [true, { ignoreUnits: ["rpx"] }],
     // 兼容部分 Sass 语法
-    'at-rule-no-unknown': [
+    "at-rule-no-unknown": [
       true,
-      { ignoreAtRules: ['function', 'if', 'else', 'for', 'each', 'include', 'mixin', 'return'] },
+      { ignoreAtRules: ["function", "if", "else", "for", "each", "include", "mixin", "return"] },
     ],
   },
 };

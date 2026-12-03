@@ -1,16 +1,16 @@
 ---
-title: '流量是互联网的终极答案吗'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2026-07-03'
-slug: 'is-traffic-the-ultimate-answer-for-the-internet'
-summary: '希望 iPhone 早日加上陀螺仪权限。'
-last_edited_time: '2026-08-18T17:41:00.000Z'
-last_fetched_time: '2026-08-18T17:59:44.126Z'
-page_id: '391dc9c0-364a-8079-94a2-f07091a1bd78'
-icon: '♥️'
+title: "流量是互联网的终极答案吗"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2026-07-03"
+slug: "is-traffic-the-ultimate-answer-for-the-internet"
+summary: "希望 iPhone 早日加上陀螺仪权限。"
+last_edited_time: "2026-08-18T17:41:00.000Z"
+last_fetched_time: "2026-08-18T17:59:44.126Z"
+page_id: "391dc9c0-364a-8079-94a2-f07091a1bd78"
+icon: "♥️"
 ---
 
 这几天每每打开 B 站，总能在首屏看到影视飓风的又一次 100 小时荒岛直播。我完全不感兴趣，也从来没点开过，直到今晚我才知道他们的直播出了状况。

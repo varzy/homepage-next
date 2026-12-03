@@ -1,16 +1,16 @@
 ---
-title: '升级了个人主页架构'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Nextjs', '个人主页', 'Notion']
-date: '2025-08-06'
-slug: 'homepage-upgrading'
-summary: '一入 Next 深似海，从此迁移是路人。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:32.317Z'
-page_id: '247dc9c0-364a-806f-9561-fef372d1cbff'
-icon: '🕠'
+title: "升级了个人主页架构"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Nextjs", "个人主页", "Notion"]
+date: "2025-08-06"
+slug: "homepage-upgrading"
+summary: "一入 Next 深似海，从此迁移是路人。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:32.317Z"
+page_id: "247dc9c0-364a-806f-9561-fef372d1cbff"
+icon: "🕠"
 ---
 
 在去年二月份之前，我的主页、博客、简历等诸多页面分散在 Cloudflare, Github Pages 和 Vercel 等各个平台，互相通过超链接跳转，而最重要的博客则使用了 [Nobelium](https://github.com/craigary/nobelium) 托管，文章使用 Notion 作为 CMS。但 Nobelium 难以定制，再加上它并未使用 Notion 官方 API，因此我决定从头手撸一个主页项目，并且使用 Notion 的官方 API 来驱动我的博客。
@@ -22,12 +22,12 @@ icon: '🕠'
 可惜现实总不能像理想那般美妙，这套看似合情合理的架构实际操作起来有非常多的问题。首先，为了提升博客中博客页面的访问速度，我必须借助 Next.js 的 `generateStaticParams` API 在编译阶段预渲染页面，但当文章的数量级来到 100+ 时（虽然绝大部分都是毫无营养的废文），无论如何给 API 调用层添加缓存，都极容易摸到 Notion 的 API 调用次数上限，这时候每次上线都变成了一件非常看脸的事情。迫不得已我只能在预编译阶段只渲染每个分类的前十篇文章，即每个分类下第一屏的文章可以秒开，后面的文章则是编写了一个接口，通过调用 `revalidate` API 来手动触发线上的重新缓存。
 
 ```javascript
-import { revalidatePath } from 'next/cache';
+import { revalidatePath } from "next/cache";
 
-export const dynamic = 'force-dynamic';
+export const dynamic = "force-dynamic";
 
 export function GET() {
-  revalidatePath('/', 'layout');
+  revalidatePath("/", "layout");
   return Response.json({ ok: true });
 }
 ```

@@ -1,16 +1,16 @@
 ---
-title: '在 JS 中对 WebSocket 进行简单封装'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript']
-date: '2021-04-13'
-slug: 'js-websocket-basic-usage'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:47.176Z'
-page_id: '69768b3b-36e3-40ae-bee3-a497762b9b72'
-icon: '👗'
+title: "在 JS 中对 WebSocket 进行简单封装"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript"]
+date: "2021-04-13"
+slug: "js-websocket-basic-usage"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:47.176Z"
+page_id: "69768b3b-36e3-40ae-bee3-a497762b9b72"
+icon: "👗"
 ---
 
 RealtimeMonitor 类。支持：
@@ -53,10 +53,10 @@ export default class RealtimeMonitor {
   }
 
   connect() {
-    this.ws = new WebSocket('ws://xxxx');
+    this.ws = new WebSocket("ws://xxxx");
 
     this.ws.onopen = () => {
-      this.ws.send('connected!');
+      this.ws.send("connected!");
 
       this.timer = setInterval(() => {
         this.ws.send(`hearting: ${this.heartId}`);
@@ -86,19 +86,19 @@ export default class RealtimeMonitor {
 使用：
 
 ```javascript
-import RealtimeMonitor from '../../api/realtime-monitor';
+import RealtimeMonitor from "../../api/realtime-monitor";
 
 this.monitoring = new RealtimeMonitor();
 this.monitoring
   .registerOpen(() => {
-    console.log('RealtimeMonitor connected.');
+    console.log("RealtimeMonitor connected.");
   })
   .registerClose(() => {
-    console.log('RealtimeMonitor closed.');
+    console.log("RealtimeMonitor closed.");
   })
   .registerError(() => {
-    this.$message.error('实时监控发生异常，请尝试重新刷新页面');
-    console.error('RealtimeMonitor error.');
+    this.$message.error("实时监控发生异常，请尝试重新刷新页面");
+    console.error("RealtimeMonitor error.");
   })
   .registerMessage((e) => {
     // 业务逻辑

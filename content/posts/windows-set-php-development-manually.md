@@ -1,16 +1,16 @@
 ---
-title: 'Windows 下纯动手搭建 PHP 开发环境'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Windows', 'PHP']
-date: '2020-03-27'
-slug: 'windows-set-php-development-manually'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:58.388Z'
-page_id: '27a7cc4c-9e57-4eaa-aaa5-365f7cdfdbc6'
-icon: '⚽'
+title: "Windows 下纯动手搭建 PHP 开发环境"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Windows", "PHP"]
+date: "2020-03-27"
+slug: "windows-set-php-development-manually"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:58.388Z"
+page_id: "27a7cc4c-9e57-4eaa-aaa5-365f7cdfdbc6"
+icon: "⚽"
 ---
 
 ## 起步

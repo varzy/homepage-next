@@ -1,16 +1,16 @@
 ---
-title: '聊聊 Hamilton 音乐剧里的爱情故事'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['音乐', '音乐剧']
-date: '2022-11-17'
-slug: 'hamilton-musical'
-summary: '假如这篇文章能让你对这部剧，这些人，这段历史产生丝毫的兴趣，那我也算是别样的 Tell his story 了，我想，That would be enough。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:01:33.873Z'
-page_id: '2b7bca57-7909-491c-b113-7231512caff7'
-icon: '💵'
+title: "聊聊 Hamilton 音乐剧里的爱情故事"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["音乐", "音乐剧"]
+date: "2022-11-17"
+slug: "hamilton-musical"
+summary: "假如这篇文章能让你对这部剧，这些人，这段历史产生丝毫的兴趣，那我也算是别样的 Tell his story 了，我想，That would be enough。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:01:33.873Z"
+page_id: "2b7bca57-7909-491c-b113-7231512caff7"
+icon: "💵"
 ---
 
 我的网易云有个叫「Loopable」的歌单，放了一些我听不腻的歌，如果实在没啥听了就点开这个歌单循环播放。其中有四首来自 Hamilton 音乐剧的歌紧挨着，依次是「[Helpless](https://music.163.com/song?id=35804608&userid=45403592)」「[Satisfied](https://music.163.com/song?id=35804609&userid=45403592)」「[First Burn](https://music.163.com/song?id=555931206&userid=45403592)」和「[It's Quiet Uptown](https://music.163.com/song?id=35804639&userid=45403592)」。

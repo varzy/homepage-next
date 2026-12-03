@@ -1,16 +1,16 @@
 ---
-title: 'Laradock 踩坑日记'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Docker', 'Laravel', 'PHP']
-date: '2021-03-14'
-slug: 'laradock-usage'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:57.285Z'
-page_id: 'e4bc02cb-799b-4efd-bb2f-0965bf16b66e'
-icon: '🏸'
+title: "Laradock 踩坑日记"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Docker", "Laravel", "PHP"]
+date: "2021-03-14"
+slug: "laradock-usage"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:57.285Z"
+page_id: "e4bc02cb-799b-4efd-bb2f-0965bf16b66e"
+icon: "🏸"
 ---
 
 ## Why laradock
@@ -209,8 +209,8 @@ ports:
 接着在项目的 `resources/js/bootstrap.js` 中加入以下代码：
 
 ```javascript
-if (window.$ && process.env.NODE_ENV === 'development') {
-  $('body').append(
+if (window.$ && process.env.NODE_ENV === "development") {
+  $("body").append(
     `<script async type="text/javascript" src="//localhost:3000/browser-sync/browser-sync-client.js"></script>`,
   );
 }

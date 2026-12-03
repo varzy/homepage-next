@@ -1,16 +1,16 @@
 ---
-title: '在 .gitconfig 中配置别名'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Git']
-date: '2020-03-27'
-slug: 'gitconfig-alias'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:59.793Z'
-page_id: '6ea78241-dcff-4661-8fae-5a752ee0c9c8'
-icon: '🎀'
+title: "在 .gitconfig 中配置别名"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Git"]
+date: "2020-03-27"
+slug: "gitconfig-alias"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:59.793Z"
+page_id: "6ea78241-dcff-4661-8fae-5a752ee0c9c8"
+icon: "🎀"
 ---
 
 My own ".gitconfig" file.

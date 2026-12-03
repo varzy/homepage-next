@@ -83,7 +83,7 @@ https://cdn.varzy.me/cdn-cgi/image/width=1024,quality=80,format=auto/legacy/2026
 <img
   sizes="(max-width: 720px) 50vw, 240px"
   srcset="
-    https://cdn.varzy.me/cdn-cgi/image/width=640,quality=80,format=auto,metadata=none,onerror=redirect/legacy/2026/08/08/d0Mz/taste_3b5dc9c0_1786155772462_d6c.jpg 640w,
+    https://cdn.varzy.me/cdn-cgi/image/width=640,quality=80,format=auto,metadata=none,onerror=redirect/legacy/2026/08/08/d0Mz/taste_3b5dc9c0_1786155772462_d6c.jpg   640w,
     https://cdn.varzy.me/cdn-cgi/image/width=1024,quality=80,format=auto,metadata=none,onerror=redirect/legacy/2026/08/08/d0Mz/taste_3b5dc9c0_1786155772462_d6c.jpg 1024w,
     https://cdn.varzy.me/cdn-cgi/image/width=1536,quality=80,format=auto,metadata=none,onerror=redirect/legacy/2026/08/08/d0Mz/taste_3b5dc9c0_1786155772462_d6c.jpg 1536w
   "

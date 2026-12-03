@@ -1,16 +1,16 @@
 ---
-title: '从一拳超人，到犬夜叉，再到龙珠'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['我记得', '漫画']
-date: '2021-12-20'
-slug: 'one-punch-man-to-inuyasha-to-dragon-ball'
-summary: '感谢一拳超人和那位无名群友，让平平无奇且无趣的我多了个靠谱的爱好；感谢 Kindle 和 Vol.moe，让我能够短暂忘却地铁上的枯燥和拥挤。'
-last_edited_time: '2026-08-18T17:45:00.000Z'
-last_fetched_time: '2026-08-18T18:02:09.926Z'
-page_id: 'a44182ac-cbdf-4559-b276-684992f26f5f'
-icon: '👊'
+title: "从一拳超人，到犬夜叉，再到龙珠"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["我记得", "漫画"]
+date: "2021-12-20"
+slug: "one-punch-man-to-inuyasha-to-dragon-ball"
+summary: "感谢一拳超人和那位无名群友，让平平无奇且无趣的我多了个靠谱的爱好；感谢 Kindle 和 Vol.moe，让我能够短暂忘却地铁上的枯燥和拥挤。"
+last_edited_time: "2026-08-18T17:45:00.000Z"
+last_fetched_time: "2026-08-18T18:02:09.926Z"
+page_id: "a44182ac-cbdf-4559-b276-684992f26f5f"
+icon: "👊"
 ---
 
 世界上只有两种人，一种已经买了 Kindle，另一种将要买 Kindle。

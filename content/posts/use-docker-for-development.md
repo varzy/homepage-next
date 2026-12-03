@@ -1,16 +1,16 @@
 ---
-title: '使用 Docker 托管一部分开发环境'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Docker']
-date: '2021-09-12'
-slug: 'use-docker-for-development'
-summary: ''
-last_edited_time: '2026-08-18T17:47:00.000Z'
-last_fetched_time: '2026-08-18T18:02:31.872Z'
-page_id: '1f966285-bf21-4640-9e24-11b81c8720a6'
-icon: '🐳'
+title: "使用 Docker 托管一部分开发环境"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Docker"]
+date: "2021-09-12"
+slug: "use-docker-for-development"
+summary: ""
+last_edited_time: "2026-08-18T17:47:00.000Z"
+last_fetched_time: "2026-08-18T18:02:31.872Z"
+page_id: "1f966285-bf21-4640-9e24-11b81c8720a6"
+icon: "🐳"
 ---
 
 ## Why & How?
@@ -68,7 +68,7 @@ services:
 按照这个思路，我们只需要在 `docker-compose.yml` 中添加自己需要的各种服务即可，比如 Redis、MongoDB 等。下面再给出一个添加了 Redis 和 MongoDB 的完整例子。注意，我们在这里使用了 `redis:alpine` 这个基础镜像，这是因为基于 alpine 这个 linux 发行版的 Docker 镜像体积非常小，没有特殊需求的话，应当尽可能选用 alpine 版本的镜像。
 
 ```yaml
-version: '3.8'
+version: "3.8"
 
 services:
   mysql:
@@ -76,7 +76,7 @@ services:
     image: mysql:latest
     restart: always
     ports:
-      - '3306:3306'
+      - "3306:3306"
     volumes:
       - ./data/mysql:/var/lib/mysql
     environment:
@@ -88,7 +88,7 @@ services:
     image: redis:alpine
     restart: always
     ports:
-      - '6379:6379'
+      - "6379:6379"
     volumes:
       - ./data/redis:/data
 
@@ -97,7 +97,7 @@ services:
     image: mongo:latest
     restart: always
     ports:
-      - '27017:27017'
+      - "27017:27017"
     volumes:
       - ./data/mongo/data:/data/db
       - ./data/mongo/config:/data/configdb
@@ -352,7 +352,7 @@ WORKDIR /workspace
 接着我们在 `docker-compose.yml` 中添加一个名为 workspace 的配置。
 
 ```yaml
-version: '3.8'
+version: "3.8"
 
 services:
   workspace:
@@ -364,8 +364,8 @@ services:
     volumes:
       - ./code:/workspace
     ports:
-      - '22:22'
-      - '8000-8100:8000-8100'
+      - "22:22"
+      - "8000-8100:8000-8100"
 ```
 
 执行 `docker compose up -d workspace`，即可自动构建 workspace 镜像，并且启动一个新的容器，接下来我们就可以使用 `docker exec -it workspace /bin/bash` 进入容器了。

@@ -1,16 +1,16 @@
 ---
-title: '《王冠》观影笔记'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['剧']
-date: '2022-01-17'
-slug: 'the-crown'
-summary: '所以，比赛已经到了决赛圈，究竟谁能胜出呢（逃'
-last_edited_time: '2026-08-18T17:46:00.000Z'
-last_fetched_time: '2026-08-18T18:02:00.866Z'
-page_id: '712a6782-80c7-43dd-83c5-3c34dea186b8'
-icon: '👸'
+title: "《王冠》观影笔记"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["剧"]
+date: "2022-01-17"
+slug: "the-crown"
+summary: "所以，比赛已经到了决赛圈，究竟谁能胜出呢（逃"
+last_edited_time: "2026-08-18T17:46:00.000Z"
+last_fetched_time: "2026-08-18T18:02:00.866Z"
+page_id: "712a6782-80c7-43dd-83c5-3c34dea186b8"
+icon: "👸"
 ---
 
 《王冠》或许是少有的众多剧中人物还在世就开播的历史剧，主要讲述超长待机的现任英国女王伊丽莎白二世登基后的历史故事。Netflix 出品，计划拍摄 6 季，目前已上线 4 季，每两季换一批演员，第五季预计在 2022 年 11 月上映。写下本文之季，前四季豆瓣评分分别是 9.3，9.4，9.2，9.2。

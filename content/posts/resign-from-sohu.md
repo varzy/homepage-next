@@ -1,16 +1,16 @@
 ---
-title: '离职啦'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['流水账', '工作']
-date: '2024-05-21'
-slug: 'resign-from-sohu'
-summary: '1400 多天，我确实“攒下”了很多交心的朋友。'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:00:48.710Z'
-page_id: '58b87f17-723f-4c4c-be62-ed24fe534ace'
-icon: '👋'
+title: "离职啦"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["流水账", "工作"]
+date: "2024-05-21"
+slug: "resign-from-sohu"
+summary: "1400 多天，我确实“攒下”了很多交心的朋友。"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:00:48.710Z"
+page_id: "58b87f17-723f-4c4c-be62-ed24fe534ace"
+icon: "👋"
 ---
 
 5 月 21 日，我从搜狐离职了。算了下时间，竟然也有近四年之久。

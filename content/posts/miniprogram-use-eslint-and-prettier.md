@@ -1,16 +1,16 @@
 ---
-title: '在微信小程序项目中引入 ESLint 和 Prettier'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2021-03-18'
-slug: 'miniprogram-use-eslint-and-prettier'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:53.901Z'
-page_id: 'd8b8d8e8-1895-4173-9008-058ed75b6cd5'
-icon: '⛳'
+title: "在微信小程序项目中引入 ESLint 和 Prettier"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2021-03-18"
+slug: "miniprogram-use-eslint-and-prettier"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:53.901Z"
+page_id: "d8b8d8e8-1895-4173-9008-058ed75b6cd5"
+icon: "⛳"
 ---
 
 在之前的项目中，我引入了 Prettier 用于格式化微信小程序的项目代码。但随着项目越来越大，靠人脑去检查代码变得越来越复杂，我开始怀念使用 Vue Cli 编写代码时 ESLint 提供的强大代码检查能力。于是在上一篇引入 Prettier 的基础上，我又尝试引入了 ESLint。目前来看坑其实并不多，最终的效果也比较令人满意。但随着项目越来越大，靠人脑去检查代码变得越来越复杂，我开始怀念使用 Vue Cli 编写代码时 ESLint 提供的强大代码检查能力。于是在上一篇引入 Prettier 的基础上，我又尝试引入了 ESLint。目前来看坑其实并不多，最终的效果也比较令人满意。
@@ -56,11 +56,11 @@ module.exports = {
     es6: true,
     commonjs: true,
   },
-  extends: ['eslint:recommended', 'plugin:prettier/recommended'],
-  parser: '@babel/eslint-parser',
+  extends: ["eslint:recommended", "plugin:prettier/recommended"],
+  parser: "@babel/eslint-parser",
   parserOptions: {
     ecmaVersion: 6,
-    sourceType: 'module',
+    sourceType: "module",
   },
   globals: {
     App: true,
@@ -73,9 +73,9 @@ module.exports = {
   },
   rules: {
     // 未使用的变量也不会对小程序有很大影响，因此设为 warn
-    'no-unused-vars': 'warn',
+    "no-unused-vars": "warn",
     // prettier 的异常大多是代码格式问题，设为 warn 就可以了
-    'prettier/prettier': 'warn',
+    "prettier/prettier": "warn",
   },
 };
 ```
@@ -102,7 +102,7 @@ yarn add -D @babel/preset-env
 
 ```javascript
 module.exports = {
-  presets: ['@babel/preset-env'],
+  presets: ["@babel/preset-env"],
 };
 ```
 
@@ -112,10 +112,10 @@ All Done！理论上现在所有的配置都已经完成了！不过，我们还
 module.exports = {
   // <https://developers.weixin.qq.com/miniprogram/dev/devtools/codecompile.html>
   targets: {
-    chrome: '53',
-    ios: '8',
+    chrome: "53",
+    ios: "8",
   },
-  presets: ['@babel/preset-env'],
+  presets: ["@babel/preset-env"],
 };
 ```
 

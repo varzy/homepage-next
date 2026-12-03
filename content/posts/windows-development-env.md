@@ -1,16 +1,16 @@
 ---
-title: '基于 WSL 的 Windows 开发环境搭建'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Windows', 'Linux']
-date: '2021-11-23'
-slug: 'windows-development-env'
-summary: ''
-last_edited_time: '2026-08-18T17:46:00.000Z'
-last_fetched_time: '2026-08-18T18:02:19.818Z'
-page_id: 'a48130c1-4826-4016-8ec3-7166c17a4082'
-icon: '🪟'
+title: "基于 WSL 的 Windows 开发环境搭建"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Windows", "Linux"]
+date: "2021-11-23"
+slug: "windows-development-env"
+summary: ""
+last_edited_time: "2026-08-18T17:46:00.000Z"
+last_fetched_time: "2026-08-18T18:02:19.818Z"
+page_id: "a48130c1-4826-4016-8ec3-7166c17a4082"
+icon: "🪟"
 ---
 
 ## 基于 WSL 的开发环境搭建

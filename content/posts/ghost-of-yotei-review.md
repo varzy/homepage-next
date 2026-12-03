@@ -1,16 +1,16 @@
 ---
-title: '《羊蹄山之魂》通关简评'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['评测', '游戏人生']
-date: '2026-09-06'
-slug: 'ghost-of-yotei-review'
-summary: '满分 10 分的话，我会给上一代《对马岛之魂》 9 分，这一代给个 7 分吧。'
-last_edited_time: '2026-09-05T17:46:00.000Z'
-last_fetched_time: '2026-09-05T18:52:13.692Z'
-page_id: '3d2dc9c0-364a-80c8-87bf-f417d1525b26'
-icon: '🕤'
+title: "《羊蹄山之魂》通关简评"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["评测", "游戏人生"]
+date: "2026-09-06"
+slug: "ghost-of-yotei-review"
+summary: "满分 10 分的话，我会给上一代《对马岛之魂》 9 分，这一代给个 7 分吧。"
+last_edited_time: "2026-09-05T17:46:00.000Z"
+last_fetched_time: "2026-09-05T18:52:13.692Z"
+page_id: "3d2dc9c0-364a-80c8-87bf-f417d1525b26"
+icon: "🕤"
 ---
 
 花了 60h 通关了《羊蹄山之魂》，满分 10 分的话，我会给上一代《对马岛之魂》 9 分，这一代给个 7 分吧。

@@ -1,16 +1,16 @@
 ---
-title: 'Promise 的一些扩展方法'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript']
-date: '2020-03-27'
-slug: 'promise-apis'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:04:45.314Z'
-page_id: '76de8c1f-eb0a-411c-a6c1-fdcde1edde81'
-icon: '⏱️'
+title: "Promise 的一些扩展方法"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript"]
+date: "2020-03-27"
+slug: "promise-apis"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:04:45.314Z"
+page_id: "76de8c1f-eb0a-411c-a6c1-fdcde1edde81"
+icon: "⏱️"
 ---
 
 ```javascript

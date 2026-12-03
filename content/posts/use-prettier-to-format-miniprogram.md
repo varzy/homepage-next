@@ -1,16 +1,16 @@
 ---
-title: '使用 Prettier 格式化微信小程序代码'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序', '工程化']
-date: '2021-01-22'
-slug: 'use-prettier-to-format-miniprogram'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:09.077Z'
-page_id: '5c815442-8abb-4500-8492-a6f8d4febe25'
-icon: '🏆'
+title: "使用 Prettier 格式化微信小程序代码"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序", "工程化"]
+date: "2021-01-22"
+slug: "use-prettier-to-format-miniprogram"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:09.077Z"
+page_id: "5c815442-8abb-4500-8492-a6f8d4febe25"
+icon: "🏆"
 ---
 
 ## 整理目录结构
@@ -56,21 +56,21 @@ npm i -D prettier
 module.exports = {
   singleQuote: true,
   printWidth: 100,
-  trailingComma: 'none',
-  arrowParens: 'avoid',
+  trailingComma: "none",
+  arrowParens: "avoid",
   overrides: [
     {
-      files: '*.wxml',
-      options: { parser: 'html' },
+      files: "*.wxml",
+      options: { parser: "html" },
     },
     {
-      files: '*.wxss',
-      options: { parser: 'css' },
+      files: "*.wxss",
+      options: { parser: "css" },
     },
     {
-      files: '*.wxs',
+      files: "*.wxs",
       // wxs 中对象的 key 值必须带引号
-      options: { parser: 'babel', quoteProps: 'preserve' },
+      options: { parser: "babel", quoteProps: "preserve" },
     },
   ],
 };

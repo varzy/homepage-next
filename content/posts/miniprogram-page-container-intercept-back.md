@@ -1,16 +1,16 @@
 ---
-title: '微信小程序中使用 page-container 拦截返回操作'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序']
-date: '2022-02-21'
-slug: 'miniprogram-page-container-intercept-back'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:01:57.486Z'
-page_id: '2b11d7ee-942d-432c-b223-f2c9d28adfe4'
-icon: '🥋'
+title: "微信小程序中使用 page-container 拦截返回操作"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序"]
+date: "2022-02-21"
+slug: "miniprogram-page-container-intercept-back"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:01:57.486Z"
+page_id: "2b11d7ee-942d-432c-b223-f2c9d28adfe4"
+icon: "🥋"
 ---
 
 前段时间在小程序里做了个需求，要求**在发帖页面，无论用户以何种方式返回上级页面，都唤起一个询问是否要保存草稿的弹窗**。
@@ -73,7 +73,7 @@ Component({
     async onPublish() {
       // 提交逻辑...
 
-      this.triggerEvent('published');
+      this.triggerEvent("published");
       this.realClose();
     },
     // 主动触发关闭，询问是否保存草稿
@@ -98,7 +98,7 @@ Component({
     async onPageContainerBeforeLeave(e) {
       // 进行关闭拦截
       if (this.data.isPageContainerRealClose) {
-        this.triggerEvent('close-publisher');
+        this.triggerEvent("close-publisher");
         return;
       }
 

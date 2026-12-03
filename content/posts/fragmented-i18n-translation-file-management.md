@@ -1,16 +1,16 @@
 ---
-title: '碎片化的 I18n 翻译文件管理'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Node.js', '工程化']
-date: '2025-09-04'
-slug: 'fragmented-i18n-translation-file-management'
-summary: '碎片管理，产物统一。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:13.690Z'
-page_id: '264dc9c0-364a-80ec-8a67-c8e64a0549c6'
-icon: '⚗️'
+title: "碎片化的 I18n 翻译文件管理"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Node.js", "工程化"]
+date: "2025-09-04"
+slug: "fragmented-i18n-translation-file-management"
+summary: "碎片管理，产物统一。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:13.690Z"
+page_id: "264dc9c0-364a-80ec-8a67-c8e64a0549c6"
+icon: "⚗️"
 ---
 
 不管是 Vue 还是 React 生态，前端圈子的 I18n 方案基本都在使用对象或独立的 JSON 文件。对于小型项目可以使用对象，而当涉及团队协作时，使用独立的 JSON 文件可以有效提升团队协作效率。

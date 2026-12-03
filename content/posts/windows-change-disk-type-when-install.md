@@ -1,16 +1,16 @@
 ---
-title: 'Windows 安装系统时进行硬盘分区格式转换'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['Windows']
-date: '2020-03-27'
-slug: 'windows-change-disk-type-when-install'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:05:15.191Z'
-page_id: '6fef0035-1561-4959-a5a4-f95f65a01f27'
-icon: '💴'
+title: "Windows 安装系统时进行硬盘分区格式转换"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["Windows"]
+date: "2020-03-27"
+slug: "windows-change-disk-type-when-install"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:05:15.191Z"
+page_id: "6fef0035-1561-4959-a5a4-f95f65a01f27"
+icon: "💴"
 ---
 
 1. 在系统分区界面按 Shift+F10 打开命令提示符

@@ -1,16 +1,16 @@
 ---
-title: '从微信小程序里的 UTC 日期说起'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['微信小程序', 'JavaScript']
-date: '2021-03-15'
-slug: 'miniprogram-utc'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:55.657Z'
-page_id: 'df57b98c-74de-4187-9f07-21c15fc68c70'
-icon: '🛥️'
+title: "从微信小程序里的 UTC 日期说起"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["微信小程序", "JavaScript"]
+date: "2021-03-15"
+slug: "miniprogram-utc"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:55.657Z"
+page_id: "df57b98c-74de-4187-9f07-21c15fc68c70"
+icon: "🛥️"
 ---
 
 最近在用原生框架开发一个微信小程序，里面涉及不少关于日期的功能，其中一个最简单的功能就是把某个时间转换成年月日去显示。于是我就使用认知中最常用的 `new Date(后端返回的时间)` 转换成 Date 对象进行处理，再结合自己实现的 `formatTime` 函数，在开发者工具中也正常显示出了我需要的 `YYYY 年 MM 月 DD 日` 格式。
@@ -58,8 +58,8 @@ Object {day:"NaN", hour: "NaN"...}
 [dayjs ](https://day.js.org/zh-CN/)是一个我一直在使用的用来处理日期和时间的第三方库，大小仅为 2kB，轻量且强大。于是我也在项目中安装了 dayjs，并且通过开发者工具编译成了可被引入的 Npm 模块。查了一下文档，如果需要使用 [UTC 功能](https://day.js.org/docs/zh-CN/parse/utc)，需要引入单独的插件：
 
 ```javascript
-import dayjs from 'dayjs';
-import utc from 'dayjs/plugin/utc';
+import dayjs from "dayjs";
+import utc from "dayjs/plugin/utc";
 
 dayjs.extend(utc);
 ```
@@ -73,7 +73,7 @@ dayjs.extend(utc);
 于是我就去看了一下老牌的时间处理库 moment.js，它提供了一个具有全量功能的 `moment.min.js` 文件，并且根据[文档](https://momentjs.com/docs/#/parsing/utc/)上的描述，可以直接解析 UTC 日期格式。于是我下载了 `moment.min.js` 放到了项目中。按照文档上的写法，我尝试使用：
 
 ```javascript
-console.log(moment.utc('2020-07-01T02:14:53.000+0000').valueOf());
+console.log(moment.utc("2020-07-01T02:14:53.000+0000").valueOf());
 ```
 
 果然在预览版中得到了正确的时间戳 `1593569693000`。
@@ -87,8 +87,8 @@ console.log(moment.utc('2020-07-01T02:14:53.000+0000').valueOf());
 于是我就把问题发给了我的领导，想看看他有没有类似经验。所谓是大佬一出手，就知有没有。领导研究了一会之后，丢过来了两个链接，并且表示把最后的 `+0000` 改为 `Z` 就可以了。
 
 ```javascript
-export const UtcToDate = (utc) => new Date(utc.slice(0, -5) + 'Z');
-console.log(UtcToDate('2020-07-01T02:14:53.000+0000'));
+export const UtcToDate = (utc) => new Date(utc.slice(0, -5) + "Z");
+console.log(UtcToDate("2020-07-01T02:14:53.000+0000"));
 ```
 
 测试后发现果然 Work 了。结合网上的其他资料进行了总结，我也总算是搞懂了一些门道。

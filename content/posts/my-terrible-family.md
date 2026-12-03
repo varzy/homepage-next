@@ -1,16 +1,16 @@
 ---
-title: '我多想要有退路的人生'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想']
-date: '2024-04-07'
-slug: 'my-terrible-family'
-summary: '战战兢兢，如履薄冰。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:00:51.882Z'
-page_id: '586f944c-bb42-4651-b8cb-b4caac128be7'
-icon: '🏸'
+title: "我多想要有退路的人生"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想"]
+date: "2024-04-07"
+slug: "my-terrible-family"
+summary: "战战兢兢，如履薄冰。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:00:51.882Z"
+page_id: "586f944c-bb42-4651-b8cb-b4caac128be7"
+icon: "🏸"
 ---
 
 早上老爸又给我发了一大段话，有关家里的破事。是真的很心累，而且没有任何解法。

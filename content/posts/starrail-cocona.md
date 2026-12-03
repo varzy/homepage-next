@@ -1,16 +1,16 @@
 ---
-title: '想像一朵未来的玫瑰'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['游戏人生', '随想']
-date: '2024-02-29'
-slug: 'starrail-cocona'
-summary: '你会用何种手段毁掉自己的纯真、善良、诚实、还有原则？是痛快地一刀两断…还是通过经年累月的折磨？'
-last_edited_time: '2026-08-18T17:43:00.000Z'
-last_fetched_time: '2026-08-18T18:00:59.168Z'
-page_id: '9cb405cf-e615-4b68-bdf6-953c2d56b030'
-icon: '🥥'
+title: "想像一朵未来的玫瑰"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["游戏人生", "随想"]
+date: "2024-02-29"
+slug: "starrail-cocona"
+summary: "你会用何种手段毁掉自己的纯真、善良、诚实、还有原则？是痛快地一刀两断…还是通过经年累月的折磨？"
+last_edited_time: "2026-08-18T17:43:00.000Z"
+last_fetched_time: "2026-08-18T18:00:59.168Z"
+page_id: "9cb405cf-e615-4b68-bdf6-953c2d56b030"
+icon: "🥥"
 ---
 
 星穹铁道 2.0 上线很久了，但直到昨晚我才补完了盛赞有加的支线任务「想像一朵未来的玫瑰」，这也是四个支线任务中我最喜欢的一个。很久没有感受到如此有冲击力的剧情了。

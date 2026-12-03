@@ -1,16 +1,16 @@
 ---
-title: 'CSS 中的 display；块级元素，内联元素'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['CSS', '八股文']
-date: '2020-04-03'
-slug: 'css-display'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:45.825Z'
-page_id: '6bc201dc-dec5-40d1-9049-6b260f33cfc5'
-icon: '🏰'
+title: "CSS 中的 display；块级元素，内联元素"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["CSS", "八股文"]
+date: "2020-04-03"
+slug: "css-display"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:45.825Z"
+page_id: "6bc201dc-dec5-40d1-9049-6b260f33cfc5"
+icon: "🏰"
 ---
 
 ## Display 的几个常用属性

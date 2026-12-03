@@ -1,16 +1,16 @@
 ---
-title: '作用域 (执行上下文)；闭包；this'
-category: 'Coding'
-type: 'Post'
-status: 'Published'
-tags: ['JavaScript', '八股文']
-date: '2020-04-10'
-slug: 'js-this-scope'
-summary: ''
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:03:35.015Z'
-page_id: '3cb5e506-4acd-4e4b-806e-c5128aa41882'
-icon: '🎊'
+title: "作用域 (执行上下文)；闭包；this"
+category: "Coding"
+type: "Post"
+status: "Published"
+tags: ["JavaScript", "八股文"]
+date: "2020-04-10"
+slug: "js-this-scope"
+summary: ""
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:03:35.015Z"
+page_id: "3cb5e506-4acd-4e4b-806e-c5128aa41882"
+icon: "🎊"
 ---
 
 ## 作用域
@@ -70,15 +70,15 @@ console.log(obj.a); // 2
 
 ```javascript
 var bob = {
-  name: 'Bob',
+  name: "Bob",
   sayInfo: function (age, school) {
     return `Name: ${this.name}. Age: ${age} years old. Studying at ${school}.`;
   },
 };
 var violet = {
-  name: 'Violet',
+  name: "Violet",
 };
 
-console.log(bob.sayInfo.call(violet, 13, 'abc'));
+console.log(bob.sayInfo.call(violet, 13, "abc"));
 // Name: Violet. Age: 13 years old. Studying at abc.
 ```

@@ -1,16 +1,16 @@
 ---
-title: '羽生结弦与花滑'
-category: 'Nichijou'
-type: 'Post'
-status: 'Published'
-tags: ['随想', '流水账']
-date: '2021-08-23'
-slug: 'yuzuru-hanyu'
-summary: '“容颜如玉，身姿如松，翩若惊鸿，婉若游龙”。'
-last_edited_time: '2026-08-18T14:55:00.000Z'
-last_fetched_time: '2026-08-18T18:02:39.242Z'
-page_id: '7a5630b0-2880-46b4-a281-490c14b2f96d'
-icon: '🎹'
+title: "羽生结弦与花滑"
+category: "Nichijou"
+type: "Post"
+status: "Published"
+tags: ["随想", "流水账"]
+date: "2021-08-23"
+slug: "yuzuru-hanyu"
+summary: "“容颜如玉，身姿如松，翩若惊鸿，婉若游龙”。"
+last_edited_time: "2026-08-18T14:55:00.000Z"
+last_fetched_time: "2026-08-18T18:02:39.242Z"
+page_id: "7a5630b0-2880-46b4-a281-490c14b2f96d"
+icon: "🎹"
 ---
 
 2018 年春节假期里的初二或者初三，我妈这边一大家子都回到了舅爷家。客厅里所有人都在吵吵得没边，而电视机随机停在了 CCTV5。当时正在播放男子滑冰比赛，有一位选手的步伐把百无聊赖的我从手机中拽了出来，让我看完了整段表演。事实证明，爱美之心这件事在一定程度上和性别真的无关（笑）。

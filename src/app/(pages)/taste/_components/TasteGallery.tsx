@@ -5,59 +5,60 @@ import { useState } from 'react';
 import type { TasteItemWithContent } from '@/app/_lib/taste-loader';
 import TasteCard from './TasteCard';
 
-export type TasteCategory = { name: string; aspect: number };
+export type TasteCategory = { name: string; alias: string; aspect: number };
 
 export type TasteCategoryGroup = TasteCategory & { items: TasteItemWithContent[] };
 
 const OPTIONS = [
-  { value: false, label: 'Less' },
-  { value: true, label: 'More' },
+  { value: 1, label: 'Less' },
+  { value: 2, label: 'More' },
+  { value: 3, label: 'Full' },
 ] as const;
 
 export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] }) {
-  const [showExtra, setShowExtra] = useState(false);
+  const [tasteCardRichness, setTasteCardRichness] = useState(1);
 
   return (
     <>
-      <div className="flex justify-end">
-        <div className="text-sm">
-          {OPTIONS.map((opt) => {
-            const active = opt.value === showExtra;
-            return (
-              <a
-                key={opt.label}
-                type="button"
-                onClick={() => setShowExtra(opt.value)}
-                aria-pressed={active}
-                className={clsx(
-                  'g-label-xs ms-4 first:ms-0 hover:text-ink',
-                  active ? 'text-ink underline' : '',
-                )}
-              >
-                {opt.label}
-              </a>
-            );
-          })}
-        </div>
+      <div className="mt-14 mb-12 flex justify-start">
+        {OPTIONS.map((opt) => {
+          const active = opt.value === tasteCardRichness;
+          return (
+            <a
+              key={opt.label}
+              type="button"
+              onClick={() => setTasteCardRichness(opt.value)}
+              aria-pressed={active}
+              className={clsx(
+                'g-label-xs ms-5 first:ms-0 hover:text-ink',
+                active ? 'text-ink underline' : '',
+              )}
+            >
+              {opt.label}
+            </a>
+          );
+        })}
       </div>
 
-      <div className="mt-14">
+      <>
         {groups.map((group) => (
-          <section key={group.name} className="mb-16 last:mb-0">
-            <h2 className="text-lg">{group.name}</h2>
-            <div className="mt-6 grid grid-cols-3 gap-x-3 gap-y-4 sm:grid-cols-5 sm:gap-y-6">
+          <section key={group.name} className="g-row mb-16 last:mb-0 sm:items-start">
+            <div className="g-row-lefty">
+              <h2 className="g-label-xs pt-0.5"> {group.alias}</h2>
+            </div>
+            <div className="g-row-righty grid grid-cols-3 gap-x-4 gap-y-6">
               {group.items.map((item) => (
                 <TasteCard
                   key={item.page_id}
                   item={item}
                   aspect={group.aspect}
-                  showExtra={showExtra}
+                  richness={tasteCardRichness}
                 />
               ))}
             </div>
           </section>
         ))}
-      </div>
+      </>
     </>
   );
 }

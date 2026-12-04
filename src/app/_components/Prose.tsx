@@ -1,3 +1,13 @@
-export default function Prose({ children }: { children: React.ReactNode }) {
-  return <article className="g-with-prose">{children}</article>;
+export default function Prose({
+  children,
+  lang = 'zh-CN',
+}: {
+  children: React.ReactNode;
+  lang?: string;
+}) {
+  return (
+    <article className="g-with-prose" lang={lang}>
+      {children}
+    </article>
+  );
 }

@@ -9,7 +9,7 @@ export default function PostItem({
 }: PostMetaData & { dateTpl?: string }) {
   return (
     <article className="g-row mb-10 last:mb-0">
-      <time className="g-label-xs g-row-lefty" dateTime={post.date}>
+      <time className="g-row-lefty g-label-xs" dateTime={post.date}>
         {formatAbsoluteDate(post.date, dateTpl)}
       </time>
       <div className="g-row-righty">

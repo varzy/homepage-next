@@ -14,7 +14,7 @@ export default function PageHero({ title, after, children }: PageHeroProps) {
       ) : (
         <>
           {/* Same with prose h1 */}
-          {title && <h1 className="font- text-3xl">{title}</h1>}
+          {title && <h1 className="text-3xl">{title}</h1>}
           {after && <div className="text-secondary mt-4 text-sm">{after}</div>}
         </>
       )}

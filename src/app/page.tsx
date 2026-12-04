@@ -18,45 +18,39 @@ export default function Home() {
   ];
 
   return (
-    <main className="g-container flex h-dvh flex-col py-20">
-      <div className="flex w-full flex-1 items-center">
-        <div className="flex w-full flex-col gap-16 sm:flex-row">
-          {/* Heading */}
-          <section className="flex-1 shrink-0">
-            <h1 className="text-lg">贼歪</h1>
-            <p className="g-label-xs mt-4 leading-6">
-              Developer.
-              <br />
-              Blogger.
-              <br />
-              Minimalist.
-            </p>
-          </section>
+    <main className="text-paragraph container px-4 pt-36 pb-20 leading-8 tracking-wider sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
+      <div className="">
+        {/* Heading */}
+        <h1 className="text-lg">贼歪</h1>
+        <p className="g-label-xs mt-4 leading-6">
+          Developer.
+          <br />
+          Blogger.
+          <br />
+          Minimalist.
+        </p>
 
-          {/* Links */}
-          <section className="flex-1 shrink-0">
-            <nav aria-label="首页菜单">
-              <ul className="space-y-5">
-                {links.map((link, index) => (
-                  <li key={index}>
-                    <Link
-                      href={link.href}
-                      target={link.target}
-                      className="inline-flex items-center hover:underline"
-                    >
-                      <span className="text-ink w-22">{link.label}</span>
-                      <span className="text-secondary g-label-xs">{link.alias}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </section>
-        </div>
+        {/* Links */}
+        <nav className="mt-14">
+          <ul className="space-y-4">
+            {links.map((link, index) => (
+              <li key={index}>
+                <Link
+                  href={link.href}
+                  target={link.target}
+                  className="inline-flex items-baseline hover:underline"
+                >
+                  <span className="text-ink w-22">{link.label}</span>
+                  <span className="g-label-xs text-secondary">{link.alias}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
 
       {/* Copyright */}
-      <p className="g-label-xs mt-16">&copy; 贼歪 since 2015.</p>
+      <p className="g-label-xs mt-18">&copy; 贼歪 since 2015.</p>
     </main>
   );
 }

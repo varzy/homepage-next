@@ -4,39 +4,33 @@ import { formatAbsoluteDate } from '@/utils/date';
 
 export default function PostMeta({
   post,
-  showCategory = true,
-  showTags = true,
   dateTpl = 'YYYY.MM.DD',
 }: {
   post: PostMetaData;
-  showCategory?: boolean;
-  showTags?: boolean;
   dateTpl?: string;
 }) {
-  const hasCategory = showCategory && post.categoryKey;
-  const hasTags = showTags && post.tags.length > 0;
-
   return (
-    <div className="text-secondary">
-      <time className="font-mono" dateTime={post.date}>
+    <div className="text-secondary text-xs leading-6">
+      {' '}
+      <time className="me-4 font-mono" dateTime={post.date}>
         {formatAbsoluteDate(post.date, dateTpl)}
-      </time>
-      {hasCategory && (
-        <span className="ms-4">
-          <Link className="hover:text-ink hover:underline" href={`/categories/${post.categoryKey}`}>
-            {post.categoryAlias}
+      </time>{' '}
+      <span className="me-4">
+        <Link className="hover:text-ink hover:underline" href={`/categories/${post.categoryKey}`}>
+          {post.categoryAlias}
+        </Link>
+      </span>{' '}
+      <span>
+        {post.tags.map((tag) => (
+          <Link
+            key={tag}
+            className="hover:text-ink me-4 last:me-4 hover:underline"
+            href={`/tags/${tag}`}
+          >
+            #{tag}
           </Link>
-        </span>
-      )}
-      {hasTags && (
-        <span>
-          {post.tags.map((tag) => (
-            <Link key={tag} className="hover:text-ink ms-4 hover:underline" href={`/tags/${tag}`}>
-              #{tag}
-            </Link>
-          ))}
-        </span>
-      )}
+        ))}
+      </span>
     </div>
   );
 }

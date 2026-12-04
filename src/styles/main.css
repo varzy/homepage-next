@@ -23,7 +23,7 @@
     --color-secondary: #8a8a8a;
     --color-img-placeholder: #222222;
     --color-code-bg: #222222;
-    --color-code-fg: #e8a8a0;
+    --color-code-fg: #e64433;
   }
 }
 
@@ -32,13 +32,13 @@
     color-scheme: light dark;
   }
   body {
-    @apply text-paragraph text-ink bg-background tracking-wide antialiased;
+    @apply bg-background text-paragraph tracking-wide text-ink antialiased;
   }
   img {
     @apply select-none;
   }
   a {
-    @apply hover:text-ink cursor-pointer decoration-1 underline-offset-4 hover:underline;
+    @apply cursor-pointer decoration-1 underline-offset-4 hover:text-ink hover:underline;
   }
 }
 
@@ -52,7 +52,7 @@
 }
 
 @utility g-label {
-  @apply text-secondary font-mono text-sm tracking-wider uppercase;
+  @apply font-mono text-sm tracking-wider text-secondary uppercase;
 }
 
 @utility g-label-xs {
@@ -77,7 +77,19 @@
 }
 
 @utility g-with-prose {
-  @apply prose text-paragraph dark:prose-invert prose-h1:text-3xl prose-h1:font-light prose-h2:font-normal prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal prose-code:before:content-none prose-code:font-normal prose-code:after:content-none prose-a:underline-offset-4 prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-strong:font-medium prose-img:block max-w-none text-base leading-loose wrap-break-word;
+  @apply prose max-w-none text-paragraph leading-7 tracking-wide wrap-break-word dark:prose-invert [&>*:first-child]:mt-0;
+  /* strong */
+  @apply prose-strong:font-medium;
+  /* h1...h6 */
+  @apply prose-h1:text-3xl prose-h1:font-normal prose-h2:text-xl prose-h2:font-normal prose-h3:text-lg prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal;
+  /* a */
+  @apply prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-a:underline-offset-4;
+  /* code */
+  @apply prose-code:font-normal prose-code:before:content-none prose-code:after:content-none;
+  /* img */
+  @apply prose-img:block prose-img:h-auto prose-img:w-full;
+  /* blockquote */
+  @apply prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none;
 }
 
 .g-img-loading {

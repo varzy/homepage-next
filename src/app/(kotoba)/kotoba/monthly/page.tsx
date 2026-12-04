@@ -23,7 +23,9 @@ export default async function KotobaMonthlyPage() {
           </li>
         ))}
         <li>
-          <Link href="https://t.me/aboutzy/3460">Earlier...</Link>
+          <Link href="https://t.me/aboutzy/3460" target="_blank">
+            Earlier...
+          </Link>
         </li>
       </ul>
     </>

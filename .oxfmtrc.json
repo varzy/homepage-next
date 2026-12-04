@@ -15,6 +15,12 @@
         "singleQuote": false,
         "embeddedLanguageFormatting": "auto"
       }
+    },
+    {
+      "files": ["**/*.css"],
+      "options": {
+        "sortTailwindcss": { "stylesheet": "./src/styles/main.css", "functions": ["clsx", "cn"] }
+      }
     }
   ]
 }

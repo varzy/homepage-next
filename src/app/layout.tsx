@@ -27,7 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       className={clsx(
         notoSansSC.variable,
         plexMono.variable,
-        'font-sans scroll-smooth focus:scroll-auto ',
+        'scroll-smooth font-sans focus:scroll-auto',
       )}
       data-scroll-behavior="smooth"
     >

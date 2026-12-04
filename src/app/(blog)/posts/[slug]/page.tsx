@@ -1,14 +1,8 @@
 import { notFound } from 'next/navigation';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
-// import NextPost from '@/app/(blog)/_components/NextPost';
 import PostFooter from '@/app/(blog)/_components/PostFooter';
 import MdxRenderer from '@/app/_components/MdxRenderer';
-import {
-  getAllPosts,
-  // getCurrentCategoryNextPost,
-  getPostBySlug,
-  getPostWithContent,
-} from '@/app/_lib/post-loader';
+import { getAllPosts, getPostBySlug, getPostWithContent } from '@/app/_lib/post-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 import PostMeta from '../../_components/PostMeta';
 
@@ -36,11 +30,6 @@ export default async function Post({ params }: PageProps) {
   const postWithContent = await getPostWithContent(slug);
   if (!postWithContent) notFound();
 
-  // const nextPost = await getCurrentCategoryNextPost(
-  //   postWithContent.categoryKey,
-  //   postWithContent.slug,
-  // );
-
   return (
     <BlogPageContainer
       pageHero={{
@@ -50,7 +39,6 @@ export default async function Post({ params }: PageProps) {
     >
       <MdxRenderer source={postWithContent.content} />
       <PostFooter />
-      {/* <NextPost nextPost={nextPost} /> */}
     </BlogPageContainer>
   );
 }

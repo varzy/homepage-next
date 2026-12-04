@@ -21,7 +21,7 @@ export default function Home() {
     <main className="container px-4 pt-32 pb-20 leading-8 sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
       {/* Heading */}
       <div className="flex items-end">
-        <h1>贼歪</h1>
+        <h1 className="text-base">贼歪</h1>
       </div>
       <p className="g-label leading-6">
         Developer.

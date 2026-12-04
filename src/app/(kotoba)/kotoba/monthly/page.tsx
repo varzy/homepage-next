@@ -14,19 +14,19 @@ export default async function KotobaMonthlyPage() {
     <>
       <PageHero title="月刊" />
 
-      <ul className="m-0 list-none space-y-4 p-0">
+      <ul className="m-0 list-none p-0 font-mono">
         {months.map((m, index) => (
-          <li key={index}>
+          <li key={index} className='mb-4 uppercase '>
             <Link
+
               href={`/kotoba/monthly/${m.year}/${m.month}`}
-              className="inline-block w-26 hover:underline"
             >
-              {formatYearMonth(m.year, m.month)}
+              {formatYearMonth(m.year, m.month, 'MMM YYYY')}
             </Link>
           </li>
         ))}
         <li>
-          <Link className="hover:underline" href="https://t.me/aboutzy/3460">
+          <Link href="https://t.me/aboutzy/3460">
             Earlier...
           </Link>
         </li>

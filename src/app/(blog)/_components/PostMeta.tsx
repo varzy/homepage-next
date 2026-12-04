@@ -17,7 +17,7 @@ export default function PostMeta({
   const hasTags = showTags && post.tags.length > 0;
 
   return (
-    <div className="text-secondary text-minor">
+    <div className="text-secondary">
       <time className="font-mono" dateTime={post.date}>
         {formatAbsoluteDate(post.date, dateTpl)}
       </time>

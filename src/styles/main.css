@@ -4,11 +4,10 @@
 
 @theme {
   --text-paragraph: 0.9375rem; /* 15px 是双端看起来都较为舒适的正文字号 */
-  --text-minor: 0.8125rem; /* 13px */
 
   --color-background: #ffffff; /* 全站页面底色 */
-  --color-surface: #f7f7f7; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
-  --color-ink: #171717; /* 主文字：标题、正文强调 */
+  --color-surface: #fafafa; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
+  --color-ink: #151515; /* 主文字：标题、正文强调 */
   --color-secondary: #737373; /* 次级信息：日期、副标、辅助说明 */
   --color-muted: #4b5563; /* 介于 ink 与 secondary 之间：列表摘要 */
   --color-border: rgb(0 0 0 / 0.1); /* 常规边框：卡片外框 */
@@ -42,7 +41,7 @@
     @apply text-paragraph text-ink bg-background;
   }
   a {
-    @apply cursor-pointer decoration-1 underline-offset-4;
+    @apply hover:text-ink cursor-pointer decoration-1 underline-offset-4 hover:underline;
   }
 }
 
@@ -56,7 +55,7 @@
 }
 
 @utility g-label {
-  @apply text-secondary text-minor font-mono tracking-wider uppercase;
+  @apply text-secondary font-mono text-sm tracking-wider uppercase;
 }
 
 @utility g-label-xs {
@@ -82,10 +81,6 @@
 
 @utility g-with-prose {
   @apply prose text-paragraph dark:prose-invert prose-h1:text-3xl prose-h1:font-light prose-h2:font-normal prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal prose-code:before:content-none prose-code:font-normal prose-code:after:content-none prose-a:underline-offset-4 prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-strong:font-medium prose-img:block max-w-none text-base leading-loose wrap-break-word;
-}
-
-@utility g-plain-button {
-  @apply cursor-pointer border-0 bg-transparent p-0;
 }
 
 .g-img-loading {

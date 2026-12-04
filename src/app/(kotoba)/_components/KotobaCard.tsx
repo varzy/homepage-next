@@ -16,27 +16,26 @@ export default function KotobaCard({ post }: KotobaCardProps) {
   const publishedTimeLabel = formatAbsoluteDate(post.publishedDate, 'YYYY.MM.DD HH:mm');
 
   return (
-    <article className="mb-4 border-b border-gray-100 py-5" id={post.page_id.replaceAll('-', '')}>
-      {/* 13px */}
-      <div className="text-minor mb-3 flex flex-wrap items-baseline">
+    <article className="bg-surface mb-4 p-5 last:mb-0" id={post.page_id.replaceAll('-', '')}>
+      <div className="text-secondary mb-3 flex flex-wrap items-baseline text-xs">
+        {publishedTimeLabel && (
+          <time className="" dateTime={post.publishedDate}>
+            {publishedTimeLabel}
+          </time>
+        )}
         {post.tags.map((tag) => (
           <Link
             key={tag}
             href={`/kotoba/tags/${encodeURIComponent(tag)}`}
-            className="me-2 hover:underline"
+            className="ms-4 hover:underline"
           >
             #{tag}
           </Link>
         ))}
-        {publishedTimeLabel && (
-          <time className="text-secondary" dateTime={post.publishedDate}>
-            {publishedTimeLabel}
-          </time>
-        )}
       </div>
 
       {post.withTitle && post.title && (
-        <h2 className="text-ink my-4">
+        <h2 className="my-4">
           {post.titleUrl ? (
             <Link
               href={post.titleUrl}

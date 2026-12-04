@@ -30,17 +30,15 @@ export default function Comments() {
     <section className="mt-14">
       <div aria-label="评论">
         {!isShowComments && (
-          <button
-            className="cursor-pointer"
+          <a
+            className="g-label hover:text-ink"
             type="button"
             aria-expanded={isShowComments}
             aria-controls="giscus-comments"
             onClick={() => setIsShowComments(true)}
           >
-            <span className="text-secondary hover:text-ink text-sm underline-offset-4 hover:underline">
-              评论 ({commentCount})
-            </span>
-          </button>
+            <span>Comment ({commentCount})</span>
+          </a>
         )}
       </div>
 

@@ -18,7 +18,7 @@ export default function PostItem({
             {post.title}
           </Link>
         </h2>
-        {post.summary && <p className="text-secondary text-minor mt-2">{post.summary}</p>}
+        {post.summary && <p className="text-secondary mt-2 text-sm">{post.summary}</p>}
       </div>
     </article>
   );

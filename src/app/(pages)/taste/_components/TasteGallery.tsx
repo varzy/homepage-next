@@ -30,8 +30,8 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
                 onClick={() => setShowExtra(opt.value)}
                 aria-pressed={active}
                 className={clsx(
-                  'g-label ms-4 first:ms-0  rounded-md hover:text-ink',
-                  active ? 'text-ink underline' : 'text-secondary',
+                  'g-label ms-4 first:ms-0 hover:text-ink',
+                  active ? 'text-ink underline' : '',
                 )}
               >
                 {opt.label}

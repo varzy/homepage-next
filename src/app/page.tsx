@@ -18,7 +18,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="text-paragraph container px-4 pt-24 pb-20 leading-8 tracking-wider sm:pt-32 sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
+    <main className="text-paragraph container px-4 pt-24 pb-12 leading-8 tracking-wider sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
       <div className="">
         {/* Heading */}
         <h1 className="text-lg">贼歪</h1>
@@ -32,7 +32,7 @@ export default function Home() {
 
         {/* Links */}
         <nav className="mt-14">
-          <ul className="space-y-4">
+          <ul className="space-y-3">
             {links.map((link, index) => (
               <li key={index}>
                 <Link

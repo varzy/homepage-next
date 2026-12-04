@@ -40,7 +40,12 @@ export default function TasteCard({
 
   if (item.url) {
     return (
-      <a href={item.url} target="_blank" rel="noopener noreferrer" className="block">
+      <a
+        href={item.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block hover:no-underline"
+      >
         {inner}
       </a>
     );

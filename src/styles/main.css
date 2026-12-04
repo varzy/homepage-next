@@ -3,15 +3,15 @@
 @plugin '@tailwindcss/typography';
 
 @theme {
-  --text-paragraph: 0.9375rem; /* 15px 是双端看起来都较为舒适的正文字号 */
+  --text-paragraph: 0.9375rem; /* 正文字号 */
 
-  --color-ink: #151515; /* 主文字：标题、正文强调 */
-  --color-background: #ffffff; /* 全站页面底色 */
-  --color-surface: #fafafa; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
+  --color-ink: #151515; /* 主文字 */
+  --color-background: #ffffff; /* 页面底色 */
+  --color-surface: #fafafa; /* 卡片背景 */
   --color-secondary: #737373; /* 次级信息：日期、副标、辅助说明 */
   --color-img-placeholder: #e9e8ed; /* 图片加载 / 加载失败的预留色块 */
   --color-code-bg: #ececec; /* 行内 `code` 背景 */
-  --color-code-fg: #e64433; /* 行内 `code` 文字（玫红）*/
+  --color-code-fg: #e64433; /* 行内 `code` 文字 */
 }
 
 /* Dark · Warm Ink-on-Paper（暖纸感）*/
@@ -23,7 +23,7 @@
     --color-secondary: #8a8a8a;
     --color-img-placeholder: #222222;
     --color-code-bg: #222222;
-    --color-code-fg: #e64433;
+    --color-code-fg: #f57769;
   }
 }
 

@@ -46,7 +46,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
             <div className="g-row-lefty">
               <h2 className="g-label-xs pt-0.5"> {group.alias}</h2>
             </div>
-            <div className="g-row-righty grid grid-cols-3 gap-x-4 gap-y-6">
+            <div className="g-row-righty mt-4 grid grid-cols-3 gap-x-4 gap-y-6 sm:mt-0">
               {group.items.map((item) => (
                 <TasteCard
                   key={item.page_id}

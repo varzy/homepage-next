@@ -18,40 +18,45 @@ export default function Home() {
   ];
 
   return (
-    <main className="container px-4 pt-32 pb-20 leading-8 sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
-      {/* Heading */}
-      <div className="flex items-end">
-        <h1 className="text-base">贼歪</h1>
-      </div>
-      <p className="g-label leading-6">
-        Developer.
-        <br />
-        Blogger.
-        <br />
-        Minimalist.
-      </p>
+    <main className="g-container flex h-dvh flex-col py-20">
+      <div className="flex w-full flex-1 items-center">
+        <div className="flex w-full flex-col gap-16 sm:flex-row">
+          {/* Heading */}
+          <section className="flex-1 shrink-0">
+            <h1 className="text-lg">贼歪</h1>
+            <p className="g-label-xs mt-4 leading-6">
+              Developer.
+              <br />
+              Blogger.
+              <br />
+              Minimalist.
+            </p>
+          </section>
 
-      {/* Links */}
-      <nav aria-label="首页菜单">
-        <ul className="mt-12 space-y-2.5">
-          {links.map((link, index) => (
-            <li key={index}>
-              {/* <span>/&nbsp;</span> */}
-              <Link
-                href={link.href}
-                target={link.target}
-                className="inline-flex items-center hover:underline"
-              >
-                <span className="text-ink w-22">{link.label}</span>
-                <span className="text-secondary g-label">{link.alias}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
+          {/* Links */}
+          <section className="flex-1 shrink-0">
+            <nav aria-label="首页菜单">
+              <ul className="space-y-5">
+                {links.map((link, index) => (
+                  <li key={index}>
+                    <Link
+                      href={link.href}
+                      target={link.target}
+                      className="inline-flex items-center hover:underline"
+                    >
+                      <span className="text-ink w-22">{link.label}</span>
+                      <span className="text-secondary g-label-xs">{link.alias}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </section>
+        </div>
+      </div>
 
       {/* Copyright */}
-      <p className="mt-12 hidden">&copy; 2015 - {+new Date().getFullYear()} 贼歪.</p>
+      <p className="g-label-xs mt-16">&copy; 贼歪 since 2015.</p>
     </main>
   );
 }

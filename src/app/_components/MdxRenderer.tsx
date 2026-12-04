@@ -29,7 +29,7 @@ const SmartCode = ({ children, className, ...props }: MdxCustomComponentProps) =
     const sharedProps = {
       language,
       PreTag: 'div' as const,
-      customStyle: { fontSize: '0.95rem' },
+      customStyle: { fontSize: '0.9rem' },
       wrapLongLines: true,
       ...props,
     };

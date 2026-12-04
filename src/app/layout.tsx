@@ -27,11 +27,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       className={clsx(
         notoSansSC.variable,
         plexMono.variable,
-        'text-ink [&_img]:user-select-none scroll-smooth font-sans antialiased focus:scroll-auto ',
+        'font-sans scroll-smooth focus:scroll-auto ',
       )}
       data-scroll-behavior="smooth"
     >
-      <body className="bg-background tracking-wide">
+      <body>
         <LightboxProvider>{children}</LightboxProvider>
         <Analytics />
         <SpeedInsights />

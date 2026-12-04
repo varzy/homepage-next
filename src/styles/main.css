@@ -5,30 +5,24 @@
 @theme {
   --text-paragraph: 0.9375rem; /* 15px 是双端看起来都较为舒适的正文字号 */
 
+  --color-ink: #151515; /* 主文字：标题、正文强调 */
   --color-background: #ffffff; /* 全站页面底色 */
   --color-surface: #fafafa; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
-  --color-ink: #151515; /* 主文字：标题、正文强调 */
   --color-secondary: #737373; /* 次级信息：日期、副标、辅助说明 */
-  --color-muted: #4b5563; /* 介于 ink 与 secondary 之间：列表摘要 */
-  --color-border: rgb(0 0 0 / 0.1); /* 常规边框：卡片外框 */
-  --color-border-soft: rgb(0 0 0 / 0.05); /* 更轻：内部分隔 hr */
   --color-img-placeholder: #e9e8ed; /* 图片加载 / 加载失败的预留色块 */
   --color-code-bg: #ececec; /* 行内 `code` 背景 */
-  --color-code-fg: #be3b6c; /* 行内 `code` 文字（玫红）*/
+  --color-code-fg: #e64433; /* 行内 `code` 文字（玫红）*/
 }
 
 /* Dark · Warm Ink-on-Paper（暖纸感）*/
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-background: #1d2021;
-    --color-surface: #191a1b;
-    --color-ink: #e8e4dc;
-    --color-secondary: #8a8378;
-    --color-muted: #b6ad9f;
-    --color-border: rgb(255 255 255 / 0.12);
-    --color-border-soft: rgb(255 255 255 / 0.06);
-    --color-img-placeholder: #2a2724;
-    --color-code-bg: #2a2724;
+    --color-ink: #eaeaea;
+    --color-background: #111;
+    --color-surface: #1a1a1a;
+    --color-secondary: #8a8a8a;
+    --color-img-placeholder: #222222;
+    --color-code-bg: #222222;
     --color-code-fg: #e8a8a0;
   }
 }
@@ -38,7 +32,10 @@
     color-scheme: light dark;
   }
   body {
-    @apply text-paragraph text-ink bg-background;
+    @apply text-paragraph text-ink bg-background tracking-wide antialiased;
+  }
+  img {
+    @apply select-none;
   }
   a {
     @apply hover:text-ink cursor-pointer decoration-1 underline-offset-4 hover:underline;

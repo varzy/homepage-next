@@ -11,15 +11,14 @@ export default function PostMeta({
 }) {
   return (
     <div className="text-secondary text-xs leading-6">
-      {' '}
       <time className="me-4 font-mono" dateTime={post.date}>
         {formatAbsoluteDate(post.date, dateTpl)}
-      </time>{' '}
+      </time>
       <span className="me-4">
         <Link className="hover:text-ink hover:underline" href={`/categories/${post.categoryKey}`}>
           {post.categoryAlias}
         </Link>
-      </span>{' '}
+      </span>
       <span>
         {post.tags.map((tag) => (
           <Link

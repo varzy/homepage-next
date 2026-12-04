@@ -17,7 +17,7 @@ export default function KotobaCard({ post }: KotobaCardProps) {
 
   return (
     <article className="bg-surface mb-4 p-4.5 last:mb-0" id={post.page_id.replaceAll('-', '')}>
-      <div className="text-secondary mb-3 flex flex-wrap items-baseline text-xs">
+      <div className="g-label-xs mb-3 flex flex-wrap items-baseline">
         {publishedTimeLabel && (
           <time className="" dateTime={post.publishedDate}>
             {publishedTimeLabel}
@@ -35,7 +35,7 @@ export default function KotobaCard({ post }: KotobaCardProps) {
       </div>
 
       {post.withTitle && post.title && (
-        <h2 className="my-4">
+        <h2 className="my-4 text-sm">
           {post.titleUrl ? (
             <Link
               href={post.titleUrl}

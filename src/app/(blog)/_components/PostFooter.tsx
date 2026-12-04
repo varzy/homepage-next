@@ -31,7 +31,7 @@ export default function Comments() {
       <div aria-label="评论">
         {!isShowComments && (
           <a
-            className="g-label hover:text-ink"
+            className="g-label-xs hover:text-ink"
             type="button"
             aria-expanded={isShowComments}
             aria-controls="giscus-comments"

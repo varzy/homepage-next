@@ -18,12 +18,18 @@ export default function Home() {
   ];
 
   return (
-    <main className="container px-4 pt-32 pb-20 leading-8 tracking-wider sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
+    <main className="container px-4 pt-32 pb-20 leading-8 sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
       {/* Heading */}
-      <div className="flex items-end text-5xl font-semibold">
-        <h1 className="italic">贼歪</h1>
+      <div className="flex items-end">
+        <h1>贼歪</h1>
       </div>
-      <h2 className="mt-3">Developer. Blogger. Minimalist.</h2>
+      <p className="g-label leading-6">
+        Developer.
+        <br />
+        Blogger.
+        <br />
+        Minimalist.
+      </p>
 
       {/* Links */}
       <nav aria-label="首页菜单">
@@ -36,8 +42,8 @@ export default function Home() {
                 target={link.target}
                 className="inline-flex items-center hover:underline"
               >
-                <span className="text-ink w-22 font-semibold tracking-widest">{link.label}</span>
-                <span className="text-secondary font-normal">{link.alias}</span>
+                <span className="text-ink w-22">{link.label}</span>
+                <span className="text-secondary g-label">{link.alias}</span>
               </Link>
             </li>
           ))}

@@ -8,14 +8,14 @@ export interface PageHeroProps {
 
 export default function PageHero({ title, after, children }: PageHeroProps) {
   return (
-    <header className="pb-10">
+    <header className="pb-12">
       {children ? (
         <>{children}</>
       ) : (
         <>
-          {/* text-4xl = 36px, same with prose h1 */}
-          {title && <h1 className="text-ink text-4xl font-semibold">{title}</h1>}
-          {after && <div className="mt-3">{after}</div>}
+          {/* Same with prose h1 */}
+          {title && <h1 className="font- text-3xl">{title}</h1>}
+          {after && <div className="text-secondary mt-4 text-sm">{after}</div>}
         </>
       )}
     </header>

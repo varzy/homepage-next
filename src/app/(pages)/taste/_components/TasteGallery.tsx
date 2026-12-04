@@ -30,7 +30,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
                 onClick={() => setShowExtra(opt.value)}
                 aria-pressed={active}
                 className={clsx(
-                  'ms-4 first:ms-0 font-bold rounded-md hover:text-ink',
+                  'g-label ms-4 first:ms-0  rounded-md hover:text-ink',
                   active ? 'text-ink underline' : 'text-secondary',
                 )}
               >
@@ -44,7 +44,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
       <div className="mt-14">
         {groups.map((group) => (
           <section key={group.name} className="mb-14 last:mb-0">
-            <h2 className="text-xl font-semibold">{group.name}</h2>
+            <h2 className=" ">{group.name}</h2>
             <div className="mt-6 grid grid-cols-3 gap-x-3 gap-y-4 sm:grid-cols-5 sm:gap-y-6">
               {group.items.map((item) => (
                 <TasteCard

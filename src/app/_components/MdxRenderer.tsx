@@ -52,7 +52,7 @@ const SmartCode = ({ children, className, ...props }: MdxCustomComponentProps) =
 
   return (
     <code
-      className="bg-code-bg text-code-fg rounded border-0 px-1 py-0.5 font-mono text-sm font-medium shadow-none"
+      className="bg-code-bg text-code-fg rounded border-0 px-1 py-0.5 font-mono text-sm shadow-none"
       {...props}
     >
       {children}

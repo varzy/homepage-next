@@ -6,7 +6,7 @@ export default function PostMeta({
   post,
   showCategory = true,
   showTags = true,
-  dateTpl = 'MMM DD, YYYY',
+  dateTpl = 'YYYY.MM.DD',
 }: {
   post: PostMetaData;
   showCategory?: boolean;
@@ -17,21 +17,21 @@ export default function PostMeta({
   const hasTags = showTags && post.tags.length > 0;
 
   return (
-    <div className="text-secondary text-sm">
-      <time dateTime={post.date}>{formatAbsoluteDate(post.date, dateTpl)}</time>
+    <div className="text-secondary text-minor">
+      <time className="font-mono" dateTime={post.date}>
+        {formatAbsoluteDate(post.date, dateTpl)}
+      </time>
       {hasCategory && (
-        <span className="ms-2">
-          「
-          <Link className="text-ink hover:underline" href={`/categories/${post.categoryKey}`}>
+        <span className="ms-4">
+          <Link className="hover:text-ink hover:underline" href={`/categories/${post.categoryKey}`}>
             {post.categoryAlias}
           </Link>
-          」
         </span>
       )}
       {hasTags && (
         <span>
           {post.tags.map((tag) => (
-            <Link key={tag} className="text-ink ms-2 hover:underline" href={`/tags/${tag}`}>
+            <Link key={tag} className="hover:text-ink ms-4 hover:underline" href={`/tags/${tag}`}>
               #{tag}
             </Link>
           ))}

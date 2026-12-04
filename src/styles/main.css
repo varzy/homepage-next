@@ -4,10 +4,12 @@
 
 @theme {
   --text-paragraph: 0.9375rem; /* 15px 是双端看起来都较为舒适的正文字号 */
-  --color-background: #f7f7f7; /* 全站页面底色 */
-  --color-surface: #ffffff; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
-  --color-ink: #111111; /* 主文字：标题、正文强调 */
-  --color-secondary: #6b7280; /* 次级信息：日期、副标、辅助说明 */
+  --text-minor: 0.8125rem; /* 13px */
+
+  --color-background: #ffffff; /* 全站页面底色 */
+  --color-surface: #f7f7f7; /* 卡片 / 高出一层的容器（如 KotobaCard）*/
+  --color-ink: #171717; /* 主文字：标题、正文强调 */
+  --color-secondary: #737373; /* 次级信息：日期、副标、辅助说明 */
   --color-muted: #4b5563; /* 介于 ink 与 secondary 之间：列表摘要 */
   --color-border: rgb(0 0 0 / 0.1); /* 常规边框：卡片外框 */
   --color-border-soft: rgb(0 0 0 / 0.05); /* 更轻：内部分隔 hr */
@@ -37,8 +39,7 @@
     color-scheme: light dark;
   }
   body {
-    background-color: var(--color-background);
-    color: var(--color-ink);
+    @apply text-paragraph text-ink bg-background;
   }
   a {
     @apply cursor-pointer decoration-1 underline-offset-4;
@@ -47,11 +48,31 @@
 
 @utility g-container {
   /* 172 = 688px */
-  @apply container mx-auto max-w-172 px-4;
+  @apply container mx-auto max-w-172 px-5;
 }
 
 @utility g-container-content {
-  @apply g-container pt-16 pb-36;
+  @apply g-container pt-14 pb-36;
+}
+
+@utility g-label {
+  @apply text-secondary text-minor font-mono tracking-wider uppercase;
+}
+
+@utility g-label-xs {
+  @apply g-label text-xs;
+}
+
+@utility g-row {
+  @apply flex flex-col gap-2 sm:flex-row sm:items-baseline sm:gap-8;
+}
+
+@utility g-row-lefty {
+  @apply sm:w-24 sm:shrink-0;
+}
+
+@utility g-row-righty {
+  @apply min-w-0 flex-1;
 }
 
 @utility prose-invert {
@@ -60,7 +81,7 @@
 }
 
 @utility g-with-prose {
-  @apply prose dark:prose-invert prose-h1:font-semibold prose-h2:font-semibold prose-code:before:content-none prose-code:after:content-none prose-a:underline-offset-4 prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-img:block max-w-none text-base leading-loose wrap-break-word;
+  @apply prose text-paragraph dark:prose-invert prose-h1:text-3xl prose-h1:font-light prose-h2:font-normal prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal prose-code:before:content-none prose-code:font-normal prose-code:after:content-none prose-a:underline-offset-4 prose-a:font-normal prose-a:text-inherit prose-a:decoration-1 prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none prose-img:w-full prose-img:h-auto prose-strong:font-medium prose-img:block max-w-none text-base leading-loose wrap-break-word;
 }
 
 @utility g-plain-button {

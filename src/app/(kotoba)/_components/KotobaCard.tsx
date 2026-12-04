@@ -13,12 +13,12 @@ interface KotobaCardProps {
 export default function KotobaCard({ post }: KotobaCardProps) {
   const { images, cleanContent } = extractImagesFromMdx(post.content);
   const hasContent = cleanContent.length > 0;
-  const publishedTimeLabel = formatAbsoluteDate(post.publishedDate, 'MMM DD, YYYY HH:mm');
+  const publishedTimeLabel = formatAbsoluteDate(post.publishedDate, 'YYYY.MM.DD HH:mm');
 
   return (
-    <article className="bg-surface mb-4 p-5" id={post.page_id.replaceAll('-', '')}>
+    <article className="mb-4 border-b border-gray-100 py-5" id={post.page_id.replaceAll('-', '')}>
       {/* 13px */}
-      <div className="mb-3 flex flex-wrap items-baseline text-[0.8125rem]">
+      <div className="text-minor mb-3 flex flex-wrap items-baseline">
         {post.tags.map((tag) => (
           <Link
             key={tag}
@@ -36,7 +36,7 @@ export default function KotobaCard({ post }: KotobaCardProps) {
       </div>
 
       {post.withTitle && post.title && (
-        <h2 className="text-ink text-paragraph my-4 font-semibold">
+        <h2 className="text-ink my-4">
           {post.titleUrl ? (
             <Link
               href={post.titleUrl}

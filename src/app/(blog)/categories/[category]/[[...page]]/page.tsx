@@ -50,9 +50,7 @@ export default async function CategoryPage({
   const allPosts = await getCategoryPosts(categoryParam);
 
   return (
-    <BlogPageContainer
-      pageHero={{ title: `「${categoryCtx.alias}」`, after: categoryCtx.description }}
-    >
+    <BlogPageContainer pageHero={{ title: categoryCtx.alias, after: categoryCtx.description }}>
       <PostsContainer
         posts={allPosts}
         currentPage={currentPage}

@@ -34,21 +34,19 @@ export default async function ColumnsPage() {
     <BlogPageContainer pageHero={{ title: '栏目' }}>
       <BlogSection title="Categories">
         {categoryLinks.map((category, index) => (
-          <div className="mt-5" key={index}>
-            <h3 className="text-base font-semibold">
-              「
+          <div className="mb-5 last:mb-0" key={index}>
+            <h3>
               <Link className="hover:underline" href={category.href}>
                 {category.label}
               </Link>
-              」
             </h3>
-            <p className="text-muted mt-1.5 text-sm">{category.desc}</p>
+            <p className="text-secondary mt-1.5 text-sm">{category.desc}</p>
           </div>
         ))}
       </BlogSection>
 
       <BlogSection title="Tags">
-        <ul className="m-0 list-none p-0">
+        <ul className="m-0 list-none p-0 text-sm">
           {sortedTags.map(({ tag, postsCount }) => (
             <li key={tag} className="me-5 mb-3 inline-block">
               <PostTag tag={tag} count={postsCount} />
@@ -59,7 +57,7 @@ export default async function ColumnsPage() {
 
       <BlogSection title="Pinned">
         {pinnedPosts.map((post) => (
-          <PostItemArchive key={post.page_id} {...post} dateTpl="MMM DD, YYYY"></PostItemArchive>
+          <PostItemArchive key={post.page_id} {...post} dateTpl="YYYY.MM.DD"></PostItemArchive>
         ))}
       </BlogSection>
     </BlogPageContainer>

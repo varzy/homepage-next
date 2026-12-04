@@ -10,7 +10,7 @@ dayjs.extend(timezone);
 dayjs.extend(relativeTime);
 dayjs.locale('zh-cn');
 
-export function formatAbsoluteDate(dateStr: string, tpl: string = 'MMM DD, YYYY'): string {
+export function formatAbsoluteDate(dateStr: string, tpl: string = 'YYYY.MM.DD'): string {
   const date = dayjs(dateStr).tz('Asia/Shanghai');
   if (!date.isValid()) return dateStr;
 

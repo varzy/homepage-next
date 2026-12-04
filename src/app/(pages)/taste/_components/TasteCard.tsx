@@ -25,14 +25,14 @@ export default function TasteCard({
         </div>
       )}
       {/* title */}
-      <h3 className="m-0 text-sm font-semibold">
+      <h3 className="m-0 text-sm">
         <span>{item.title}</span>
         {showExtra && item.alias && (
-          <span className="text-secondary font-extralight"> ({item.alias})</span>
+          <span className="text-secondary text-xs font-extralight"> ({item.alias})</span>
         )}
       </h3>
       {/* label */}
-      {item.label && <div className="text-muted mt-1.5 text-xs">{item.label}</div>}
+      {item.label && <div className="text-secondary mt-1.5 text-xs">{item.label}</div>}
       {/* content */}
       {showExtra && item.content && <p className="mt-1.5 text-xs">{item.content}</p>}
     </article>

@@ -1,22 +1,25 @@
 import Link from 'next/link';
 import { PostMeta as PostMetaData } from '@/app/_lib/post-loader';
-import PostMeta from './PostMeta';
+// import PostMeta from './PostMeta';
+import { formatAbsoluteDate } from '@/utils/date';
 
 export default function PostItem({
-  showCategory = true,
-  showTags = true,
-  dateTpl = 'MMM DD, YYYY',
+  dateTpl = 'YYYY.MM.DD',
   ...post
-}: PostMetaData & { showCategory?: boolean; showTags?: boolean; dateTpl?: string }) {
+}: PostMetaData & { dateTpl?: string }) {
   return (
-    <article className="mb-8 last:mb-0">
-      <PostMeta post={post} showCategory={showCategory} showTags={showTags} dateTpl={dateTpl} />
-      <h2 className="text-ink py-2 font-semibold">
-        <Link className="hover:underline" href={'/posts/' + post.slug}>
-          {post.title}
-        </Link>
-      </h2>
-      {post.summary && <p className="text-muted text-sm">{post.summary}</p>}
+    <article className="g-row mb-10 last:mb-0">
+      <time className="g-label-xs g-row-lefty" dateTime={post.date}>
+        {formatAbsoluteDate(post.date, dateTpl)}
+      </time>
+      <div className="g-row-righty">
+        <h2 className="text-ink">
+          <Link className="hover:underline" href={'/posts/' + post.slug}>
+            {post.title}
+          </Link>
+        </h2>
+        {post.summary && <p className="text-secondary text-minor mt-2">{post.summary}</p>}
+      </div>
     </article>
   );
 }

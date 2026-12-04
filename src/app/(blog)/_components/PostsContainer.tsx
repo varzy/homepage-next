@@ -6,16 +6,12 @@ import PostItem from './PostItem';
 export default function PostsContainer({
   posts,
   currentPage,
-  showCategory = false,
-  showTags = false,
-  dateTpl = 'MMM DD, YYYY',
+  dateTpl = 'YYYY.MM.DD',
   urlPrefix = '/',
 }: {
   posts: PostMeta[];
   currentPage: number;
   urlPrefix?: string;
-  showCategory?: boolean;
-  showTags?: boolean;
   dateTpl?: string;
 }) {
   const prePage = SITE_CONFIG.blogPerPage;
@@ -25,13 +21,7 @@ export default function PostsContainer({
     <>
       <div className="posts">
         {currentPagePosts.map((post) => (
-          <PostItem
-            key={post.page_id}
-            showCategory={showCategory}
-            showTags={showTags}
-            dateTpl={dateTpl}
-            {...post}
-          ></PostItem>
+          <PostItem key={post.page_id} dateTpl={dateTpl} {...post}></PostItem>
         ))}
       </div>
       <NumberedPagination

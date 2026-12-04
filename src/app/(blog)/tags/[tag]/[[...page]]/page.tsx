@@ -40,12 +40,7 @@ export default async function Tag({
 
   return (
     <BlogPageContainer pageHero={{ title: '#' + tagText }}>
-      <PostsContainer
-        posts={allPosts}
-        currentPage={currentPage}
-        showTags={false}
-        urlPrefix={`/tags/${tag}`}
-      />
+      <PostsContainer posts={allPosts} currentPage={currentPage} urlPrefix={`/tags/${tag}`} />
     </BlogPageContainer>
   );
 }

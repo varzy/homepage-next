@@ -1,17 +1,14 @@
-import { Jost, Noto_Serif_SC } from 'next/font/google';
+import { IBM_Plex_Mono, Noto_Sans_SC } from 'next/font/google';
 
-export const jostSans = Jost({
+export const notoSansSC = Noto_Sans_SC({
   subsets: ['latin'],
-  fallback: [
-    'PingFang SC',
-    'Hiragino Sans GB',
-    'Noto Sans CJK SC',
-    'Microsoft YaHei',
-    'sans-serif',
-  ],
+  variable: '--font-noto-sans-sc',
+  fallback: ['PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'system-ui', 'sans-serif'],
 });
 
-export const notoSerifSans = Noto_Serif_SC({
+export const plexMono = IBM_Plex_Mono({
   subsets: ['latin'],
-  fallback: ['ui-serif', 'system-ui', 'Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif'],
+  weight: ['300', '400'],
+  variable: '--font-plex-mono',
+  fallback: ['ui-monospace', 'Menlo', 'Consolas', 'monospace'],
 });

@@ -21,12 +21,11 @@ export default function MonthlyPagination({ months, year, month }: MonthlyPagina
 
   return (
     <Pagination
-      ariaLabel="月份导航"
       prev={
         newer
           ? {
               href: monthHref(newer),
-              label: `‹ ${formatYearMonth(newer.year, newer.month, 'MMM')}`,
+              label: `< ${formatYearMonth(newer.year, newer.month, 'MMM')}`,
             }
           : undefined
       }
@@ -34,7 +33,7 @@ export default function MonthlyPagination({ months, year, month }: MonthlyPagina
         older
           ? {
               href: monthHref(older),
-              label: `${formatYearMonth(older.year, older.month, 'MMM')} ›`,
+              label: `${formatYearMonth(older.year, older.month, 'MMM')} >`,
             }
           : undefined
       }

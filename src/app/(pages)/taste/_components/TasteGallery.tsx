@@ -20,7 +20,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
 
   return (
     <>
-      <div className="mt-14 mb-12 flex justify-start uppercase">
+      <div className="mt-14 flex justify-start uppercase">
         {OPTIONS.map((opt) => {
           const active = opt.value === tasteCardRichness;
           return (
@@ -42,7 +42,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
 
       <>
         {groups.map((group) => (
-          <section key={group.name} className="g-row mb-16 last:mb-0 sm:items-start">
+          <section key={group.name} className="g-row mt-16 sm:items-start">
             <div className="g-row-lefty">
               <h2 className="g-label pt-0.5 uppercase">{group.alias}</h2>
             </div>

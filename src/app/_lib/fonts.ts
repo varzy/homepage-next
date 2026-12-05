@@ -9,6 +9,5 @@ export const notoSansSC = Noto_Sans_SC({
 export const ibmPlexMono = IBM_Plex_Mono({
   subsets: ['latin'],
   weight: ['400'],
-  preload: false,
   variable: '--font-ibm-plex-mono',
 });

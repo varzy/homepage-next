@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   title: `贼歪`,
   keywords: `贼歪, zy, 个人网站, 博客, 技术, 前端, Notion, Homepage, Blog`,
-  description: `Hi, 我是贼歪。Web 开发者，写字的人，INFJ。`,
+  description: `Hi, 我是贼歪。Developer. Blogger. Minimalist.`,
   author: `贼歪`,
   lang: `zh-CN`,
   siteUrl: `https://varzy.me`, // RSS 需要的网站 URL

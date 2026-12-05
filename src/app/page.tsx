@@ -21,7 +21,7 @@ export default function Home() {
     <main className="text-paragraph container px-4 pt-24 pb-12 leading-8 tracking-widest sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
       {/* Heading */}
       <h1 className="text-lg">贼歪</h1>
-      <p className="g-label-xs mt-4 leading-6 uppercase">
+      <p className="g-label mt-4 leading-6 uppercase">
         Developer.
         <br />
         Blogger.
@@ -40,7 +40,7 @@ export default function Home() {
                 className="inline-flex items-baseline hover:underline"
               >
                 <span className="text-ink w-22">{link.label}</span>
-                <span className="g-label-xs text-secondary">{link.alias}</span>
+                <span className="g-label text-secondary">{link.alias}</span>
               </Link>
             </li>
           ))}
@@ -48,7 +48,7 @@ export default function Home() {
       </nav>
 
       {/* Copyright */}
-      <p className="g-label-xs mt-18">&copy; 贼歪 since 2015.</p>
+      <p className="g-label mt-18">&copy; 贼歪 since 2015.</p>
     </main>
   );
 }

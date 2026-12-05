@@ -65,11 +65,7 @@
 }
 
 @utility g-label {
-  @apply font-mono text-sm text-secondary;
-}
-
-@utility g-label-xs {
-  @apply g-label text-xs;
+  @apply font-mono text-xs text-secondary;
 }
 
 @utility g-row {

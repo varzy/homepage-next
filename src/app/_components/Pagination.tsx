@@ -22,7 +22,7 @@ const Goto = ({ href, label }: PaginationItem) => (
 export default function Pagination({ prev, next, children }: PaginationProps) {
   return (
     <nav className="mt-16">
-      <ul className="g-label-xs m-0 grid list-none grid-cols-[1fr_auto_1fr] items-center p-0">
+      <ul className="g-label m-0 grid list-none grid-cols-[1fr_auto_1fr] items-center p-0">
         <li className="text-left">{prev && <Goto {...prev} />}</li>
         <li className="text-secondary text-center">{children}</li>
         <li className="text-right">{next && <Goto {...next} />}</li>

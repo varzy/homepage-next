@@ -20,7 +20,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
 
   return (
     <>
-      <div className="mt-14 mb-12 flex justify-start">
+      <div className="mt-14 mb-12 flex justify-start uppercase">
         {OPTIONS.map((opt) => {
           const active = opt.value === tasteCardRichness;
           return (
@@ -30,7 +30,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
               onClick={() => setTasteCardRichness(opt.value)}
               aria-pressed={active}
               className={clsx(
-                'g-label-xs ms-5 first:ms-0 hover:text-ink',
+                'g-label ms-5 first:ms-0 hover:text-ink',
                 active ? 'text-ink underline' : '',
               )}
             >
@@ -44,7 +44,7 @@ export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] 
         {groups.map((group) => (
           <section key={group.name} className="g-row mb-16 last:mb-0 sm:items-start">
             <div className="g-row-lefty">
-              <h2 className="g-label-xs pt-0.5"> {group.alias}</h2>
+              <h2 className="g-label pt-0.5 uppercase">{group.alias}</h2>
             </div>
             <div className="g-row-righty mt-4 grid grid-cols-3 gap-x-4 gap-y-6 sm:mt-0">
               {group.items.map((item) => (

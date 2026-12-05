@@ -17,9 +17,9 @@ export default function KotobaCard({ post }: KotobaCardProps) {
 
   return (
     <article className="bg-surface mb-4 p-4.5 last:mb-0" id={post.page_id.replaceAll('-', '')}>
-      <div className="g-label-xs mb-3 flex flex-wrap items-baseline">
+      <div className="text-secondary mb-3 flex flex-wrap items-baseline text-xs">
         {publishedTimeLabel && (
-          <time className="" dateTime={post.publishedDate}>
+          <time className="g-label-xs" dateTime={post.publishedDate}>
             {publishedTimeLabel}
           </time>
         )}

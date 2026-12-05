@@ -11,7 +11,7 @@ export default function PostMeta({
 }) {
   return (
     <div className="text-secondary text-xs leading-6">
-      <time className="me-4 font-mono" dateTime={post.date}>
+      <time className="g-label-xs me-4" dateTime={post.date}>
         {formatAbsoluteDate(post.date, dateTpl)}
       </time>
       <span className="me-4">

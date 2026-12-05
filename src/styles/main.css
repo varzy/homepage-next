@@ -3,8 +3,20 @@
 @plugin '@tailwindcss/typography';
 
 @theme {
-  --text-paragraph: 0.9375rem; /* 正文字号 */
+  /* Fonts */
+  --font-sans:
+    var(--font-noto-sans-sc), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-mono:
+    var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
 
+  /* Text */
+  --text-paragraph: 0.9375rem;
+
+  /* Colors */
   --color-ink: #151515; /* 主文字 */
   --color-background: #ffffff; /* 页面底色 */
   --color-surface: #fafafa; /* 卡片背景 */
@@ -30,6 +42,7 @@
 @layer base {
   html {
     color-scheme: light dark;
+    @apply scroll-smooth font-sans focus:scroll-auto;
   }
   body {
     @apply bg-background text-paragraph tracking-wide text-ink antialiased;
@@ -52,7 +65,7 @@
 }
 
 @utility g-label {
-  @apply font-mono text-sm tracking-wider text-secondary uppercase;
+  @apply font-mono text-sm text-secondary;
 }
 
 @utility g-label-xs {
@@ -78,8 +91,6 @@
 
 @utility g-with-prose {
   @apply prose max-w-none text-paragraph leading-7 tracking-wide wrap-break-word dark:prose-invert [&>*:first-child]:mt-0;
-  /* strong */
-  @apply prose-strong:font-medium;
   /* h1...h6 */
   @apply prose-h1:text-3xl prose-h1:font-normal prose-h2:text-xl prose-h2:font-normal prose-h3:text-lg prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal;
   /* a */

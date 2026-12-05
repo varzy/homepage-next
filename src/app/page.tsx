@@ -18,36 +18,34 @@ export default function Home() {
   ];
 
   return (
-    <main className="text-paragraph container px-4 pt-24 pb-12 leading-8 tracking-wider sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
-      <div className="">
-        {/* Heading */}
-        <h1 className="text-lg">贼歪</h1>
-        <p className="g-label-xs mt-4 leading-6">
-          Developer.
-          <br />
-          Blogger.
-          <br />
-          Minimalist.
-        </p>
+    <main className="text-paragraph container px-4 pt-24 pb-12 leading-8 tracking-widest sm:pl-12 md:pl-16 lg:pl-32 xl:pl-48 2xl:pl-80">
+      {/* Heading */}
+      <h1 className="text-lg">贼歪</h1>
+      <p className="g-label-xs mt-4 leading-6 uppercase">
+        Developer.
+        <br />
+        Blogger.
+        <br />
+        Minimalist.
+      </p>
 
-        {/* Links */}
-        <nav className="mt-14">
-          <ul className="space-y-3">
-            {links.map((link, index) => (
-              <li key={index}>
-                <Link
-                  href={link.href}
-                  target={link.target}
-                  className="inline-flex items-baseline hover:underline"
-                >
-                  <span className="text-ink w-22">{link.label}</span>
-                  <span className="g-label-xs text-secondary">{link.alias}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </div>
+      {/* Links */}
+      <nav className="mt-14 uppercase">
+        <ul className="space-y-3">
+          {links.map((link, index) => (
+            <li key={index}>
+              <Link
+                href={link.href}
+                target={link.target}
+                className="inline-flex items-baseline hover:underline"
+              >
+                <span className="text-ink w-22">{link.label}</span>
+                <span className="g-label-xs text-secondary">{link.alias}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       {/* Copyright */}
       <p className="g-label-xs mt-18">&copy; 贼歪 since 2015.</p>

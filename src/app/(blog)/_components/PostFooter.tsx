@@ -37,7 +37,7 @@ export default function Comments() {
             aria-controls="giscus-comments"
             onClick={() => setIsShowComments(true)}
           >
-            <span>Comment ({commentCount})</span>
+            <span>COMMENT ({commentCount})</span>
           </a>
         )}
       </div>

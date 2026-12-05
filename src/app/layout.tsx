@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 import LightboxProvider from '@/app/_components/LightboxProvider';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
-import { notoSansSC, plexMono } from './_lib/fonts';
+import { notoSansSC, ibmPlexMono } from './_lib/fonts';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -24,11 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang={SITE_CONFIG.lang}
-      className={clsx(
-        notoSansSC.variable,
-        plexMono.variable,
-        'scroll-smooth font-sans focus:scroll-auto',
-      )}
+      className={clsx(notoSansSC.variable, ibmPlexMono.variable)}
       data-scroll-behavior="smooth"
     >
       <body>

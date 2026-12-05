@@ -21,8 +21,8 @@ export default function NumberedPagination({
 
   return (
     <Pagination
-      prev={showPrev ? { href: pageHref(current - 1), label: '< Prev' } : undefined}
-      next={showNext ? { href: pageHref(current + 1), label: 'Next >' } : undefined}
+      prev={showPrev ? { href: pageHref(current - 1), label: '< PREV' } : undefined}
+      next={showNext ? { href: pageHref(current + 1), label: 'NEXT >' } : undefined}
     >
       {current} / {totalPage}
     </Pagination>

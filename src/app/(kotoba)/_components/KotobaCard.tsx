@@ -35,7 +35,7 @@ export default function KotobaCard({ post }: KotobaCardProps) {
       </div>
 
       {post.withTitle && post.title && (
-        <h2 className="my-4 text-sm">
+        <h2 className="my-4">
           {post.titleUrl ? (
             <Link
               href={post.titleUrl}

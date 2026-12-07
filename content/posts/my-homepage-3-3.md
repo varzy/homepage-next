@@ -7,15 +7,13 @@ tags: ["个人主页"]
 date: "2026-12-07"
 slug: "my-homepage-3-3"
 summary: "这一次，我以「瑞士风格」为出发点重新设计了自己的主页。"
-last_edited_time: "2026-12-07T07:49:00.000Z"
-last_fetched_time: "2026-12-07T07:49:37.385Z"
+last_edited_time: "2026-12-07T13:42:00.000Z"
+last_fetched_time: "2026-12-07T13:43:07.847Z"
 page_id: "42fdc9c0-364a-80d8-ba75-eb7a0f4c7451"
 icon: "🥇"
 ---
 
-上个版本的更新日志：[主页 3.2](https://varzy.me/posts/my-homepage-3-2)。
-
-这次的更新主要面向样式和风格。
+上个版本的更新日志：[主页 3.2](https://varzy.me/posts/my-homepage-3-2)。这次的更新主要面向样式和风格。
 
 如果硬要给上个版本的风格找一个设计理念，那应该是还原电纸书。我使用了 Noto Serif SC 这个衬线字体作为主力字体，并且 PC 和移动端的所有页面都采用了完全自上而下的流式布局，即希望所有的内容都能像自己写字一样一行行排下去。背景色则选用了我认为非常像 Kindle 屏幕的冷白灰色。
 

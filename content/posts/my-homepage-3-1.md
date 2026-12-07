@@ -1,5 +1,5 @@
 ---
-title: "主页 3.1"
+title: "主页 3.1：新页面"
 category: "Nichijou"
 type: "Post"
 status: "Published"
@@ -7,8 +7,8 @@ tags: ["个人主页"]
 date: "2026-08-14"
 slug: "my-homepage-3-1"
 summary: "新的页面，和更多的减法。"
-last_edited_time: "2026-09-04T02:27:00.000Z"
-last_fetched_time: "2026-09-04T02:28:07.114Z"
+last_edited_time: "2026-12-07T02:13:00.000Z"
+last_fetched_time: "2026-12-07T03:05:38.183Z"
 page_id: "3b8dc9c0-364a-8014-96cf-cc25a5545aee"
 icon: "🌠"
 ---

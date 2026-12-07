@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "build:debug": "next build  --debug",
-    "release": "git pull && pnpm fetch:all && pnpm run format && pnpm run exam && git add . && git commit -m 'Release.' && git push",
+    "release": "git pull && pnpm fetch:all && pnpm run exam && git add . && git commit -m 'Release.' && git push",
     "start": "next start",
     "lint": "oxlint",
     "format": "oxfmt",

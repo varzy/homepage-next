@@ -26,7 +26,6 @@
   --color-code-fg: #e64433; /* 行内 `code` 文字 */
 }
 
-/* Dark · Warm Ink-on-Paper（暖纸感）*/
 @media (prefers-color-scheme: dark) {
   :root {
     --color-ink: #eaeaea;

@@ -85,7 +85,7 @@
 }
 
 @utility g-with-prose {
-  @apply prose max-w-none text-paragraph leading-7 tracking-wide wrap-break-word text-ink dark:prose-invert [&>*:first-child]:mt-0;
+  @apply prose max-w-none text-paragraph leading-7 tracking-wide wrap-break-word text-ink sm:text-base dark:prose-invert [&>*:first-child]:mt-0;
   /* h1...h6 */
   @apply prose-h1:text-3xl prose-h1:font-normal prose-h2:text-xl prose-h2:font-normal prose-h3:text-lg prose-h3:font-normal prose-h4:font-normal prose-h5:font-normal prose-h6:font-normal;
   /* a */

@@ -7,8 +7,8 @@ tags: ["个人主页"]
 date: "2026-12-07"
 slug: "my-homepage-3-3"
 summary: "这一次，我以「瑞士风格」为出发点重新设计了自己的主页。"
-last_edited_time: "2026-12-08T10:46:00.000Z"
-last_fetched_time: "2026-12-08T10:47:32.619Z"
+last_edited_time: "2026-12-08T16:20:00.000Z"
+last_fetched_time: "2026-12-08T16:21:20.120Z"
 page_id: "42fdc9c0-364a-80d8-ba75-eb7a0f4c7451"
 icon: "🥇"
 ---
@@ -27,7 +27,7 @@ icon: "🥇"
 
 ![4caec69194e1cc17.png](https://cdn.varzy.me/public/2026/12/posts/42fdc9c0-364a-80d8-ba75-eb7a0f4c7451/4caec69194e1cc17.png)
 
-（援引自 [swiss-design.fun](http://swiss-design.fun/)）
+（图片援引自 [swiss-design.fun](http://swiss-design.fun/)）
 
 ## 文字
 
@@ -41,9 +41,9 @@ icon: "🥇"
 
 同时，我将页面上绝大部分的文字样式做了统一，只留下了三种规格。需要大面积阅读的正文采用了 15px/16px + 黑色，副标题、简介等采用 14px + 灰色，而按钮、小标题、日期等 label 形文字则采用 12px + 灰色 + 等宽字体 (IBM Plex Mono)。
 
-![8292c2015ff599b8.png](https://cdn.varzy.me/public/2026/12/posts/42fdc9c0-364a-80d8-ba75-eb7a0f4c7451/8292c2015ff599b8.png)
+整个网页只用到了 5 种字号，2 种颜色，2 种字重。
 
-如果算上 H1 和 H2 这样的标题，整个网页只用到了 5 种字号，2 种颜色，2 种字重。
+![8292c2015ff599b8.png](https://cdn.varzy.me/public/2026/12/posts/42fdc9c0-364a-80d8-ba75-eb7a0f4c7451/8292c2015ff599b8.png)
 
 ## 颜色和留白
 

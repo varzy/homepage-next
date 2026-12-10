@@ -15,6 +15,10 @@ const SCHEMA = {
   place: { place: {} },
   date_taken: { date: {} },
   album: { select: {} },
+  // 以下三列是站点同步脚本（scripts/fetch-photos.ts）依赖的通用列
+  status: { select: {} },
+  last_edited_time: { last_edited_time: {} },
+  last_fetched_time: { date: {} },
   aperture: { number: {} },
   shutter_speed: { rich_text: {} },
   iso: { number: {} },
@@ -70,6 +74,7 @@ export class PhotosDatabase {
       photo: { files: [{ name: p.title, type: 'external', external: { url: p.url } }] },
       width: { number: p.width },
       height: { number: p.height },
+      status: { select: { name: 'Published' } },
     };
     if (p.device) properties.device = { select: { name: p.device } };
     if (p.lens) properties.lens = { select: { name: p.lens } };

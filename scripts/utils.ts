@@ -16,11 +16,27 @@ export const getTextProperty = (prop: any): string => {
 export const getSelectProperty = (prop: any): string => prop?.select?.name || '';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const getSelectIdProperty = (prop: any): string => prop?.select?.id || '';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const getMultiSelectProperty = (prop: any): string[] =>
   prop?.multi_select?.map((item: any) => item.name) || [];
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const getUrlProperty = (prop: any): string => prop?.url || '';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const getNumberProperty = (prop: any): number | null => prop?.number ?? null;
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const getPlaceProperty = (prop: any): { lat: number; lon: number; name: string } | null =>
+  prop?.place
+    ? {
+        lat: prop.place.lat,
+        lon: prop.place.lon,
+        name: prop.place.name || prop.place.address || '',
+      }
+    : null;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const getCheckboxProperty = (prop: any): boolean => prop?.checkbox ?? false;

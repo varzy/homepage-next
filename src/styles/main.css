@@ -48,6 +48,9 @@
   }
   img {
     @apply select-none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
   }
   a {
     @apply cursor-pointer decoration-1 underline-offset-4 hover:text-ink hover:underline;

@@ -57,3 +57,26 @@ export interface TasteMetadata extends SyncMetadata {
   url?: string;
   label?: string;
 }
+
+export interface PhotoMetadata extends SyncMetadata {
+  title: string;
+  brief: string;
+  status: string;
+  /** 图片 CDN 地址（photo 文件列，缺失时回退 url 列） */
+  photo: string;
+  width: number | null;
+  height: number | null;
+  album: string;
+  /** album 选项在 Notion 中的固定 id；重命名相册不会变 */
+  album_id: string;
+  device: string;
+  lens: string;
+  date_taken: string;
+  place_lat: number | null;
+  place_lon: number | null;
+  place_name: string;
+  aperture: number | null;
+  shutter_speed: string;
+  iso: number | null;
+  focal_length: number | null;
+}

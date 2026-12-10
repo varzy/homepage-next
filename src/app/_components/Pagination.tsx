@@ -10,7 +10,7 @@ export interface PaginationProps {
   ariaLabel?: string;
   prev?: PaginationItem;
   next?: PaginationItem;
-  children: ReactNode;
+  children?: ReactNode;
 }
 
 const Goto = ({ href, label }: PaginationItem) => (

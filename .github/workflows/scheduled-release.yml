@@ -40,6 +40,7 @@ jobs:
           NOTION_PAGES_DATABASE_ID: ${{ secrets.NOTION_PAGES_DATABASE_ID }}
           NOTION_KOTOBA_DATABASE_ID: ${{ secrets.NOTION_KOTOBA_DATABASE_ID }}
           NOTION_TASTE_DATABASE_ID: ${{ secrets.NOTION_TASTE_DATABASE_ID }}
+          NOTION_PHOTOS_DATABASE_ID: ${{ secrets.NOTION_PHOTOS_DATABASE_ID }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

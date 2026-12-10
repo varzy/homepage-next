@@ -32,9 +32,6 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Check homepage and its workspace dependencies
-        run: pnpm run exam:all
-
       - name: Fetch content from Notion
         run: pnpm fetch:all
         env:
@@ -47,8 +44,8 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
-      - name: Format synced content
-        run: pnpm exec oxfmt content .fetch-state.json
+      - name: Check homepage and its workspace dependencies
+        run: pnpm run exam
 
       - name: Commit and push if changed
         run: |

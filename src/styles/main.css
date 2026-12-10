@@ -41,7 +41,7 @@
 @layer base {
   html {
     color-scheme: light dark;
-    @apply scroll-smooth font-sans focus:scroll-auto;
+    @apply scroll-auto font-sans;
   }
   body {
     @apply bg-background text-paragraph tracking-wide text-ink antialiased;
@@ -63,7 +63,7 @@
 }
 
 @utility g-container-content {
-  @apply g-container pt-14 pb-36;
+  @apply g-container pt-16 pb-36;
 }
 
 @utility g-label {
@@ -85,6 +85,11 @@
 @utility prose-invert {
   --tw-prose-body: var(--color-ink);
   --tw-prose-headings: var(--color-ink);
+}
+
+@utility g-fifty-gray {
+  filter: grayscale(0.86) contrast(0.96);
+  /* @apply hover:filter-none; */
 }
 
 @utility g-with-prose {

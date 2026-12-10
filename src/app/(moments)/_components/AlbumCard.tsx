@@ -6,7 +6,7 @@ export default function AlbumCard({ album }: { album: Album }) {
   const cover = album.photos[0];
 
   return (
-    <Link href={`/photos/albums/${album.id}`} className="group block hover:no-underline">
+    <Link href={`/moments/albums/${album.id}`} className="group block hover:no-underline">
       <div className="aspect-square">
         <ImageSet
           key={cover.page_id}
@@ -14,13 +14,12 @@ export default function AlbumCard({ album }: { album: Album }) {
           alt={album.title}
           sizes="(max-width: 688px) 50vw, 240px"
           loading="lazy"
-          className="size-full object-cover"
+          className="g-fifty-gray size-full object-cover"
         />
       </div>
-      <h3 className="mt-3 text-sm group-hover:underline">{album.title}</h3>
+      <h3 className="mt-2 text-sm group-hover:underline">{album.title}</h3>
       <div className="g-label mt-1">
-        {/* <p>{album.month && `${album.year}.${album.month}`}</p> */}
-        <p>{album.photos.length} photos</p>
+        <p>{album.photos.length} moments</p>
       </div>
     </Link>
   );

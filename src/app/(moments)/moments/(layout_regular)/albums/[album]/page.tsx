@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import PageHero from '@/app/_components/PageHero';
 import { getAllPhotos, groupAlbums } from '@/app/_lib/photos-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
-import PhotoGrid from '../../../_components/PhotoGrid';
+import PhotoGrid from '../../../../_components/PhotoGrid';
 
 type Params = { album: string };
 
@@ -28,12 +28,7 @@ export default async function AlbumPage({ params }: { params: Promise<Params> })
 
   return (
     <>
-      <PageHero
-        title={album.title}
-        after={
-          (album.month ? `${album.year}.${album.month} · ` : '') + `${album.photos.length} posts`
-        }
-      />
+      <PageHero title={album.title} />
       <PhotoGrid photos={album.photos} />
     </>
   );

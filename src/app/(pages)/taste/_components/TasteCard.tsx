@@ -32,7 +32,7 @@ export default function TasteCard({
       </h3>
 
       {/* label */}
-      {item.label && <div className="text-secondary mt-1.5 text-xs">{item.label}</div>}
+      {item.label && <div className="mt-1.5 text-xs">{item.label}</div>}
 
       {/* content */}
       {richness > 2 && item.content && <p className="mt-1.5 text-xs">{item.content}</p>}

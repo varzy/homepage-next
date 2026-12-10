@@ -5,8 +5,8 @@ export default async function PagesLayout({ children }: Readonly<{ children: Rea
     <>
       <SiteHeader
         links={[
-          { label: '随手拍', href: '/photos' },
-          { label: '相册', href: '/photos/albums' },
+          { label: '随手拍', href: '/moments' },
+          { label: '相册', href: '/moments/albums' },
         ]}
       />
       <div className="g-container-content">

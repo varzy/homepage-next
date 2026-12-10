@@ -11,7 +11,7 @@ export default function Home() {
       href: 'https://instagram.com/varzyme',
       target: '_blank',
     },
-    // { label: '随手拍', alias: 'Photos', href: '/photos' },
+    // { label: '随手拍', alias: 'Moments', href: '/moments' },
     { label: '书影音', alias: 'Taste', href: '/taste' },
     { label: '器用', alias: 'Gear', href: '/gear' },
     { label: '代码库', alias: 'Github', href: 'https://github.com/varzy', target: '_blank' },

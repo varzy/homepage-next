@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   return { title: album?.title, icons: getEmojiFavicon('🧶') };
 }
 
-export default async function AlbumPage({ params }: { params: Promise<Params> }) {
+export default async function MomentAlbumPage({ params }: { params: Promise<Params> }) {
   const album = await findAlbum((await params).album);
   if (!album) notFound();
 

@@ -8,6 +8,8 @@ import {
 import { compressImage, type CompressedImage } from '@zy/image-compression';
 import { R2ImageUploader, extractExtension, type R2UploaderOptions } from './r2-uploader.ts';
 
+export { R2ImageUploader } from './r2-uploader.ts';
+
 export interface ImageProcessingStats {
   total: number;
   processed: number;

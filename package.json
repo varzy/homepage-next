@@ -25,6 +25,7 @@
     "sync:pages": "tsx scripts/fetch-pages.ts -- --full-sync",
     "sync:all": "pnpm run sync:posts && pnpm run sync:kotoba && pnpm run sync:taste && pnpm run sync:pages",
     "no2tg2:release": "pnpm --filter no2tg2 release",
+    "ph2no:upload": "pnpm --filter ph2no upload",
     "imgtiny:compress": "pnpm --filter imgtiny compress",
     "exam:all": "pnpm --filter \"*\" run exam"
   },

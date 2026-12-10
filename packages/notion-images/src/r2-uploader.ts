@@ -103,6 +103,11 @@ export class R2ImageUploader {
     this.publicDomain = (opts.publicDomain ?? DEFAULT_PUBLIC_DOMAIN).replace(/\/$/, '');
   }
 
+  /** key 对应的公开访问 URL。 */
+  urlFor(key: string): string {
+    return `${this.publicDomain}/${key}`;
+  }
+
   /** 按 host 精确匹配，避免路径中的域名片段误判。 */
   isHosted(url: string): boolean {
     try {
@@ -123,8 +128,12 @@ export class R2ImageUploader {
     pageId: string,
     contentType: string,
   ): Promise<ImageUploadResult> {
-    const key = composeNewImageKey(label, pageId, buffer, ext);
-    const publicUrl = `${this.publicDomain}/${key}`;
+    return this.uploadToKey(composeNewImageKey(label, pageId, buffer, ext), buffer, contentType);
+  }
+
+  /** 上传到调用方指定的 key（幂等：已存在则 HEAD 跳过）。ph2no 使用 `photos/` 前缀。 */
+  async uploadToKey(key: string, buffer: Buffer, contentType: string): Promise<ImageUploadResult> {
+    const publicUrl = this.urlFor(key);
 
     if (await this.objectExists(key)) {
       console.log(`✅ Already on R2, skip upload: ${key}`);

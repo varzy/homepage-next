@@ -199,6 +199,27 @@ importers:
         specifier: workspace:*
         version: link:../image-compression
 
+  packages/ph2no:
+    dependencies:
+      '@notionhq/client':
+        specifier: 'catalog:'
+        version: 5.31.1
+      '@zy/image-compression':
+        specifier: workspace:*
+        version: link:../image-compression
+      '@zy/notion-images':
+        specifier: workspace:*
+        version: link:../notion-images
+      dotenv:
+        specifier: ^18.0.10
+        version: 18.0.10
+      exifr:
+        specifier: ^7.1.3
+        version: 7.1.3
+      sharp:
+        specifier: ^0.34.5
+        version: 0.34.5
+
 packages:
 
   '@alloc/quick-lru@5.3.0':
@@ -2037,6 +2058,9 @@ packages:
   events@3.3.0:
     resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
     engines: {node: '>=0.8.x'}
+
+  exifr@7.1.3:
+    resolution: {integrity: sha512-g/aje2noHivrRSLbAUtBPWFbxKdKhgj/xr1vATDdUXPOFYJlQ62Ft0oy+72V6XLIpDJfHs6gXLbBLAolqOXYRw==}
 
   expect-type@1.4.0:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
@@ -4676,6 +4700,8 @@ snapshots:
   event-target-shim@5.0.1: {}
 
   events@3.3.0: {}
+
+  exifr@7.1.3: {}
 
   expect-type@1.4.0: {}
 

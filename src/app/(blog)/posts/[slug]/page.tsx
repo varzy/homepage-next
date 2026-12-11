@@ -1,8 +1,8 @@
 import { notFound } from 'next/navigation';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
 import PostFooter from '@/app/(blog)/_components/PostFooter';
-import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getAllPosts, getPostBySlug, getPostWithContent } from '@/app/_lib/posts-loader';
+import MdxRenderer from '@/components/MdxRenderer';
+import { getAllPosts, getPostBySlug, getPostWithContent } from '@/loaders/posts-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 import PostMeta from '../../_components/PostMeta';
 

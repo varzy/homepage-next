@@ -1,12 +1,12 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import PageHero from '@/app/_components/PageHero';
+import PageHero from '@/components/PageHero';
 import {
   getAllKotobaPosts,
   getAllKotobaTags,
   getKotobaPostsWithContentByTag,
-} from '@/app/_lib/kotoba-loader';
-import { buildTagPageParams } from '@/app/_lib/pagination-utils';
+} from '@/loaders/kotoba-loader';
+import { buildTagPageParams } from '@/loaders/pagination-utils';
 import { SITE_CONFIG } from '@/site.config';
 import { safeDecodeTag } from '@/utils/url';
 import KotobaContainer from '../../../../_components/KotobaContainer';

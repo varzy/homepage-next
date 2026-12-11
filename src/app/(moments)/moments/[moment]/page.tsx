@@ -1,7 +1,7 @@
 import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import LightboxImage from '@/app/_components/LightboxImage';
-import { getAllPhotos } from '@/app/_lib/moments-loader';
+import LightboxImage from '@/components/LightboxImage';
+import { getAllPhotos } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 type Params = { moment: string };

@@ -1,7 +1,7 @@
 import { type Metadata } from 'next';
 import { getEmojiFavicon } from '@/utils/favicon';
-import { getAllPosts, getAllPostsCount, getPostsTotalWords } from '../../_lib/posts-loader';
-import type { PostMeta } from '../../_lib/posts-loader';
+import { getAllPosts, getAllPostsCount, getPostsTotalWords } from '../../../loaders/posts-loader';
+import type { PostMeta } from '../../../loaders/posts-loader';
 import BlogPageContainer from '../_components/BlogPageContainer';
 import BlogSection from '../_components/BlogSection';
 import PostItemArchive from '../_components/PostItemArchive';

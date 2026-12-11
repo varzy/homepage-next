@@ -1,8 +1,8 @@
 import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import GiscusComment from '@/app/_components/GiscusComment';
-import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getPageWithContent } from '@/app/_lib/pages-loader';
+import GiscusComment from '@/components/GiscusComment';
+import MdxRenderer from '@/components/MdxRenderer';
+import { getPageWithContent } from '@/loaders/pages-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: `往来`, icons: getEmojiFavicon('🎐') };

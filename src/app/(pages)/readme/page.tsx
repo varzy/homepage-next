@@ -1,9 +1,9 @@
 import { type Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import ImageSet from '@/app/_components/ImageSet';
-import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getPageWithContent } from '@/app/_lib/pages-loader';
+import ImageSet from '@/components/ImageSet';
+import MdxRenderer from '@/components/MdxRenderer';
+import { getPageWithContent } from '@/loaders/pages-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: `README`, icons: getEmojiFavicon('❤️') };

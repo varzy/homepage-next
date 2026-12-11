@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
-import LightboxImage from '@/app/_components/LightboxImage';
-import Prose from '@/app/_components/Prose';
+import LightboxImage from '@/components/LightboxImage';
+import Prose from '@/components/Prose';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: `Buy me a Coffee`, icons: getEmojiFavicon('☕️') };

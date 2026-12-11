@@ -1,5 +1,5 @@
-import Pagination from '@/app/_components/Pagination';
-import { KotobaMonth } from '@/app/_lib/kotoba-loader';
+import Pagination from '@/components/Pagination';
+import { KotobaMonth } from '@/loaders/kotoba-loader';
 import { formatYearMonth } from '@/utils/date';
 
 interface MonthlyPaginationProps {

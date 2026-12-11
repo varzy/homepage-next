@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import PageHero from '@/app/_components/PageHero';
-import { getAllKotobaPosts, getAllKotobaTags } from '@/app/_lib/kotoba-loader';
+import PageHero from '@/components/PageHero';
+import { getAllKotobaPosts, getAllKotobaTags } from '@/loaders/kotoba-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: '标签', icons: getEmojiFavicon('🏷️') };

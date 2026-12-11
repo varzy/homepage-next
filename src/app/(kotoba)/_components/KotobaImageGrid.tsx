@@ -1,4 +1,4 @@
-import LightboxImage from '@/app/_components/LightboxImage';
+import LightboxImage from '@/components/LightboxImage';
 
 interface KotobaImageGridProps {
   images: string[];

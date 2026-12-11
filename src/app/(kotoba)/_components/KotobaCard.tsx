@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import MdxRenderer from '@/app/_components/MdxRenderer';
-import { KotobaPostWithContent } from '@/app/_lib/kotoba-loader';
+import MdxRenderer from '@/components/MdxRenderer';
+import { KotobaPostWithContent } from '@/loaders/kotoba-loader';
 import { formatAbsoluteDate } from '@/utils/date';
 import { extractImagesFromMdx } from '../_lib/kotoba-utils';
 import KotobaImageGrid from './KotobaImageGrid';

@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import ImageSet from '@/app/_components/ImageSet';
-import type { Album } from '@/app/_lib/moments-loader';
+import ImageSet from '@/components/ImageSet';
+import type { Album } from '@/loaders/moments-loader';
 
 export default function AlbumCard({ album }: { album: Album }) {
   const cover = album.photos[0];

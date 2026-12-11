@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import PageHero from '@/app/_components/PageHero';
-import { getAllKotobaMonths } from '@/app/_lib/kotoba-loader';
+import PageHero from '@/components/PageHero';
+import { getAllKotobaMonths } from '@/loaders/kotoba-loader';
 import { formatYearMonth } from '@/utils/date';
 import { getEmojiFavicon } from '@/utils/favicon';
 

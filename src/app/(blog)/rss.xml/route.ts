@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import RSS from 'rss';
-import { getAllPosts, type PostMeta } from '@/app/_lib/posts-loader';
+import { getAllPosts, type PostMeta } from '@/loaders/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 
 export const dynamic = 'force-static';

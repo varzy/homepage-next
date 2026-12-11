@@ -1,7 +1,7 @@
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { oneDark, oneLight } from 'react-syntax-highlighter/dist/cjs/styles/prism';
-import LightboxImage from '@/app/_components/LightboxImage';
+import LightboxImage from './LightboxImage';
 import Prose from './Prose';
 
 interface MdxRendererProps {

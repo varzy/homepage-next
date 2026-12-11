@@ -1,5 +1,5 @@
-import ImageSet from '@/app/_components/ImageSet';
-import type { TasteItemWithContent } from '@/app/_lib/taste-loader';
+import ImageSet from '@/components/ImageSet';
+import type { TasteItemWithContent } from '@/loaders/taste-loader';
 
 export default function TasteCard({
   item,

@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Prose from '@/app/_components/Prose';
+import Prose from '@/components/Prose';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: '404', icons: getEmojiFavicon('😵') };

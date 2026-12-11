@@ -2,7 +2,7 @@
 
 import clsx from 'clsx';
 import { useEffect, useState } from 'react';
-import GiscusComment from '@/app/_components/GiscusComment';
+import GiscusComment from '@/components/GiscusComment';
 
 export default function Comments() {
   const [isShowComments, setIsShowComments] = useState(false);

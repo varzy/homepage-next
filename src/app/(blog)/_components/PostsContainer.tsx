@@ -1,5 +1,5 @@
-import NumberedPagination from '@/app/_components/NumberedPagination';
-import { PostMeta } from '@/app/_lib/posts-loader';
+import NumberedPagination from '@/components/NumberedPagination';
+import { PostMeta } from '@/loaders/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 import PostItem from './PostItem';
 

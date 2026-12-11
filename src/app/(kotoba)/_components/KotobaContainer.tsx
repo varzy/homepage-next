@@ -1,5 +1,5 @@
-import NumberedPagination from '@/app/_components/NumberedPagination';
-import { KotobaPostWithContent } from '@/app/_lib/kotoba-loader';
+import NumberedPagination from '@/components/NumberedPagination';
+import { KotobaPostWithContent } from '@/loaders/kotoba-loader';
 import { SITE_CONFIG } from '@/site.config';
 import KotobaCard from './KotobaCard';
 

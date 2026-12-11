@@ -2,7 +2,7 @@
 
 import clsx from 'clsx';
 import { useState } from 'react';
-import type { TasteItemWithContent } from '@/app/_lib/taste-loader';
+import type { TasteItemWithContent } from '@/loaders/taste-loader';
 import TasteCard from './TasteCard';
 
 export type TasteCategory = { name: string; alias: string; aspect: number };

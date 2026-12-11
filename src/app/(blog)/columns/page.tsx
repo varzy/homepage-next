@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
 import PostTag from '@/app/(blog)/_components/PostTag';
-import { getAllPosts, getAllTags, getPostsByTag } from '@/app/_lib/posts-loader';
+import { getAllPosts, getAllTags, getPostsByTag } from '@/loaders/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
 import BlogSection from '../_components/BlogSection';

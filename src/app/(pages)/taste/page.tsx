@@ -1,7 +1,7 @@
 import { type Metadata } from 'next';
-import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getPageWithContent } from '@/app/_lib/pages-loader';
-import { getAllTasteItemsWithContent, groupTasteByCategory } from '@/app/_lib/taste-loader';
+import MdxRenderer from '@/components/MdxRenderer';
+import { getPageWithContent } from '@/loaders/pages-loader';
+import { getAllTasteItemsWithContent, groupTasteByCategory } from '@/loaders/taste-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 import TasteGallery, { type TasteCategory } from './_components/TasteGallery';
 

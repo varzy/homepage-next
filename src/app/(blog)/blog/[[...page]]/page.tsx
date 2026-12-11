@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
 import PostsContainer from '@/app/(blog)/_components/PostsContainer';
-import { buildIndexPageParams } from '@/app/_lib/pagination-utils';
-import { getAllPosts } from '@/app/_lib/posts-loader';
+import { buildIndexPageParams } from '@/loaders/pagination-utils';
+import { getAllPosts } from '@/loaders/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
 

@@ -1,4 +1,4 @@
-import SiteHeader from '@/app/_components/SiteHeader';
+import SiteHeader from '@/components/SiteHeader';
 
 export default function KotobaLayout({ children }: { children: React.ReactNode }) {
   return (

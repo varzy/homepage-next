@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import ImageSet from '@/app/_components/ImageSet';
-import type { MomentMeta } from '@/app/_lib/moments-loader';
+import ImageSet from '@/components/ImageSet';
+import type { MomentMeta } from '@/loaders/moments-loader';
 
 export default function PhotoGrid({ photos }: { photos: MomentMeta[] }) {
   return (

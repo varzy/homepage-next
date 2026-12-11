@@ -1,12 +1,5 @@
-import SiteHeader from '@/components/SiteHeader';
+import SiteShell from '@/components/SiteShell';
 
-export default async function PagesLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <>
-      <SiteHeader />
-      <div className="g-container-content">
-        <main>{children}</main>
-      </div>
-    </>
-  );
+export default function PagesLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <SiteShell>{children}</SiteShell>;
 }

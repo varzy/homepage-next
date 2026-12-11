@@ -1,9 +1,9 @@
 import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import PhotoGrid from '@/app/moments/_components/PhotoGrid';
 import PageHero from '@/components/PageHero';
 import { getAllPhotos, groupAlbums } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
-import PhotoGrid from '../../../../_components/PhotoGrid';
 
 type Params = { album: string };
 

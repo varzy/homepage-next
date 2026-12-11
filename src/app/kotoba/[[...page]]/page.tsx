@@ -1,12 +1,12 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import KotobaContainer from '@/app/kotoba/_components/KotobaContainer';
 import PageHero from '@/components/PageHero';
 import { getAllKotobaPosts, getAllKotobaPostsWithContent } from '@/loaders/kotoba-loader';
 import { buildIndexPageParams } from '@/loaders/pagination-utils';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
-import KotobaContainer from '../../_components/KotobaContainer';
 
 export const metadata: Metadata = { title: '贼歪说', icons: getEmojiFavicon('🍃') };
 

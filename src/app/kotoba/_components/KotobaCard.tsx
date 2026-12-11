@@ -1,8 +1,8 @@
 import Link from 'next/link';
+import { extractImagesFromMdx } from '@/app/kotoba/_lib/kotoba-utils';
 import MdxRenderer from '@/components/MdxRenderer';
 import { KotobaPostWithContent } from '@/loaders/kotoba-loader';
 import { formatAbsoluteDate } from '@/utils/date';
-import { extractImagesFromMdx } from '../_lib/kotoba-utils';
 import KotobaImageGrid from './KotobaImageGrid';
 import KotobaProse from './KotobaProse';
 

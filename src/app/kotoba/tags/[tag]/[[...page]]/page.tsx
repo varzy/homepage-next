@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import KotobaContainer from '@/app/kotoba/_components/KotobaContainer';
 import PageHero from '@/components/PageHero';
 import {
   getAllKotobaPosts,
@@ -9,7 +10,6 @@ import {
 import { buildTagPageParams } from '@/loaders/pagination-utils';
 import { SITE_CONFIG } from '@/site.config';
 import { safeDecodeTag } from '@/utils/url';
-import KotobaContainer from '../../../../_components/KotobaContainer';
 
 export const dynamicParams = false;
 

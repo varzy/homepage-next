@@ -1,10 +1,10 @@
 import { notFound } from 'next/navigation';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
 import PostFooter from '@/app/(blog)/_components/PostFooter';
+import PostMeta from '@/app/(blog)/_components/PostMeta';
 import MdxRenderer from '@/components/MdxRenderer';
 import { getAllPosts, getPostBySlug, getPostWithContent } from '@/loaders/posts-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
-import PostMeta from '../../_components/PostMeta';
 
 interface PageProps {
   params: Promise<{ slug: string }>;

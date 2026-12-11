@@ -1,12 +1,12 @@
 import { Analytics } from '@vercel/analytics/next';
-import '../styles/main.css';
+import '@/styles/main.css';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import clsx from 'clsx';
 import type { Metadata } from 'next';
 import LightboxProvider from '@/components/LightboxProvider';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
-import { notoSansSC, ibmPlexMono } from '../utils/fonts';
+import { notoSansSC, ibmPlexMono } from '@/utils/fonts';
 
 export const dynamic = 'force-static';
 export const revalidate = false;

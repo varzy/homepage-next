@@ -1,8 +1,8 @@
 import { type Metadata } from 'next';
+import AlbumCard from '@/app/moments/_components/AlbumCard';
 import PageHero from '@/components/PageHero';
 import { getAllPhotos, groupAlbums } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
-import AlbumCard from '../../../_components/AlbumCard';
 
 export const metadata: Metadata = { title: '相册', icons: getEmojiFavicon('🧶') };
 

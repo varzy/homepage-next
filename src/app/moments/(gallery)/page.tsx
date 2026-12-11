@@ -1,8 +1,8 @@
 import { type Metadata } from 'next';
+import PhotoGrid from '@/app/moments/_components/PhotoGrid';
 import PageHero from '@/components/PageHero';
 import { getAllPhotos, groupPhotosByYear } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
-import PhotoGrid from '../../_components/PhotoGrid';
 
 export const metadata: Metadata = { title: '随手拍', icons: getEmojiFavicon('📷') };
 

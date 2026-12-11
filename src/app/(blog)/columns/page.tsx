@@ -1,12 +1,12 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
+import BlogSection from '@/app/(blog)/_components/BlogSection';
+import PostItemArchive from '@/app/(blog)/_components/PostItemArchive';
 import PostTag from '@/app/(blog)/_components/PostTag';
 import { getAllPosts, getAllTags, getPostsByTag } from '@/loaders/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
-import BlogSection from '../_components/BlogSection';
-import PostItemArchive from '../_components/PostItemArchive';
 
 export const metadata: Metadata = { title: '栏目', icons: getEmojiFavicon('📰') };
 

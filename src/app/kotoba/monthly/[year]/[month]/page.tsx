@@ -1,11 +1,11 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import KotobaCard from '@/app/kotoba/_components/KotobaCard';
+import MonthlyPagination from '@/app/kotoba/_components/MonthlyPagination';
 import PageHero from '@/components/PageHero';
 import { getAllKotobaMonths, getKotobaPostsWithContentByMonth } from '@/loaders/kotoba-loader';
 import { formatYearMonth } from '@/utils/date';
 import { getEmojiFavicon } from '@/utils/favicon';
-import KotobaCard from '../../../../_components/KotobaCard';
-import MonthlyPagination from '../../../../_components/MonthlyPagination';
 
 export const dynamicParams = false;
 

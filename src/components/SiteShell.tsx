@@ -8,7 +8,7 @@ export default function SiteShell({
   return (
     <>
       <SiteHeader links={links} />
-      <main className="g-container-content">{children}</main>
+      <main className="g-container pt-16 pb-36">{children}</main>
     </>
   );
 }

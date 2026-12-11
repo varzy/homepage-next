@@ -62,10 +62,6 @@
   @apply container mx-auto max-w-172 px-5;
 }
 
-@utility g-container-content {
-  @apply g-container pt-16 pb-36;
-}
-
 @utility g-label {
   @apply font-mono text-xs text-secondary;
 }
@@ -82,14 +78,14 @@
   @apply min-w-0 flex-1;
 }
 
-@utility prose-invert {
-  --tw-prose-body: var(--color-ink);
-  --tw-prose-headings: var(--color-ink);
-}
-
 @utility g-fifty-gray {
   filter: grayscale(0.86) contrast(0.96);
   @apply hover:filter-none focus:filter-none;
+}
+
+@utility prose-invert {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
 }
 
 @utility g-with-prose {

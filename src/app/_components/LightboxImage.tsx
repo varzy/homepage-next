@@ -5,6 +5,7 @@ import ImageSet from './ImageSet';
 import { useLightbox } from './LightboxProvider';
 
 interface LightboxImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
+  withLoading?: boolean;
   wrapperClassName?: string;
 }
 
@@ -13,6 +14,7 @@ export default function LightboxImage({
   alt,
   className,
   wrapperClassName,
+  withLoading = true,
   ...rest
 }: LightboxImageProps) {
   const { open } = useLightbox();
@@ -23,14 +25,16 @@ export default function LightboxImage({
 
   // 放大图始终用原始全尺寸 src（不压缩）；srcset 渲染与错误兜底交由 ImageSet
   return (
-    <button
-      type="button"
-      onMouseDown={(e) => e.preventDefault()}
-      onClick={() => open(src)}
-      className={wrapperClassName ?? 'contents'}
-      aria-label={alt || 'View image'}
-    >
-      <ImageSet {...rest} src={src} alt={alt} className={clsx(className, 'cursor-pointer')} />
+    <button type="button" className={clsx(wrapperClassName)}>
+      <ImageSet
+        {...rest}
+        src={src}
+        alt={alt}
+        onClick={() => open(src)}
+        onMouseDown={(e) => e.preventDefault()}
+        withLoading={withLoading}
+        className={clsx(className, 'cursor-pointer')}
+      />
     </button>
   );
 }

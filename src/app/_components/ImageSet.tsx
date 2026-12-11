@@ -41,9 +41,16 @@ function buildImageSrcset(url: string): string | undefined {
 interface ImageSetProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   src: string;
   sizes?: string;
+  withLoading?: boolean;
 }
 
-export default function ImageSet({ src, sizes, className, ...rest }: ImageSetProps) {
+export default function ImageSet({
+  src,
+  sizes,
+  className,
+  withLoading = true,
+  ...rest
+}: ImageSetProps) {
   const [loaded, setLoaded] = useState(false);
   const [error, setError] = useState(false);
   const imgRef = useRef<HTMLImageElement>(null);
@@ -68,7 +75,11 @@ export default function ImageSet({ src, sizes, className, ...rest }: ImageSetPro
       decoding="async"
       onLoad={() => setLoaded(true)}
       onError={() => setError(true)}
-      className={clsx(!loaded && !error && 'g-img-loading', error && 'g-img-error', className)}
+      className={clsx(
+        !loaded && !error && withLoading && 'g-img-loading',
+        error && 'g-img-error',
+        className,
+      )}
     />
   );
 }

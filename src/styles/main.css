@@ -89,7 +89,7 @@
 
 @utility g-fifty-gray {
   filter: grayscale(0.86) contrast(0.96);
-  /* @apply hover:filter-none; */
+  @apply hover:filter-none focus:filter-none;
 }
 
 @utility g-with-prose {

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ImageSet from '@/app/_components/ImageSet';
 import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getPageWithContent } from '@/app/_lib/page-loader';
+import { getPageWithContent } from '@/app/_lib/pages-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: `README`, icons: getEmojiFavicon('❤️') };

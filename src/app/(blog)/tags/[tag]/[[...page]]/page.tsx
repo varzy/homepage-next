@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import BlogPageContainer from '@/app/(blog)/_components/BlogPageContainer';
 import PostsContainer from '@/app/(blog)/_components/PostsContainer';
 import { buildTagPageParams } from '@/app/_lib/pagination-utils';
-import { getAllPosts, getPostsByTag, getAllTags } from '@/app/_lib/post-loader';
+import { getAllPosts, getPostsByTag, getAllTags } from '@/app/_lib/posts-loader';
 import { SITE_CONFIG } from '@/site.config';
 import { getEmojiFavicon } from '@/utils/favicon';
 import { safeDecodeTag } from '@/utils/url';

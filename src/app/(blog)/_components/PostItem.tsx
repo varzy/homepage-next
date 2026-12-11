@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PostMeta as PostMetaData } from '@/app/_lib/post-loader';
+import { PostMeta as PostMetaData } from '@/app/_lib/posts-loader';
 // import PostMeta from './PostMeta';
 import { formatAbsoluteDate } from '@/utils/date';
 

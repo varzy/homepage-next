@@ -57,7 +57,7 @@ async function main(): Promise<void> {
 
   const db = new PhotosDatabase(
     requireEnv('NOTION_API_SECRET'),
-    requireEnv('NOTION_PHOTOS_DATABASE_ID'),
+    requireEnv('NOTION_MOMENTS_DATABASE_ID'),
   );
   const r2 = new R2ImageUploader();
   await db.ensureSchema();

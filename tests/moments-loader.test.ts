@@ -3,10 +3,10 @@ import {
   groupAlbums,
   groupPhotosByYear,
   parseAlbumName,
-  type Photo,
+  type MomentMeta,
 } from '../src/app/_lib/moments-loader';
 
-const photo = (id: string, album: string, date: string): Photo => ({
+const photo = (id: string, album: string, date: string): MomentMeta => ({
   page_id: id,
   slug: id,
   title: id,

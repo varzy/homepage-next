@@ -1,7 +1,7 @@
 import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import MdxRenderer from '@/app/_components/MdxRenderer';
-import { getPageWithContent } from '@/app/_lib/page-loader';
+import { getPageWithContent } from '@/app/_lib/pages-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: `赵越的简历`, icons: getEmojiFavicon('🔖') };

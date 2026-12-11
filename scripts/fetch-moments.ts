@@ -19,7 +19,7 @@ import {
 const yaml = (v: string | number | null): string => (v === null ? '""' : JSON.stringify(v));
 
 void runNotionFetch<PhotoMetadata>({
-  databaseId: process.env.NOTION_PHOTOS_DATABASE_ID,
+  databaseId: process.env.NOTION_MOMENTS_DATABASE_ID,
   collection: 'moments',
   label: 'moments',
   sorts: [{ property: 'date_taken', direction: 'descending' }],

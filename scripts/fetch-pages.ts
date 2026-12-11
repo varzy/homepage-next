@@ -13,7 +13,7 @@ import {
 void runNotionFetch<PageMetadata>({
   databaseId: process.env.NOTION_PAGES_DATABASE_ID,
   collection: 'pages',
-  label: 'page',
+  label: 'pages',
   extractMetadata(page) {
     const p = page.properties;
     return {

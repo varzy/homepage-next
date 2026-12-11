@@ -13,7 +13,7 @@ import {
 void runNotionFetch<PostMetadata>({
   databaseId: process.env.NOTION_POSTS_DATABASE_ID,
   collection: 'posts',
-  label: 'post',
+  label: 'posts',
   filters: [{ property: 'type', select: { equals: 'Post' } }],
   sorts: [{ property: 'date', direction: 'descending' }],
   extractMetadata(page) {

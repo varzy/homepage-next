@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import ImageSet from '@/app/_components/ImageSet';
-import type { Photo } from '@/app/_lib/moments-loader';
+import type { MomentMeta } from '@/app/_lib/moments-loader';
 
-export default function PhotoGrid({ photos }: { photos: Photo[] }) {
+export default function PhotoGrid({ photos }: { photos: MomentMeta[] }) {
   return (
     <>
       <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-10">

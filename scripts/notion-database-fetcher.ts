@@ -3,8 +3,9 @@ import path from 'path';
 import { Client, isFullPage, type PageObjectResponse } from '@notionhq/client';
 import { NotionImageProcessor } from '@zy/notion-images';
 import { NotionToMarkdown } from 'notion-to-md';
-import type { FetchResult, FetchState, SyncMetadata, SyncMode } from './types';
-import { cleanupOrphanedFiles } from './utils';
+import type { SyncMetadata } from '../src/types/frontmatter';
+import type { FetchResult, FetchState, SyncMode } from './types';
+import { cleanupOrphanedFiles, generateFrontmatter } from './utils';
 
 type Query = Parameters<Client['dataSources']['query']>[0];
 type PropertyFilter = Extract<NonNullable<Query['filter']>, { property: string }>;
@@ -28,8 +29,10 @@ interface NotionFetcherConfig<T extends SyncMetadata> {
   getFileKey(entry: T): string;
   /** 返回图片处理日志中的条目标识。返回空字符串时跳过正文图片处理。 */
   getConvertIdentifier(entry: T): string;
-  /** 将元数据和已转换的正文拼成要写入磁盘的完整 Markdown。 */
-  generateContent(entry: T, content: string): string;
+  /** 将元数据和已转换的正文拼成要写入磁盘的完整 Markdown；默认按声明顺序序列化全部字段。 */
+  generateContent?(entry: T, content: string): string;
+  /** 是否抓取并转换页面正文；纯元数据集合设为 false 可省去每页一次 Notion 请求。 */
+  includeBody?: boolean;
 }
 
 export async function runNotionFetch<T extends SyncMetadata>(
@@ -240,13 +243,15 @@ class NotionDatabaseFetcher<T extends SyncMetadata> {
       }
     }
 
-    const blocks = await this.markdown.pageToMarkdown(pageId);
-    const content = this.markdown.toMarkdownString(blocks).parent || '';
+    let content = '';
+    if (this.config.includeBody !== false) {
+      const blocks = await this.markdown.pageToMarkdown(pageId);
+      content = this.markdown.toMarkdownString(blocks).parent || '';
+    }
+
     const fetchedAt = new Date().toISOString();
-    const mdContent = this.config.generateContent(
-      { ...updatedEntry, last_fetched_time: fetchedAt },
-      content,
-    );
+    const generateContent = this.config.generateContent ?? generateFrontmatter;
+    const mdContent = generateContent({ ...updatedEntry, last_fetched_time: fetchedAt }, content);
     const filePath = path.join(this.outputDir, `${this.config.getFileKey(entry)}.md`);
     fs.writeFileSync(filePath, mdContent, 'utf-8');
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env tsx
 
 import 'dotenv/config';
+import type { PageMetadata } from '../src/types/frontmatter';
 import { runNotionFetch } from './notion-database-fetcher';
-import type { PageMetadata } from './types';
 import {
   getTextProperty,
   getSelectProperty,
@@ -27,16 +27,4 @@ void runNotionFetch<PageMetadata>({
   },
   getFileKey: (e) => e.slug,
   getConvertIdentifier: (e) => e.slug,
-  generateContent(meta, content) {
-    return `---
-page_id: "${meta.page_id}"
-title: "${meta.title.replace(/"/g, '\\"')}"
-slug: "${meta.slug}"
-status: "${meta.status}"
-last_edited_time: "${meta.last_edited_time}"
-last_fetched_time: "${meta.last_fetched_time || ''}"
----
-
-${content}`;
-  },
 });

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   groupAlbums,
-  groupPhotosByYear,
+  groupMomentsByYear,
   parseAlbumName,
   type MomentMeta,
 } from '../src/loaders/moments-loader';
@@ -48,23 +48,23 @@ describe('groupAlbums', () => {
 
   it('无日期在最前，其后年份倒序，忽略无相册照片', () => {
     expect(groups.map((g) => g.year)).toEqual([undefined, '2026', '2025']);
-    expect(groups.flatMap((g) => g.albums).flatMap((a) => a.photos).length).toBe(5);
+    expect(groups.flatMap((g) => g.albums).flatMap((a) => a.moments).length).toBe(5);
   });
   it('同年内按月份倒序，相册内照片按拍摄时间正序', () => {
     expect(groups[1].albums.map((a) => a.title)).toEqual(['杭州', '青岛']);
-    expect(groups[1].albums[1].photos.map((p) => p.page_id)).toEqual(['b', 'a']);
+    expect(groups[1].albums[1].moments.map((p) => p.page_id)).toEqual(['b', 'a']);
   });
 });
 
-describe('groupPhotosByYear', () => {
+describe('groupMomentsByYear', () => {
   it('年份倒序，无拍摄时间的在最后，组内保持顺序', () => {
-    const groups = groupPhotosByYear([
+    const groups = groupMomentsByYear([
       photo('a', '', '2026-12-01T10:00:00+08:00'),
       photo('b', '', '2026-01-01T10:00:00+08:00'),
       photo('c', '', ''),
       photo('d', '', '2025-06-01T10:00:00+08:00'),
     ]);
     expect(groups.map((g) => g.year)).toEqual(['2026', '2025', undefined]);
-    expect(groups[0].photos.map((p) => p.page_id)).toEqual(['a', 'b']);
+    expect(groups[0].moments.map((p) => p.page_id)).toEqual(['a', 'b']);
   });
 });

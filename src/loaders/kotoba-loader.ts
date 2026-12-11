@@ -1,4 +1,5 @@
 import path from 'path';
+import type { KotobaMetadata, StoredFrontmatter } from '@/types/frontmatter';
 import { getYearMonth } from '@/utils/date';
 import {
   CacheManager,
@@ -10,17 +11,7 @@ import {
 
 const KOTOBA_DIR = path.join(process.cwd(), 'content/kotoba');
 
-type KotobaFrontmatterData = {
-  page_id?: string;
-  title?: string;
-  status?: string;
-  tags?: string[];
-  title_url?: string;
-  with_title?: boolean;
-  published_time?: string;
-  last_edited_time?: string;
-  last_fetched_time?: string;
-};
+type KotobaFrontmatterData = StoredFrontmatter<KotobaMetadata>;
 
 export interface KotobaPost {
   page_id: string;

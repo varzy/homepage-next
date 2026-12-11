@@ -2,18 +2,18 @@ import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import PhotoGrid from '@/app/moments/_components/PhotoGrid';
 import PageHero from '@/components/PageHero';
-import { getAllPhotos, groupAlbums } from '@/loaders/moments-loader';
+import { getAllMoments, groupAlbums } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 type Params = { album: string };
 
 async function findAlbum(id: string) {
-  const albums = groupAlbums(await getAllPhotos()).flatMap((g) => g.albums);
+  const albums = groupAlbums(await getAllMoments()).flatMap((g) => g.albums);
   return albums.find((a) => a.id === id);
 }
 
 export async function generateStaticParams(): Promise<Params[]> {
-  const albums = groupAlbums(await getAllPhotos()).flatMap((g) => g.albums);
+  const albums = groupAlbums(await getAllMoments()).flatMap((g) => g.albums);
   return albums.map((a) => ({ album: a.id }));
 }
 
@@ -29,7 +29,7 @@ export default async function MomentAlbumPage({ params }: { params: Promise<Para
   return (
     <>
       <PageHero title={album.title} />
-      <PhotoGrid photos={album.photos} />
+      <PhotoGrid photos={album.moments} />
     </>
   );
 }

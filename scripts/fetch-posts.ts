@@ -1,8 +1,8 @@
 #!/usr/bin/env tsx
 
 import 'dotenv/config';
+import type { PostMetadata } from '../src/types/frontmatter';
 import { runNotionFetch } from './notion-database-fetcher';
-import type { PostMetadata } from './types';
 import {
   getTextProperty,
   getSelectProperty,
@@ -36,21 +36,4 @@ void runNotionFetch<PostMetadata>({
   },
   getFileKey: (e) => e.slug,
   getConvertIdentifier: (e) => e.slug,
-  generateContent(metadata, content) {
-    return `---
-title: "${metadata.title.replace(/"/g, '\\"')}"
-category: "${metadata.category}"
-type: "${metadata.type}"
-status: "${metadata.status}"
-tags: [${metadata.tags.map((tag) => `"${tag}"`).join(', ')}]
-date: "${metadata.date}"
-slug: "${metadata.slug}"
-summary: "${metadata.summary.replace(/"/g, '\\"')}"
-last_edited_time: "${metadata.last_edited_time}"
-last_fetched_time: "${metadata.last_fetched_time || ''}"
-page_id: "${metadata.page_id}"${metadata.icon ? `\nicon: "${metadata.icon}"` : ''}
----
-
-${content}`;
-  },
 });

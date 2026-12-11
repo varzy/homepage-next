@@ -1,8 +1,8 @@
 #!/usr/bin/env tsx
 
 import 'dotenv/config';
+import type { MomentMetadata } from '../src/types/frontmatter';
 import { runNotionFetch } from './notion-database-fetcher';
-import type { PhotoMetadata } from './types';
 import {
   getTextProperty,
   getSelectProperty,
@@ -15,10 +15,7 @@ import {
   getDateProperty,
 } from './utils';
 
-/** 数字 / 空值写成 YAML 字面量，字符串用 JSON 转义（合法的 YAML 双引号串）。 */
-const yaml = (v: string | number | null): string => (v === null ? '""' : JSON.stringify(v));
-
-void runNotionFetch<PhotoMetadata>({
+void runNotionFetch<MomentMetadata>({
   databaseId: process.env.NOTION_MOMENTS_DATABASE_ID,
   collection: 'moments',
   label: 'moments',
@@ -53,11 +50,6 @@ void runNotionFetch<PhotoMetadata>({
   getFileKey: (e) => e.page_id,
   // 照片页面没有正文图片，返回空串跳过正文图片处理
   getConvertIdentifier: () => '',
-  generateContent(meta, content) {
-    const { page_id, last_fetched_time, ...rest } = meta;
-    const lines = Object.entries({ page_id, ...rest, last_fetched_time }).map(
-      ([key, value]) => `${key}: ${yaml(value as string | number | null)}`,
-    );
-    return `---\n${lines.join('\n')}\n---\n\n${content}`;
-  },
+  // 照片只消费 frontmatter，不必抓取页面正文
+  includeBody: false,
 });

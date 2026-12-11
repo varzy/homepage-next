@@ -1,20 +1,10 @@
 import path from 'path';
+import type { TasteMetadata, StoredFrontmatter } from '@/types/frontmatter';
 import { CacheManager, FileUtils, listMarkdownFiles } from './content-utils';
 
 const TASTE_DIR = path.join(process.cwd(), 'content/taste');
 
-type TasteFrontmatterData = {
-  page_id?: string;
-  title?: string;
-  alias?: string;
-  status?: string;
-  category?: string;
-  cover?: string;
-  url?: string;
-  label?: string;
-  last_edited_time?: string;
-  last_fetched_time?: string;
-};
+type TasteFrontmatterData = StoredFrontmatter<TasteMetadata>;
 
 export interface TasteItem {
   page_id: string;

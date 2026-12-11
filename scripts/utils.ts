@@ -57,6 +57,31 @@ export const getFilesProperty = (prop: any): string => {
   return '';
 };
 
+// ─── Markdown generation ─────────────────────────────────────────────────────
+
+type FrontmatterValue = string | number | boolean | null | undefined | string[];
+
+/**
+ * 字符串按 JSON 转义（同时也是合法的 YAML 双引号串），数字/布尔原样，
+ * null 写成 ""；undefined 表示字段缺省，由调用方省略。
+ */
+const toYamlValue = (value: FrontmatterValue): string => {
+  if (value === null || value === undefined) return '""';
+  if (Array.isArray(value)) return `[${value.map((item) => JSON.stringify(item)).join(', ')}]`;
+  return typeof value === 'string' ? JSON.stringify(value) : String(value);
+};
+
+/**
+ * 通用 frontmatter 序列化：字段顺序即对象声明顺序，值为 undefined 的字段不写入。
+ * 作为 `generateContent` 的默认实现，纯字段型集合无需再手写模板。
+ */
+export function generateFrontmatter(meta: object, content: string): string {
+  const lines = Object.entries(meta)
+    .filter(([, value]) => value !== undefined)
+    .map(([key, value]) => `${key}: ${toYamlValue(value)}`);
+  return `---\n${lines.join('\n')}\n---\n\n${content}`;
+}
+
 // ─── File system helpers ──────────────────────────────────────────────────────
 
 export function cleanupOrphanedFiles(

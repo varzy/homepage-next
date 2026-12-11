@@ -1,18 +1,18 @@
 import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import LightboxImage from '@/components/LightboxImage';
-import { getAllPhotos } from '@/loaders/moments-loader';
+import { getAllMoments } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 type Params = { moment: string };
 
 export async function generateStaticParams(): Promise<Params[]> {
-  return (await getAllPhotos()).map((p) => ({ moment: p.slug }));
+  return (await getAllMoments()).map((p) => ({ moment: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { moment: slug } = await params;
-  const photo = (await getAllPhotos()).find((p) => p.slug === slug);
+  const photo = (await getAllMoments()).find((p) => p.slug === slug);
   return { title: photo?.title, icons: getEmojiFavicon('🧶') };
 }
 
@@ -21,7 +21,7 @@ const formatTaken = (iso: string) => iso.slice(0, 16).replace('T', ' ').replaceA
 
 export default async function PhotoPage({ params }: { params: Promise<Params> }) {
   const { moment: slug } = await params;
-  const photo = (await getAllPhotos()).find((p) => p.slug === slug);
+  const photo = (await getAllMoments()).find((p) => p.slug === slug);
   if (!photo) notFound();
 
   const photoMetaInfos = [
@@ -39,7 +39,7 @@ export default async function PhotoPage({ params }: { params: Promise<Params> })
     photo.iso && `ISO ${photo.iso}`,
     photo.place && (
       <a
-        href={`https://www.openstreetmaphoto.org/?mlat=${photo.place.lat}&mlon=${photo.place.lon}#map=15/${photo.place.lat}/${photo.place.lon}`}
+        href={`https://www.openstreetmap.org/?mlat=${photo.place.lat}&mlon=${photo.place.lon}#map=15/${photo.place.lat}/${photo.place.lon}`}
         target="_blank"
         rel="noopener noreferrer"
       >

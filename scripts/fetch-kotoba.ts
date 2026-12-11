@@ -1,8 +1,8 @@
 #!/usr/bin/env tsx
 
 import 'dotenv/config';
+import type { KotobaMetadata } from '../src/types/frontmatter';
 import { runNotionFetch } from './notion-database-fetcher';
-import type { KotobaMetadata } from './types';
 import {
   getTextProperty,
   getSelectProperty,
@@ -34,19 +34,4 @@ void runNotionFetch<KotobaMetadata>({
   },
   getFileKey: (e) => `${e.published_time.slice(0, 10)}-${e.page_id.split('-').pop()}`,
   getConvertIdentifier: (e) => e.page_id.replace(/-/g, '').slice(0, 8),
-  generateContent(meta, content) {
-    return `---
-page_id: "${meta.page_id}"
-title: "${meta.title.replace(/"/g, '\\"')}"
-status: "${meta.status}"
-tags: [${meta.tags.map((tag) => `"${tag}"`).join(', ')}]
-title_url: "${meta.title_url}"
-with_title: ${meta.with_title}
-published_time: "${meta.published_time}"
-last_edited_time: "${meta.last_edited_time}"
-last_fetched_time: "${meta.last_fetched_time || ''}"
----
-
-${content}`;
-  },
 });

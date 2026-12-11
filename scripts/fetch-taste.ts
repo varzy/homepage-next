@@ -1,8 +1,8 @@
 #!/usr/bin/env tsx
 
 import 'dotenv/config';
+import type { TasteMetadata } from '../src/types/frontmatter';
 import { runNotionFetch } from './notion-database-fetcher';
-import type { TasteMetadata } from './types';
 import {
   getTextProperty,
   getSelectProperty,
@@ -34,20 +34,4 @@ void runNotionFetch<TasteMetadata>({
   },
   getFileKey: (e) => e.page_id,
   getConvertIdentifier: (e) => e.page_id.replace(/-/g, '').slice(0, 8),
-  generateContent(meta, content) {
-    return `---
-page_id: "${meta.page_id}"
-title: "${meta.title.replace(/"/g, '\\"')}"
-alias: "${meta.alias}"
-status: "${meta.status}"
-category: "${meta.category}"
-cover: "${meta.cover}"
-url: "${meta.url || ''}"
-label: "${meta.label || ''}"
-last_edited_time: "${meta.last_edited_time}"
-last_fetched_time: "${meta.last_fetched_time || ''}"
----
-
-${content}`;
-  },
 });

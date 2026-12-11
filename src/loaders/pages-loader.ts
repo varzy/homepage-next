@@ -1,16 +1,10 @@
 import path from 'path';
+import type { PageMetadata, StoredFrontmatter } from '@/types/frontmatter';
 import { readWithContent } from './content-utils';
 
 const PAGES_DIR = path.join(process.cwd(), 'content/pages');
 
-type PageFrontmatterData = {
-  page_id?: string;
-  title?: string;
-  slug?: string;
-  status?: string;
-  last_edited_time?: string;
-  last_fetched_time?: string;
-};
+type PageFrontmatterData = StoredFrontmatter<PageMetadata>;
 
 export interface PageMeta {
   page_id: string;

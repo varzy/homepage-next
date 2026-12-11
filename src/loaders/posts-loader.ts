@@ -1,5 +1,6 @@
 import path from 'path';
 import { SITE_CONFIG } from '@/site.config';
+import type { PostMetadata, StoredFrontmatter } from '@/types/frontmatter';
 import {
   CacheManager,
   FileUtils,
@@ -21,20 +22,7 @@ const TEXT_CLEANUP_PATTERNS = [
   /[*_~]/g,
 ];
 
-type PostFrontmatterData = {
-  title?: string;
-  category?: string;
-  type?: string;
-  status?: string;
-  tags?: string[] | undefined;
-  date?: string;
-  slug?: string;
-  summary?: string;
-  last_edited_time?: string;
-  last_fetched_time?: string;
-  page_id?: string;
-  icon?: string;
-};
+type PostFrontmatterData = StoredFrontmatter<PostMetadata>;
 
 export interface PostMeta {
   title: string;

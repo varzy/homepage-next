@@ -1,13 +1,13 @@
 import { type Metadata } from 'next';
 import AlbumCard from '@/app/moments/_components/AlbumCard';
 import PageHero from '@/components/PageHero';
-import { getAllPhotos, groupAlbums } from '@/loaders/moments-loader';
+import { getAllMoments, groupAlbums } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 export const metadata: Metadata = { title: '相册', icons: getEmojiFavicon('🧶') };
 
 export default async function AlbumsPage() {
-  const groups = groupAlbums(await getAllPhotos());
+  const groups = groupAlbums(await getAllMoments());
 
   return (
     <>

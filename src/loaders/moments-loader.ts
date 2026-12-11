@@ -1,8 +1,10 @@
-import { createHash } from 'crypto';
 import path from 'path';
+import type { MomentMetadata, StoredFrontmatter } from '@/types/frontmatter';
 import { CacheManager, FileUtils, listMarkdownFiles } from './content-utils';
 
-const PHOTOS_DIR = path.join(process.cwd(), 'content/moments');
+const MOMENTS_DIR = path.join(process.cwd(), 'content/moments');
+
+type MomentFrontmatterData = StoredFrontmatter<MomentMetadata>;
 
 export interface MomentMeta {
   page_id: string;
@@ -19,7 +21,7 @@ export interface MomentMeta {
   album_id: string;
   device: string;
   lens: string;
-  /** ISO 8601，可能带时区偏移 */
+  /** ISO 8601，带拍摄地的时区偏移 */
   date_taken: string;
   place?: { lat: number; lon: number; name: string };
   aperture?: number;
@@ -28,10 +30,10 @@ export interface MomentMeta {
   focal_length?: number;
 }
 
-export interface PhotoYearGroup {
-  /** 拍摄年份（取 date_taken 的本地年份）；无拍摄时间的为 undefined，排在最后 */
+export interface MomentYearGroup {
+  /** 拍摄当地的年份；无拍摄时间的为 undefined */
   year?: string;
-  photos: MomentMeta[];
+  moments: MomentMeta[];
 }
 
 export interface Album {
@@ -43,80 +45,91 @@ export interface Album {
   title: string;
   year?: string;
   month?: string;
-  /** 按拍摄时间正序（相册从头讲起），封面取前三张 */
-  photos: MomentMeta[];
+  /** 按拍摄时间正序（相册从头讲起） */
+  moments: MomentMeta[];
 }
 
 export interface AlbumGroup {
-  /** 年份；无日期相册为 undefined，且排在最前 */
+  /** 年份；无日期相册为 undefined */
   year?: string;
   albums: Album[];
 }
 
-/** frontmatter 中的空值统一写作 ""，数字列为空时需还原为 undefined。 */
-const num = (v: unknown): number | undefined => (typeof v === 'number' ? v : undefined);
-const str = (v: unknown): string => (typeof v === 'string' ? v : '');
+/** 空值在 frontmatter 中写作 ""；不能用 `||`，因为 0 是合法的经纬度。 */
+const toNumber = (v: number | '' | undefined): number | undefined =>
+  typeof v === 'number' ? v : undefined;
 
-/**
- * 相册 id：取 Notion select 选项 id（重命名不变）的字母数字前 8 位，用作 URL 段。
- * 旧内容缺少 album_id 时，退回到相册名的哈希，保证构建不中断。
- */
-function toAlbumId(optionId: string, name: string): string {
-  if (!name) return '';
-  const clean = optionId.replace(/[^a-zA-Z0-9]/g, '').slice(0, 8);
-  return clean || createHash('sha1').update(name).digest('hex').slice(0, 8);
+/** Notion select 选项 id（重命名相册不变）取字母数字前 8 位，作为 URL 段。 */
+const toAlbumId = (optionId: string): string => optionId.replace(/[^a-zA-Z0-9]/g, '').slice(0, 8);
+
+function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
+  const page_id = data.page_id || '';
+  const album = data.album || '';
+  const lat = toNumber(data.place_lat);
+  const lon = toNumber(data.place_lon);
+
+  return {
+    page_id,
+    slug: page_id.replace(/-/g, '').slice(-12),
+    title: data.title || '',
+    brief: data.brief || '',
+    src: data.photo || '',
+    width: toNumber(data.width),
+    height: toNumber(data.height),
+    album,
+    album_id: album ? toAlbumId(data.album_id || '') : '',
+    device: data.device || '',
+    lens: data.lens || '',
+    date_taken: data.date_taken || '',
+    place:
+      lat !== undefined && lon !== undefined
+        ? { lat, lon, name: data.place_name || '' }
+        : undefined,
+    aperture: toNumber(data.aperture),
+    shutter_speed: data.shutter_speed || '',
+    iso: toNumber(data.iso),
+    focal_length: toNumber(data.focal_length),
+  };
 }
 
-const photosCache = new CacheManager<MomentMeta[]>();
+/** 拍摄时间戳。date_taken 的时区偏移各不相同，须按绝对时间比较；无拍摄时间视为最早。 */
+const takenAt = (m: MomentMeta): number => (m.date_taken ? Date.parse(m.date_taken) : -Infinity);
 
-/** 全部已发布的照片，按拍摄时间倒序（无拍摄时间的排最后）。 */
-export async function getAllPhotos(): Promise<MomentMeta[]> {
-  const cached = photosCache.get();
+/** 按年份倒序；year 为 undefined 的组排在最前或最后。 */
+const byYearDesc =
+  (undated: 'first' | 'last') =>
+  (a: { year?: string }, b: { year?: string }): number => {
+    if (a.year === b.year) return 0;
+    if (!a.year) return undated === 'first' ? -1 : 1;
+    if (!b.year) return undated === 'first' ? 1 : -1;
+    return b.year.localeCompare(a.year);
+  };
+
+const momentsCache = new CacheManager<MomentMeta[]>();
+
+/** 全部照片，按拍摄时间倒序（无拍摄时间的排最后）。 */
+export async function getAllMoments(): Promise<MomentMeta[]> {
+  const cached = momentsCache.get();
   if (cached) return cached;
 
-  if (!FileUtils.dirExists(PHOTOS_DIR)) {
-    console.warn(`Photos directory does not exist: ${PHOTOS_DIR}`);
+  if (!FileUtils.dirExists(MOMENTS_DIR)) {
+    console.warn(`Moments directory does not exist: ${MOMENTS_DIR}`);
     return [];
   }
 
-  const files = await listMarkdownFiles(PHOTOS_DIR);
-  const photos: MomentMeta[] = [];
-  for (const filePath of files) {
-    const parsed = FileUtils.parseFrontmatter<Record<string, unknown>>(filePath);
-    if (!parsed) continue;
-    const d = parsed.data;
-    if (!str(d.page_id) || !str(d.photo)) continue;
+  const files = await listMarkdownFiles(MOMENTS_DIR);
 
-    const lat = num(d.place_lat);
-    const lon = num(d.place_lon);
-    photos.push({
-      page_id: str(d.page_id),
-      slug: str(d.page_id).replace(/-/g, '').slice(-12),
-      title: str(d.title),
-      brief: str(d.brief),
-      src: str(d.photo),
-      width: num(d.width),
-      height: num(d.height),
-      album: str(d.album),
-      album_id: toAlbumId(str(d.album_id), str(d.album)),
-      device: str(d.device),
-      lens: str(d.lens),
-      date_taken: str(d.date_taken),
-      place:
-        lat !== undefined && lon !== undefined ? { lat, lon, name: str(d.place_name) } : undefined,
-      aperture: num(d.aperture),
-      shutter_speed: str(d.shutter_speed),
-      iso: num(d.iso),
-      focal_length: num(d.focal_length),
-    });
-  }
+  const moments = files
+    .map((filePath) => {
+      const parsed = FileUtils.parseFrontmatter<MomentFrontmatterData>(filePath);
+      if (!parsed) return null;
+      return buildMomentMeta(parsed.data);
+    })
+    .filter((m): m is MomentMeta => m !== null && m.page_id !== '' && m.src !== '')
+    .sort((a, b) => takenAt(b) - takenAt(a));
 
-  // ISO 字符串带不同时区偏移时需按绝对时间比较
-  const time = (p: MomentMeta) => (p.date_taken ? Date.parse(p.date_taken) : -Infinity);
-  photos.sort((a, b) => time(b) - time(a));
-
-  photosCache.set(photos);
-  return photos;
+  momentsCache.set(moments);
+  return moments;
 }
 
 /** "202604-青岛海岸线遛弯" → 年月 + 标题；不带日期的原样作为标题。 */
@@ -125,51 +138,39 @@ export function parseAlbumName(name: string): Pick<Album, 'title' | 'year' | 'mo
   return m ? { year: m[1], month: m[2], title: m[3].trim() } : { title: name };
 }
 
-const time = (p: MomentMeta) => (p.date_taken ? Date.parse(p.date_taken) : -Infinity);
+/** 按相册聚合，再按年份分组：无日期相册在最前，其后年份倒序。无相册的照片忽略。 */
+export function groupAlbums(moments: MomentMeta[]): AlbumGroup[] {
+  const byAlbum = Map.groupBy(
+    moments.filter((m) => m.album_id),
+    (m) => m.album_id,
+  );
 
-/** 把照片按相册聚合，再按年份分组：无日期相册在最前，其后年份倒序。无相册的照片忽略。 */
-export function groupAlbums(photos: MomentMeta[]): AlbumGroup[] {
-  const byId = new Map<string, MomentMeta[]>();
-  for (const p of photos) {
-    if (!p.album_id) continue;
-    byId.set(p.album_id, [...(byId.get(p.album_id) ?? []), p]);
-  }
-
-  const albums: Album[] = [...byId].map(([id, list]) => {
-    // 同一 id 的照片相册名一致（仅重命名后、尚未重新同步时可能不同，取第一张的）
+  const albums: Album[] = [...byAlbum].map(([id, list]) => {
+    // 同一 id 的相册名一致（仅重命名后、尚未重新同步时可能不同，取第一张的）
     const name = list[0].album;
     return {
       id,
       name,
       ...parseAlbumName(name),
-      photos: [...list].sort((a, b) => time(a) - time(b)),
+      moments: list.toSorted((a, b) => takenAt(a) - takenAt(b)),
     };
   });
 
   // 同组内：有日期的按月份倒序；无日期的按最新照片倒序
-  const latest = (a: Album) => time(a.photos[a.photos.length - 1]);
+  const latest = (a: Album) => takenAt(a.moments[a.moments.length - 1]);
   albums.sort((a, b) => (b.month ?? '').localeCompare(a.month ?? '') || latest(b) - latest(a));
 
-  const groups = new Map<string | undefined, Album[]>();
-  for (const a of albums) groups.set(a.year, [...(groups.get(a.year) ?? []), a]);
-
-  return [...groups]
+  return [...Map.groupBy(albums, (a) => a.year)]
     .map(([year, list]) => ({ year, albums: list }))
-    .sort((a, b) =>
-      a.year && b.year ? b.year.localeCompare(a.year) : a.year ? 1 : b.year ? -1 : 0,
-    );
+    .sort(byYearDesc('first'));
 }
 
-/** 按拍摄年份分组，年份倒序；组内保持传入顺序（getAllPhotos 为时间倒序）。 */
-export function groupPhotosByYear(photos: MomentMeta[]): PhotoYearGroup[] {
-  const byYear = new Map<string | undefined, MomentMeta[]>();
-  for (const p of photos) {
-    const year = p.date_taken ? p.date_taken.slice(0, 4) : undefined;
-    byYear.set(year, [...(byYear.get(year) ?? []), p]);
-  }
-  return [...byYear]
-    .map(([year, list]) => ({ year, photos: list }))
-    .sort((a, b) =>
-      a.year && b.year ? b.year.localeCompare(a.year) : a.year ? -1 : b.year ? 1 : 0,
-    );
+/**
+ * 按拍摄年份分组：年份倒序，无拍摄时间的在最后；组内保持传入顺序。
+ * date_taken 带拍摄地的时区偏移，截取前四位即为当地年份。
+ */
+export function groupMomentsByYear(moments: MomentMeta[]): MomentYearGroup[] {
+  return [...Map.groupBy(moments, (m) => m.date_taken.slice(0, 4) || undefined)]
+    .map(([year, list]) => ({ year, moments: list }))
+    .sort(byYearDesc('last'));
 }

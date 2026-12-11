@@ -1,6 +1,6 @@
 import { type Metadata } from 'next';
 import PageHero from '@/app/_components/PageHero';
-import { getAllPhotos, groupAlbums } from '@/app/_lib/photos-loader';
+import { getAllPhotos, groupAlbums } from '@/app/_lib/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 import AlbumCard from '../../../_components/AlbumCard';
 

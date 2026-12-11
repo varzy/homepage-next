@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import ImageSet from '@/app/_components/ImageSet';
-import type { Photo } from '@/app/_lib/photos-loader';
+import type { Photo } from '@/app/_lib/moments-loader';
 
 export default function PhotoGrid({ photos }: { photos: Photo[] }) {
   return (

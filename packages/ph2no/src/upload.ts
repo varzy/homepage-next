@@ -14,7 +14,7 @@ import { PhotosDatabase } from './notion.ts';
 config({ path: fileURLToPath(new URL('../../../.env', import.meta.url)), quiet: true });
 
 const DEFAULT_DIR = join(homedir(), 'Desktop', 'PhotosPortal');
-const R2_PREFIX = 'photos';
+const R2_PREFIX = 'moments';
 const IMAGE = { maxDimension: 2560, quality: 82 };
 const IMAGE_EXT = new Set([
   '.jpg',
@@ -69,7 +69,10 @@ async function main(): Promise<void> {
       const original = await readFile(path);
       // 以原图内容哈希命名：同一张照片永远得到同一个 URL，重复执行天然幂等
       const hash = createHash('sha256').update(original).digest('hex').slice(0, 16);
-      const key = `${R2_PREFIX}/${hash}.webp`;
+      const exif = await readExif(original);
+      // 按拍摄年份分目录；EXIF 无拍摄时间的放 undated
+      const year = exif.dateTaken?.slice(0, 4) ?? 'undated';
+      const key = `${R2_PREFIX}/${year}/${hash}.webp`;
       const url = r2.urlFor(key);
 
       if (await db.exists(url)) {
@@ -78,7 +81,6 @@ async function main(): Promise<void> {
         continue;
       }
 
-      const exif = await readExif(original);
       const large = await compressImage(original, name, { output: 'webp', ...IMAGE });
       const { width, height } = await sharp(large.buffer).metadata();
       if (!width || !height) throw new Error('cannot read output dimensions');

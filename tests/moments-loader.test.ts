@@ -1,23 +1,30 @@
 import { describe, expect, it } from 'vitest';
 import {
+  filterByCamera,
   groupAlbums,
   groupMomentsByYear,
+  listCameras,
   parseAlbumName,
+  toSlug,
   type MomentMeta,
 } from '../src/loaders/moments-loader';
 
-const photo = (id: string, album: string, date: string): MomentMeta => ({
+const photo = (
+  id: string,
+  album: string,
+  date: string,
+  extra: Partial<MomentMeta> = {},
+): MomentMeta => ({
   page_id: id,
   slug: id,
   title: id,
   brief: '',
   src: `https://cdn.varzy.me/photos/${id}.webp`,
-  album,
-  album_id: album ? `id-${album}` : '',
-  device: '',
+  album: album ? { id: `id-${album}`, name: album, ...parseAlbumName(album) } : undefined,
   lens: '',
   date_taken: date,
   shutter_speed: '',
+  ...extra,
 });
 
 describe('parseAlbumName', () => {
@@ -32,6 +39,19 @@ describe('parseAlbumName', () => {
     expect(parseAlbumName('老家轶事')).toEqual({ title: '老家轶事' });
     expect(parseAlbumName('迪拜差旅2.0')).toEqual({ title: '迪拜差旅2.0' });
     expect(parseAlbumName('202613-x')).toEqual({ title: '202613-x' });
+  });
+});
+
+describe('toSlug', () => {
+  it('转小写，空格与符号换成连字符', () => {
+    expect(toSlug('iPhone 18 Pro Max')).toBe('iphone-18-pro-max');
+    expect(toSlug('Shanghai')).toBe('shanghai');
+    expect(toSlug('Sony ILCE-7M4')).toBe('sony-ilce-7m4');
+    expect(toSlug('  Fujifilm X100VI (2024) ')).toBe('fujifilm-x100vi-2024');
+  });
+  it('空值返回空串', () => {
+    expect(toSlug('')).toBe('');
+    expect(toSlug(' - ')).toBe('');
   });
 });
 
@@ -50,9 +70,27 @@ describe('groupAlbums', () => {
     expect(groups.map((g) => g.year)).toEqual([undefined, '2026', '2025']);
     expect(groups.flatMap((g) => g.albums).flatMap((a) => a.moments).length).toBe(5);
   });
-  it('同年内按月份倒序，相册内照片按拍摄时间正序', () => {
+  it('同年内按月份倒序，相册内照片按拍摄时间倒序', () => {
     expect(groups[1].albums.map((a) => a.title)).toEqual(['杭州', '青岛']);
-    expect(groups[1].albums[1].moments.map((p) => p.page_id)).toEqual(['b', 'a']);
+    expect(groups[1].albums[1].moments.map((p) => p.page_id)).toEqual(['a', 'b']);
+  });
+});
+
+describe('listCameras / filterByCamera', () => {
+  const iphone = { name: 'iPhone 15 Pro Max', slug: 'iphone-15-pro-max' };
+  const sony = { name: 'Sony ILCE-7M4', slug: 'sony-ilce-7m4' };
+  const photos = [
+    photo('a', '', '2026-04-03T10:00:00+08:00', { camera: sony }),
+    photo('b', '', '2026-04-02T10:00:00+08:00', { camera: iphone }),
+    photo('c', '', '2026-04-01T10:00:00+08:00'),
+    photo('d', '', '2026-03-01T10:00:00+08:00', { camera: sony }),
+  ];
+
+  it('按 slug 去重、按名称排序，忽略缺失值', () => {
+    expect(listCameras(photos)).toEqual([iphone, sony]);
+  });
+  it('筛选时保持传入顺序', () => {
+    expect(filterByCamera(photos, 'sony-ilce-7m4').map((p) => p.page_id)).toEqual(['a', 'd']);
   });
 });
 

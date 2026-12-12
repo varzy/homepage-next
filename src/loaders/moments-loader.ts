@@ -6,6 +6,25 @@ const MOMENTS_DIR = path.join(process.cwd(), 'content/moments');
 
 type MomentFrontmatterData = StoredFrontmatter<MomentMetadata>;
 
+/** 拍摄相机：name 为 Notion 原值，slug 用于 URL */
+export interface MomentCamera {
+  /** 如 "iPhone 18 Pro Max" */
+  name: string;
+  /** 如 "iphone-18-pro-max" */
+  slug: string;
+}
+
+export interface MomentAlbumRef {
+  /** 固定 id（URL 安全的字母数字串），用于 URL */
+  id: string;
+  /** Notion 中的原始值，如 "202604-青岛海岸线遛弯" */
+  name: string;
+  /** 去掉日期前缀后的展示名，如 "青岛海岸线遛弯" */
+  title: string;
+  year?: string;
+  month?: string;
+}
+
 export interface MomentMeta {
   page_id: string;
   /** URL 用的短标识：page_id 最后一段（12 位十六进制，前缀相同的 id 不会冲突） */
@@ -16,10 +35,8 @@ export interface MomentMeta {
   src: string;
   width?: number;
   height?: number;
-  album: string;
-  /** 相册的固定 id（URL 安全的字母数字串），无相册时为空 */
-  album_id: string;
-  device: string;
+  album?: MomentAlbumRef;
+  camera?: MomentCamera;
   lens: string;
   /** ISO 8601，带拍摄地的时区偏移 */
   date_taken: string;
@@ -36,16 +53,8 @@ export interface MomentYearGroup {
   moments: MomentMeta[];
 }
 
-export interface Album {
-  /** 固定 id，用于 URL */
-  id: string;
-  /** Notion 中的原始值，如 "202604-青岛海岸线遛弯" */
-  name: string;
-  /** 去掉日期前缀后的展示名 */
-  title: string;
-  year?: string;
-  month?: string;
-  /** 按拍摄时间正序（相册从头讲起） */
+export interface Album extends MomentAlbumRef {
+  /** 按拍摄时间倒序 */
   moments: MomentMeta[];
 }
 
@@ -62,9 +71,28 @@ const toNumber = (v: number | '' | undefined): number | undefined =>
 /** Notion select 选项 id（重命名相册不变）取字母数字前 8 位，作为 URL 段。 */
 const toAlbumId = (optionId: string): string => optionId.replace(/[^a-zA-Z0-9]/g, '').slice(0, 8);
 
+/** "iPhone 18 Pro Max" → "iphone-18-pro-max"：转小写，非字母数字的连续字符换成 "-"。 */
+export const toSlug = (name: string): string =>
+  name
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, '-')
+    .replace(/^-+|-+$/g, '');
+
+const toCamera = (name: string | undefined): MomentCamera | undefined => {
+  const slug = toSlug(name || '');
+  return slug ? { name: name!.trim(), slug } : undefined;
+};
+
+/** "202604-青岛海岸线遛弯" → 年月 + 标题；不带日期的原样作为标题。 */
+export function parseAlbumName(name: string): Pick<MomentAlbumRef, 'title' | 'year' | 'month'> {
+  const m = name.match(/^(\d{4})(0[1-9]|1[0-2])-(.+)$/);
+  return m ? { year: m[1], month: m[2], title: m[3].trim() } : { title: name };
+}
+
 function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
   const page_id = data.page_id || '';
-  const album = data.album || '';
+  const albumName = data.album || '';
+  const albumId = toAlbumId(data.album_id || '');
   const lat = toNumber(data.place_lat);
   const lon = toNumber(data.place_lon);
 
@@ -76,9 +104,11 @@ function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
     src: data.photo || '',
     width: toNumber(data.width),
     height: toNumber(data.height),
-    album,
-    album_id: album ? toAlbumId(data.album_id || '') : '',
-    device: data.device || '',
+    album:
+      albumName && albumId
+        ? { id: albumId, name: albumName, ...parseAlbumName(albumName) }
+        : undefined,
+    camera: toCamera(data.device),
     lens: data.lens || '',
     date_taken: data.date_taken || '',
     place:
@@ -132,37 +162,40 @@ export async function getAllMoments(): Promise<MomentMeta[]> {
   return moments;
 }
 
-/** "202604-青岛海岸线遛弯" → 年月 + 标题；不带日期的原样作为标题。 */
-export function parseAlbumName(name: string): Pick<Album, 'title' | 'year' | 'month'> {
-  const m = name.match(/^(\d{4})(0[1-9]|1[0-2])-(.+)$/);
-  return m ? { year: m[1], month: m[2], title: m[3].trim() } : { title: name };
-}
-
 /** 按相册聚合，再按年份分组：无日期相册在最前，其后年份倒序。无相册的照片忽略。 */
 export function groupAlbums(moments: MomentMeta[]): AlbumGroup[] {
   const byAlbum = Map.groupBy(
-    moments.filter((m) => m.album_id),
-    (m) => m.album_id,
+    moments.filter((m) => m.album),
+    (m) => m.album!.id,
   );
 
-  const albums: Album[] = [...byAlbum].map(([id, list]) => {
-    // 同一 id 的相册名一致（仅重命名后、尚未重新同步时可能不同，取第一张的）
-    const name = list[0].album;
-    return {
-      id,
-      name,
-      ...parseAlbumName(name),
-      moments: list.toSorted((a, b) => takenAt(a) - takenAt(b)),
-    };
-  });
+  const albums: Album[] = [...byAlbum].map(([, list]) => ({
+    // 同一 id 的相册名一致（仅重命名后、尚未重新同步时可能不同，取最新一张的）
+    ...list[0].album!,
+    moments: list.toSorted((a, b) => takenAt(b) - takenAt(a)),
+  }));
 
   // 同组内：有日期的按月份倒序；无日期的按最新照片倒序
-  const latest = (a: Album) => takenAt(a.moments[a.moments.length - 1]);
+  const latest = (a: Album) => takenAt(a.moments[0]);
   albums.sort((a, b) => (b.month ?? '').localeCompare(a.month ?? '') || latest(b) - latest(a));
 
   return [...Map.groupBy(albums, (a) => a.year)]
     .map(([year, list]) => ({ year, albums: list }))
     .sort(byYearDesc('first'));
+}
+
+/** 出现过的全部相机，按 slug 去重、按名称排序。 */
+export function listCameras(moments: MomentMeta[]): MomentCamera[] {
+  const bySlug = new Map<string, MomentCamera>();
+  for (const { camera } of moments) {
+    if (camera && !bySlug.has(camera.slug)) bySlug.set(camera.slug, camera);
+  }
+  return [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/** 某相机拍摄的照片，保持传入顺序。 */
+export function filterByCamera(moments: MomentMeta[], slug: string): MomentMeta[] {
+  return moments.filter((m) => m.camera?.slug === slug);
 }
 
 /**

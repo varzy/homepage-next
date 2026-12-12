@@ -6,9 +6,10 @@ import 'yet-another-react-lightbox/styles.css';
 
 interface LightboxContextValue {
   open: (src: string) => void;
+  isOpen: boolean;
 }
 
-const LightboxContext = createContext<LightboxContextValue>({ open: () => {} });
+const LightboxContext = createContext<LightboxContextValue>({ open: () => {}, isOpen: false });
 
 export function useLightbox(): LightboxContextValue {
   return useContext(LightboxContext);
@@ -18,13 +19,14 @@ export default function LightboxProvider({ children }: { children: React.ReactNo
   const [activeSrc, setActiveSrc] = useState<string | null>(null);
 
   const open = useCallback((src: string) => setActiveSrc(src), []);
-  const value = useMemo(() => ({ open }), [open]);
+  const isOpen = activeSrc !== null;
+  const value = useMemo(() => ({ open, isOpen }), [open, isOpen]);
 
   return (
     <LightboxContext.Provider value={value}>
       {children}
       <Lightbox
-        open={activeSrc !== null}
+        open={isOpen}
         close={() => setActiveSrc(null)}
         slides={activeSrc ? [{ src: activeSrc }] : []}
         render={{

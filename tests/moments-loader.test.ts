@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
-  filterByCamera,
+  filterByFacet,
   groupAlbums,
   groupMomentsByYear,
-  listCameras,
+  listFacets,
   parseAlbumName,
   toSlug,
   type MomentMeta,
@@ -76,7 +76,7 @@ describe('groupAlbums', () => {
   });
 });
 
-describe('listCameras / filterByCamera', () => {
+describe('listFacets / filterByFacet', () => {
   const iphone = { name: 'iPhone 15 Pro Max', slug: 'iphone-15-pro-max' };
   const sony = { name: 'Sony ILCE-7M4', slug: 'sony-ilce-7m4' };
   const photos = [
@@ -87,10 +87,14 @@ describe('listCameras / filterByCamera', () => {
   ];
 
   it('按 slug 去重、按名称排序，忽略缺失值', () => {
-    expect(listCameras(photos)).toEqual([iphone, sony]);
+    expect(listFacets(photos, 'camera')).toEqual([iphone, sony]);
+    expect(listFacets(photos, 'city')).toEqual([]);
   });
   it('筛选时保持传入顺序', () => {
-    expect(filterByCamera(photos, 'sony-ilce-7m4').map((p) => p.page_id)).toEqual(['a', 'd']);
+    expect(filterByFacet(photos, 'camera', 'sony-ilce-7m4').map((p) => p.page_id)).toEqual([
+      'a',
+      'd',
+    ]);
   });
 });
 

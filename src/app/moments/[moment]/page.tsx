@@ -1,6 +1,7 @@
 import { type Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import ArrowKeyNav from '@/app/moments/_components/ArrowKeyNav';
 import LightboxImage from '@/components/LightboxImage';
 import Pagination from '@/components/Pagination';
 import { getAllMoments, type MomentMeta } from '@/loaders/moments-loader';
@@ -21,10 +22,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 /** date_taken 自带拍摄地的时区偏移，直接截取即为拍摄时的本地时间。 */
 const formatTaken = (iso: string) => iso.slice(0, 16).replace('T', ' ').replaceAll('-', '.');
 
-/** 基础信息：相机、相册，均可点击浏览同类照片；缺失的不显示。 */
+/** 基础信息：相机、城市、相册，均可点击浏览同类照片；缺失的不显示。 */
 function basicInfos(photo: MomentMeta) {
   return [
     photo.camera && { href: `/moments/cameras/${photo.camera.slug}`, label: photo.camera.name },
+    photo.city && { href: `/moments/cities/${photo.city.slug}`, label: photo.city.name },
     photo.album && { href: `/moments/albums/${photo.album.id}`, label: photo.album.title },
   ].filter((v) => !!v);
 }
@@ -63,6 +65,8 @@ export default async function PhotoPage({ params }: { params: Promise<Params> })
   // 全部照片按拍摄时间倒序：上一张更新，下一张更旧
   const newer = moments[index - 1];
   const older = moments[index + 1];
+  const newerHref = newer && `/moments/${newer.slug}`;
+  const olderHref = older && `/moments/${older.slug}`;
   const basics = basicInfos(photo);
   const exifs = exifInfos(photo);
 
@@ -100,11 +104,12 @@ export default async function PhotoPage({ params }: { params: Promise<Params> })
         <Pagination
           className="order-5"
           ariaLabel="照片翻页"
-          prev={newer && { href: `/moments/${newer.slug}`, label: '< PREV', ariaLabel: '上一张' }}
-          next={older && { href: `/moments/${older.slug}`, label: 'NEXT >', ariaLabel: '下一张' }}
+          prev={newerHref ? { href: newerHref, label: '< PREV', ariaLabel: '上一张' } : undefined}
+          next={olderHref ? { href: olderHref, label: 'NEXT >', ariaLabel: '下一张' } : undefined}
         >
           {index + 1} / {moments.length}
         </Pagination>
+        <ArrowKeyNav prevHref={newerHref} nextHref={olderHref} />
       </aside>
 
       <LightboxImage

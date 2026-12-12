@@ -6,13 +6,15 @@ const MOMENTS_DIR = path.join(process.cwd(), 'content/moments');
 
 type MomentFrontmatterData = StoredFrontmatter<MomentMetadata>;
 
-/** 拍摄相机：name 为 Notion 原值，slug 用于 URL */
-export interface MomentCamera {
+/** 可按其浏览照片的维度（相机、城市）：name 为 Notion 原值，slug 用于 URL */
+export interface MomentFacet {
   /** 如 "iPhone 18 Pro Max" */
   name: string;
   /** 如 "iphone-18-pro-max" */
   slug: string;
 }
+
+export type MomentFacetKey = 'camera' | 'city';
 
 export interface MomentAlbumRef {
   /** 固定 id（URL 安全的字母数字串），用于 URL */
@@ -36,7 +38,8 @@ export interface MomentMeta {
   width?: number;
   height?: number;
   album?: MomentAlbumRef;
-  camera?: MomentCamera;
+  camera?: MomentFacet;
+  city?: MomentFacet;
   lens: string;
   /** ISO 8601，带拍摄地的时区偏移 */
   date_taken: string;
@@ -78,7 +81,7 @@ export const toSlug = (name: string): string =>
     .replace(/[^\p{L}\p{N}]+/gu, '-')
     .replace(/^-+|-+$/g, '');
 
-const toCamera = (name: string | undefined): MomentCamera | undefined => {
+const toFacet = (name: string | undefined): MomentFacet | undefined => {
   const slug = toSlug(name || '');
   return slug ? { name: name!.trim(), slug } : undefined;
 };
@@ -108,7 +111,8 @@ function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
       albumName && albumId
         ? { id: albumId, name: albumName, ...parseAlbumName(albumName) }
         : undefined,
-    camera: toCamera(data.device),
+    camera: toFacet(data.device),
+    city: toFacet(data.city),
     lens: data.lens || '',
     date_taken: data.date_taken || '',
     place:
@@ -184,18 +188,23 @@ export function groupAlbums(moments: MomentMeta[]): AlbumGroup[] {
     .sort(byYearDesc('first'));
 }
 
-/** 出现过的全部相机，按 slug 去重、按名称排序。 */
-export function listCameras(moments: MomentMeta[]): MomentCamera[] {
-  const bySlug = new Map<string, MomentCamera>();
-  for (const { camera } of moments) {
-    if (camera && !bySlug.has(camera.slug)) bySlug.set(camera.slug, camera);
+/** 某维度（相机、城市）下出现过的全部取值，按 slug 去重、按名称排序。 */
+export function listFacets(moments: MomentMeta[], key: MomentFacetKey): MomentFacet[] {
+  const bySlug = new Map<string, MomentFacet>();
+  for (const m of moments) {
+    const facet = m[key];
+    if (facet && !bySlug.has(facet.slug)) bySlug.set(facet.slug, facet);
   }
   return [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 
-/** 某相机拍摄的照片，保持传入顺序。 */
-export function filterByCamera(moments: MomentMeta[], slug: string): MomentMeta[] {
-  return moments.filter((m) => m.camera?.slug === slug);
+/** 某维度取值下的照片，保持传入顺序。 */
+export function filterByFacet(
+  moments: MomentMeta[],
+  key: MomentFacetKey,
+  slug: string,
+): MomentMeta[] {
+  return moments.filter((m) => m[key]?.slug === slug);
 }
 
 /**

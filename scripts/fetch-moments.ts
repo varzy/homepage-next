@@ -35,6 +35,7 @@ void runNotionFetch<MomentMetadata>({
       album_id: getSelectIdProperty(p.album),
       device: getSelectProperty(p.device),
       lens: getSelectProperty(p.lens),
+      city: getSelectProperty(p.city),
       date_taken: getDateProperty(p.date_taken),
       place_lat: place?.lat ?? null,
       place_lon: place?.lon ?? null,

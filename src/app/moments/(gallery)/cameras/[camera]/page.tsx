@@ -2,18 +2,18 @@ import { type Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import PhotoGrid from '@/app/moments/_components/PhotoGrid';
 import PageHero from '@/components/PageHero';
-import { filterByCamera, getAllMoments, listCameras } from '@/loaders/moments-loader';
+import { filterByFacet, getAllMoments, listFacets } from '@/loaders/moments-loader';
 import { getEmojiFavicon } from '@/utils/favicon';
 
 type Params = { camera: string };
 
 async function findCamera(slug: string) {
-  const moments = filterByCamera(await getAllMoments(), slug);
+  const moments = filterByFacet(await getAllMoments(), 'camera', slug);
   return moments.length ? { name: moments[0].camera!.name, moments } : undefined;
 }
 
 export async function generateStaticParams(): Promise<Params[]> {
-  return listCameras(await getAllMoments()).map((f) => ({ camera: f.slug }));
+  return listFacets(await getAllMoments(), 'camera').map((f) => ({ camera: f.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {

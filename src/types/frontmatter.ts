@@ -60,6 +60,8 @@ export interface MomentMetadata extends SyncMetadata {
   album_id: string;
   device: string;
   lens: string;
+  /** 拍摄城市（Notion select，手动维护），如 "Beijing" */
+  city: string;
   date_taken: string;
   place_lat: number | null;
   place_lon: number | null;

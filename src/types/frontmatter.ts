@@ -52,7 +52,6 @@ export interface MomentMetadata extends SyncMetadata {
   title: string;
   brief: string;
   status: string;
-  /** 图片 CDN 地址（photo 文件列，缺失时回退 url 列） */
   photo: string;
   width: number | null;
   height: number | null;

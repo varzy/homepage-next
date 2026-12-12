@@ -14,7 +14,7 @@ export default function AlbumCard({ album }: { album: Album }) {
           alt={album.title}
           sizes="(max-width: 688px) 50vw, 240px"
           loading="lazy"
-          className="g-fifty-gray size-full object-cover"
+          className="size-full object-cover"
         />
       </div>
       <h3 className="mt-2 text-sm group-hover:underline">{album.title}</h3>

@@ -3,8 +3,8 @@ page_id: "372dc9c0-364a-80f3-9b8a-e7cf3c61d44d"
 title: "Gear"
 slug: "gear"
 status: "Published"
-last_edited_time: "2026-12-04T16:11:00.000Z"
-last_fetched_time: "2026-12-04T16:12:09.731Z"
+last_edited_time: "2026-12-14T00:39:00.000Z"
+last_fetched_time: "2026-12-14T01:00:50.901Z"
 ---
 
 # 器用
@@ -37,7 +37,6 @@ last_fetched_time: "2026-12-04T16:12:09.731Z"
 - Jellycat 小花生挂件
 - Waterfront 折叠伞 - 极致轻薄的雨伞，有记忆贴片，收缩后无需手动整理伞布
 - FUJIFILM X100VI - 除了对焦慢，腹肌南波万
-- 折叠购物袋 - 品牌随意，买菜逛超市必备
 
 ![483b816f803f5569.jpg](https://cdn.varzy.me/public/2026/10/pages/372dc9c0-364a-80f3-9b8a-e7cf3c61d44d/483b816f803f5569.jpg)
 
@@ -53,7 +52,6 @@ last_fetched_time: "2026-12-04T16:12:09.731Z"
 - 海露玻璃酸钠滴眼液
 - 3M 耳塞
 - Miniso 一次性口罩
-- 宜家保鲜袋
 
 ## 家电
 
@@ -77,7 +75,7 @@ last_fetched_time: "2026-12-04T16:12:09.731Z"
 生产力
 
 - FlClash
-- 滴答清单 - 已经是 11 年老用户了
+- 滴答清单 - 管理我所有有明确时间点的日程。已经是十多年的老用户了
 - Notion - 存放我所有的笔记，并且配合 Notion API 玩出了不少花样
 - Raycast - 最常用的功能是 Calculator, Clipboard History & Window Management
 - 1Password
@@ -96,8 +94,6 @@ CLI
 
 - zsh + ohmyzsh + zsh-autosuggestions + zsh-syntax-highlighting
 - neovim + lazyvim
-- eza
-- bat
 - glances
 - mole
 

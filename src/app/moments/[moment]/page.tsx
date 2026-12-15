@@ -80,7 +80,7 @@ export default async function PhotoPage({ params }: { params: Promise<Params> })
 
       {photo.brief && <p className="text-ink mt-4 text-sm">{photo.brief}</p>}
 
-      <div className="mt-10 justify-between gap-16 sm:flex">
+      <div className="mt-10 flex flex-col justify-between gap-8 sm:flex-row sm:gap-16">
         <div className="shrink-0">
           {basics.length > 0 && (
             <ul className="space-y-4">

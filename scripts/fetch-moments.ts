@@ -10,7 +10,6 @@ import {
   getUrlProperty,
   getFilesProperty,
   getNumberProperty,
-  getPlaceProperty,
   getLastEditedTimeProperty,
   getDateProperty,
 } from './utils';
@@ -22,7 +21,6 @@ void runNotionFetch<MomentMetadata>({
   sorts: [{ property: 'date_taken', direction: 'descending' }],
   extractMetadata(page) {
     const p = page.properties;
-    const place = getPlaceProperty(p.place);
     return {
       page_id: page.id,
       title: getTextProperty(p.title),
@@ -37,9 +35,6 @@ void runNotionFetch<MomentMetadata>({
       lens: getSelectProperty(p.lens),
       city: getSelectProperty(p.city),
       date_taken: getDateProperty(p.date_taken),
-      place_lat: place?.lat ?? null,
-      place_lon: place?.lon ?? null,
-      place_name: place?.name ?? '',
       aperture: getNumberProperty(p.aperture),
       shutter_speed: getTextProperty(p.shutter_speed),
       iso: getNumberProperty(p.iso),

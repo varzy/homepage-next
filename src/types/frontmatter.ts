@@ -63,9 +63,6 @@ export interface MomentMetadata extends SyncMetadata {
   /** 拍摄城市（Notion select，手动维护），如 "Beijing" */
   city: string;
   date_taken: string;
-  place_lat: number | null;
-  place_lon: number | null;
-  place_name: string;
   aperture: number | null;
   shutter_speed: string;
   iso: number | null;

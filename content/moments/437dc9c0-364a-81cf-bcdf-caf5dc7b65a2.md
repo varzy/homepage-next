@@ -12,9 +12,6 @@ device: "iPhone 15 Pro Max"
 lens: "iPhone 15 Pro Max front camera 2.69mm f/1.9"
 city: "Qingdao"
 date_taken: "2026-06-05T12:13:00.000+08:00"
-place_lat: 36.09057797354543
-place_lon: 120.46235224433244
-place_name: ""
 aperture: 1.9
 shutter_speed: "1/1058"
 iso: 20

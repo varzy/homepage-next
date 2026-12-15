@@ -12,9 +12,6 @@ device: "iPhone 18 Pro Max"
 lens: "iPhone 18 Pro Max back triple camera 6.93mm f/1.48"
 city: "Dubai"
 date_taken: "2026-11-04T17:07:00.000+04:00"
-place_lat: 25.073866666666667
-place_lon: 55.39895
-place_name: ""
 aperture: 1.5
 shutter_speed: "1/8130"
 iso: 64

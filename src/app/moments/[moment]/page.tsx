@@ -43,7 +43,6 @@ function basicInfos(photo: MomentMeta) {
 
 /** EXIF 及其他拍摄参数；缺失的不显示。 */
 function exifInfos(photo: MomentMeta) {
-  const { place } = photo;
   return [
     photo.date_taken && formatTaken(photo.date_taken),
     // photo.lens,
@@ -53,15 +52,6 @@ function exifInfos(photo: MomentMeta) {
       (photo.shutter_speed.endsWith('s') ? photo.shutter_speed : `${photo.shutter_speed}s`),
     photo.iso && `ISO ${photo.iso}`,
     // photo.width && photo.height && `${photo.width} × ${photo.height}`,
-    place && (
-      <a
-        href={`https://www.openstreetmap.org/?mlat=${place.lat}&mlon=${place.lon}#map=15/${place.lat}/${place.lon}`}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {place.name || `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`}
-      </a>
-    ),
   ].filter((v) => !!v);
 }
 

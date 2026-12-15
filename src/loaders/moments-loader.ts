@@ -43,7 +43,6 @@ export interface MomentMeta {
   lens: string;
   /** ISO 8601，带拍摄地的时区偏移 */
   date_taken: string;
-  place?: { lat: number; lon: number; name: string };
   aperture?: number;
   shutter_speed: string;
   iso?: number;
@@ -96,8 +95,6 @@ function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
   const page_id = data.page_id || '';
   const albumName = data.album || '';
   const albumId = toAlbumId(data.album_id || '');
-  const lat = toNumber(data.place_lat);
-  const lon = toNumber(data.place_lon);
 
   return {
     page_id,
@@ -115,10 +112,6 @@ function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
     city: toFacet(data.city),
     lens: data.lens || '',
     date_taken: data.date_taken || '',
-    place:
-      lat !== undefined && lon !== undefined
-        ? { lat, lon, name: data.place_name || '' }
-        : undefined,
     aperture: toNumber(data.aperture),
     shutter_speed: data.shutter_speed || '',
     iso: toNumber(data.iso),

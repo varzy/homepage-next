@@ -76,6 +76,7 @@ export default function ImageSet({
       onLoad={() => setLoaded(true)}
       onError={() => setError(true)}
       className={clsx(
+        'block',
         !loaded && !error && withLoading && 'g-img-loading',
         error && 'g-img-error',
         className,

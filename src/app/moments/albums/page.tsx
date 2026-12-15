@@ -14,7 +14,7 @@ export default async function AlbumsPage() {
       <PageHero title="相册" />
 
       {groups.map((group) => (
-        <section key={group.year ?? 'undated'} className="g-row mb-16 last:mb-0 sm:items-start">
+        <section key={group.year ?? 'undated'} className="g-row mb-12 last:mb-0 sm:items-start">
           <div className="g-row-lefty">
             <h2 className="g-label uppercase">{group.year ?? 'No Date'}</h2>
           </div>

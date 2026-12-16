@@ -3,8 +3,8 @@ page_id: "372dc9c0-364a-80f3-9b8a-e7cf3c61d44d"
 title: "Gear"
 slug: "gear"
 status: "Published"
-last_edited_time: "2026-12-14T00:39:00.000Z"
-last_fetched_time: "2026-12-14T01:00:50.901Z"
+last_edited_time: "2026-12-16T07:50:00.000Z"
+last_fetched_time: "2026-12-16T08:00:37.748Z"
 ---
 
 # 器用
@@ -92,7 +92,7 @@ Coding
 
 CLI
 
-- zsh + ohmyzsh + zsh-autosuggestions + zsh-syntax-highlighting
+- zsh + ohmyzsh + zsh-z + zsh-autosuggestions + zsh-syntax-highlighting
 - neovim + lazyvim
 - glances
 - mole

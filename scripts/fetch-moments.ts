@@ -10,6 +10,7 @@ import {
   getUrlProperty,
   getFilesProperty,
   getNumberProperty,
+  getCheckboxProperty,
   getLastEditedTimeProperty,
   getDateProperty,
 } from './utils';
@@ -39,6 +40,7 @@ void runNotionFetch<MomentMetadata>({
       shutter_speed: getTextProperty(p.shutter_speed),
       iso: getNumberProperty(p.iso),
       focal_length: getNumberProperty(p.focal_length),
+      favorite: getCheckboxProperty(p.favorite),
       last_edited_time: getLastEditedTimeProperty(p.last_edited_time),
       last_fetched_time: getDateProperty(p.last_fetched_time) || null,
     };

@@ -1,7 +1,7 @@
 'use client';
 
-import clsx from 'clsx';
 import { useState } from 'react';
+import ButtonGroup from '@/components/ButtonGroup';
 import type { TasteItemWithContent } from '@/loaders/taste-loader';
 import TasteCard from './TasteCard';
 
@@ -16,29 +16,16 @@ const OPTIONS = [
 ] as const;
 
 export default function TasteGallery({ groups }: { groups: TasteCategoryGroup[] }) {
-  const [tasteCardRichness, setTasteCardRichness] = useState(1);
+  const [tasteCardRichness, setTasteCardRichness] = useState<number>(1);
 
   return (
     <>
-      <div className="mt-14 flex justify-start uppercase">
-        {OPTIONS.map((opt) => {
-          const active = opt.value === tasteCardRichness;
-          return (
-            <a
-              key={opt.label}
-              type="button"
-              onClick={() => setTasteCardRichness(opt.value)}
-              aria-pressed={active}
-              className={clsx(
-                'g-label ms-5 first:ms-0 hover:text-ink',
-                active ? 'text-ink underline' : '',
-              )}
-            >
-              {opt.label}
-            </a>
-          );
-        })}
-      </div>
+      <ButtonGroup
+        className="mt-14"
+        options={OPTIONS}
+        value={tasteCardRichness}
+        onChange={setTasteCardRichness}
+      />
 
       <>
         {groups.map((group) => (

@@ -24,6 +24,7 @@ const photo = (
   lens: '',
   date_taken: date,
   shutter_speed: '',
+  favorite: false,
   ...extra,
 });
 

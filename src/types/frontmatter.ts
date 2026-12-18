@@ -67,6 +67,8 @@ export interface MomentMetadata extends SyncMetadata {
   shutter_speed: string;
   iso: number | null;
   focal_length: number | null;
+  /** 是否为最爱（Notion checkbox） */
+  favorite: boolean;
 }
 
 /**

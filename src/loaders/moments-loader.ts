@@ -47,6 +47,8 @@ export interface MomentMeta {
   shutter_speed: string;
   iso?: number;
   focal_length?: number;
+  /** 是否为最爱 */
+  favorite: boolean;
 }
 
 export interface MomentYearGroup {
@@ -116,6 +118,8 @@ function buildMomentMeta(data: MomentFrontmatterData): MomentMeta {
     shutter_speed: data.shutter_speed || '',
     iso: toNumber(data.iso),
     focal_length: toNumber(data.focal_length),
+    // 旧文件无此字段，视为 false
+    favorite: data.favorite === true,
   };
 }
 

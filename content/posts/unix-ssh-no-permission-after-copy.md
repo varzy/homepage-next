@@ -1,7 +1,6 @@
 ---
 title: "解决 Unix 系统复制 .ssh 文件夹后提示权限过于开放的问题"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux", "Terminal"]
 date: "2020-03-27"

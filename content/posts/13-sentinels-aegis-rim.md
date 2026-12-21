@@ -1,7 +1,6 @@
 ---
 title: "《十三机兵防卫圈》"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "评测"]
 date: "2026-07-11"

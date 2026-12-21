@@ -1,7 +1,6 @@
 ---
 title: "bye, hexo. hello, nobelium."
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["Notion", "个人主页"]
 date: "2021-08-21"

@@ -1,7 +1,6 @@
 ---
 title: "分享一下自己在用的 Mac 生产力软件和使用心得"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["生产力", "软件", "MacOS"]
 date: "2022-09-02"

@@ -1,7 +1,6 @@
 ---
 title: "Vue (Router) 项目在子路径部署"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Vue", "CICD"]
 date: "2020-03-27"

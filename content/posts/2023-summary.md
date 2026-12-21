@@ -1,7 +1,6 @@
 ---
 title: "二〇二三：寻获与失落"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2023-12-31"

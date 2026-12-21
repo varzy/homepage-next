@@ -1,7 +1,6 @@
 ---
 title: "咖啡店广告"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦"]
 date: "2026-10-27"

@@ -1,7 +1,6 @@
 ---
 title: "Scss Snippets"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS"]
 date: "2020-03-27"

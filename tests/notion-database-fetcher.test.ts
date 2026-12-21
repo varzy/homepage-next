@@ -42,7 +42,6 @@ vi.mock('notion-to-md', () => ({
 
 const startedAt = '2026-10-01T01:00:00.000Z';
 const previousRun = '2026-09-30T01:00:00.000Z';
-const postFilter = { property: 'type', select: { equals: 'Post' } };
 const published = { property: 'status', select: { equals: 'Published' } };
 
 const run = () =>
@@ -50,7 +49,6 @@ const run = () =>
     databaseId: 'test-source',
     collection: 'posts',
     label: 'post',
-    filters: [postFilter],
     sorts: [{ property: 'date', direction: 'descending' }],
     extractMetadata: (page) => ({
       page_id: page.id,
@@ -116,7 +114,7 @@ describe('Notion content sync', () => {
 
     expect(query).toHaveBeenNthCalledWith(1, {
       data_source_id: 'test-source',
-      filter: { and: [published, postFilter] },
+      filter: published,
       sorts: [{ property: 'date', direction: 'descending' }],
       start_cursor: undefined,
     });
@@ -147,7 +145,6 @@ describe('Notion content sync', () => {
         filter: {
           and: [
             published,
-            postFilter,
             { timestamp: 'last_edited_time', last_edited_time: { on_or_after: previousRun } },
           ],
         },

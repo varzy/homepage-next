@@ -1,7 +1,6 @@
 ---
 title: "VMware 下给 Ubuntu 18.04 设置静态 IP"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux"]
 date: "2020-03-27"

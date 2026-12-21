@@ -2,7 +2,6 @@
 page_id: "17ec8f8a-6ceb-4d14-8c25-265434c60b5c"
 title: "我的“少数派向”方法论"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["软件", "生产力"]
 date: "2019-08-18"

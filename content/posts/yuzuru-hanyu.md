@@ -1,7 +1,6 @@
 ---
 title: "羽生结弦与花滑"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "流水账"]
 date: "2021-08-23"

@@ -1,7 +1,6 @@
 ---
 title: "Laradock 踩坑日记"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Docker", "Laravel", "PHP"]
 date: "2021-03-14"

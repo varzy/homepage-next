@@ -1,7 +1,6 @@
 ---
 title: "Vmware Linux 下设置共享文件夹"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows", "Linux"]
 date: "2020-03-27"

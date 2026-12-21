@@ -1,7 +1,6 @@
 ---
 title: "微信小程序页面中获取 app.js 中的异步数据"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2021-01-29"

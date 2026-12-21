@@ -1,7 +1,6 @@
 ---
 title: "《羊蹄山之魂》通关简评"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["评测", "游戏人生"]
 date: "2026-09-06"

@@ -1,7 +1,6 @@
 ---
 title: "决定留长发的第二个月"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["流水账"]
 date: "2021-09-08"

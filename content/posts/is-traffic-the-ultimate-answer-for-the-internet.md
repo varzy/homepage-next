@@ -1,7 +1,6 @@
 ---
 title: "流量是互联网的终极答案吗"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2026-07-03"

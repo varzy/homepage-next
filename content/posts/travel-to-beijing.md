@@ -2,7 +2,6 @@
 page_id: "45504b86-d40f-4069-ba1c-7253475f51bf"
 title: "至京思"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2017-03-11"

@@ -1,7 +1,6 @@
 ---
 title: "碎片化的 I18n 翻译文件管理"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Node.js", "工程化"]
 date: "2025-09-04"

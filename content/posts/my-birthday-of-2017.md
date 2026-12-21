@@ -1,7 +1,6 @@
 ---
 title: "落雨记"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "流水账"]
 date: "2017-06-23"

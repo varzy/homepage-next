@@ -1,7 +1,6 @@
 ---
 title: "人类的本质是复读机"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "流水账"]
 date: "2022-05-13"

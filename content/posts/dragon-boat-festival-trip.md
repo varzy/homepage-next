@@ -1,7 +1,6 @@
 ---
 title: "端午假期随记"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "流水账"]
 date: "2023-06-26"

@@ -1,7 +1,6 @@
 ---
 title: "浏览器渲染原理；重绘，回流；关键路径渲染，阻塞"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["八股文", "浏览器", "JavaScript"]
 date: "2020-04-03"

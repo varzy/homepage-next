@@ -1,7 +1,6 @@
 ---
 title: "在小程序中使用 towxml 解析富文本"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2021-08-15"

@@ -1,7 +1,6 @@
 ---
 title: "不同工作目录应用不同的 .gitconfig"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2021-11-28"

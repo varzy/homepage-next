@@ -1,7 +1,6 @@
 ---
 title: "基于 WSL 的 Windows 开发环境搭建"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows", "Linux"]
 date: "2021-11-23"

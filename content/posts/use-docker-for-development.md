@@ -1,7 +1,6 @@
 ---
 title: "使用 Docker 托管一部分开发环境"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Docker"]
 date: "2021-09-12"

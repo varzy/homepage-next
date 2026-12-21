@@ -1,7 +1,6 @@
 ---
 title: "在 JS 中对 WebSocket 进行简单封装"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript"]
 date: "2021-04-13"

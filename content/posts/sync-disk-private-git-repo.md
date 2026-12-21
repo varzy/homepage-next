@@ -2,7 +2,6 @@
 page_id: "63391f27-edbe-4f17-b944-a79d5e377df1"
 title: "使用同步盘建立自己的私有 Git 仓库"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2021-03-13"

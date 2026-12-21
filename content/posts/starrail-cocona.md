@@ -1,7 +1,6 @@
 ---
 title: "想像一朵未来的玫瑰"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "随想"]
 date: "2024-02-29"

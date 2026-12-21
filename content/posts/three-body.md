@@ -1,7 +1,6 @@
 ---
 title: "三体原著小说的删减"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["书", "我记得"]
 date: "2022-12-18"

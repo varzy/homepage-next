@@ -1,7 +1,6 @@
 ---
 title: "过客"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2023-08-02"

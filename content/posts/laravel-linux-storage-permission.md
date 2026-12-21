@@ -1,7 +1,6 @@
 ---
 title: "Laravel 在 Linux 下存储目录无权限解决方案"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Laravel", "PHP", "Linux"]
 date: "2020-03-27"

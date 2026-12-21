@@ -1,7 +1,6 @@
 ---
 title: "使用 Stylelint 规范样式代码"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS", "工程化"]
 date: "2021-10-05"

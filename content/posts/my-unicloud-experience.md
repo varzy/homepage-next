@@ -2,7 +2,6 @@
 page_id: "d1968ab6-a8d0-430d-847b-a5ebf818ffdd"
 title: "从入职到被裁，谈谈我在紫光云的这 0.99726 年"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["工作", "流水账"]
 date: "2020-04-16"

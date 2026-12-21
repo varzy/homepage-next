@@ -1,7 +1,6 @@
 ---
 title: "博客图床迁移到 Cloudflare R2 全过程回顾"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["个人主页", "Notion"]
 date: "2026-08-19"

@@ -2,7 +2,6 @@
 page_id: "2b7bca57-7909-491c-b113-7231512caff7"
 title: "聊聊 Hamilton 音乐剧里的爱情故事"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["音乐", "音乐剧"]
 date: "2022-11-17"

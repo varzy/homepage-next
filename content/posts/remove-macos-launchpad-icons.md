@@ -1,7 +1,6 @@
 ---
 title: "删除 MacOS LaunchPad 中的顽固图标"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS"]
 date: "2021-04-10"

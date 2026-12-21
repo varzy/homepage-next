@@ -1,7 +1,6 @@
 ---
 title: "夕遇"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦"]
 date: "2025-08-13"

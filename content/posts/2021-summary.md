@@ -1,7 +1,6 @@
 ---
 title: "小结 2021"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2021-12-31"

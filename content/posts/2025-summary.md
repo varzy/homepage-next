@@ -2,7 +2,6 @@
 page_id: "2b0dc9c0-364a-80c6-a0b1-d8050fe942f4"
 title: "二〇二五：庸碌"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2026-02-12"

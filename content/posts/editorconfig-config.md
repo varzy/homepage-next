@@ -1,7 +1,6 @@
 ---
 title: ".editorconfig 自用配置"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["工程化"]
 date: "2020-03-27"

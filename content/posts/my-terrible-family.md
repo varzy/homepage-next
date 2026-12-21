@@ -1,7 +1,6 @@
 ---
 title: "我多想要有退路的人生"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2024-04-07"

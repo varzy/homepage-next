@@ -1,7 +1,6 @@
 ---
 title: "刷新 macos dock 栏"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS"]
 date: "2020-11-29"

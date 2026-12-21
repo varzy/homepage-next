@@ -1,7 +1,6 @@
 ---
 title: "悼念父亲"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2025-05-24"

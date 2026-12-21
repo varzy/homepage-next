@@ -1,7 +1,6 @@
 ---
 title: "CSS 中的 display；块级元素，内联元素"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS", "八股文"]
 date: "2020-04-03"

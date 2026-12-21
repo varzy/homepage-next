@@ -1,7 +1,6 @@
 ---
 title: "Ubuntu 18.04 安装搜狗输入法"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux"]
 date: "2020-03-27"

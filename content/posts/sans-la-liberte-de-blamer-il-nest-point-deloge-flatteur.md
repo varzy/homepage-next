@@ -1,7 +1,6 @@
 ---
 title: "科技圈的热寂"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2026-06-29"

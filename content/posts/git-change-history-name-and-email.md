@@ -1,7 +1,6 @@
 ---
 title: "更改 Git 提交记录中的名称和邮箱"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2020-03-27"

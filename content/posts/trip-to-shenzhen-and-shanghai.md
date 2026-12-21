@@ -1,7 +1,6 @@
 ---
 title: "深沪之行"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "我记得"]
 date: "2025-11-13"

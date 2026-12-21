@@ -1,7 +1,6 @@
 ---
 title: "离职啦"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["流水账", "工作"]
 date: "2024-05-21"

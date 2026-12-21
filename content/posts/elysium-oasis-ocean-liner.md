@@ -1,7 +1,6 @@
 ---
 title: "乐土号"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦"]
 date: "2025-09-08"

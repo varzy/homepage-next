@@ -1,7 +1,6 @@
 ---
 title: "使用 ohmyzsh 提升终端使用体验"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Terminal"]
 date: "2021-11-27"

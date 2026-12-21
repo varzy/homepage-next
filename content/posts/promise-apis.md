@@ -1,7 +1,6 @@
 ---
 title: "Promise 的一些扩展方法"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript"]
 date: "2020-03-27"

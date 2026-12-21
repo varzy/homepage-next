@@ -29,7 +29,6 @@ export interface PostMeta {
   category: string;
   categoryKey: string;
   categoryAlias: string;
-  type: string;
   status: string;
   tags: string[];
   date: string;
@@ -63,7 +62,6 @@ function buildPostMeta(data: PostFrontmatterData): PostMeta {
     category,
     categoryKey,
     categoryAlias,
-    type: data.type || '',
     status: data.status || '',
     tags: Array.isArray(data.tags) ? data.tags : [],
     date: data.date || '',

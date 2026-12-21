@@ -1,7 +1,6 @@
 ---
 title: "歪顶坨徒步"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "流水账"]
 date: "2024-03-24"

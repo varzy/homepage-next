@@ -1,7 +1,6 @@
 ---
 title: "我的键盘进化史，和可能是退烧键盘的 Niz plum 68 上手试玩"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["评测", "外设", "流水账"]
 date: "2021-10-30"

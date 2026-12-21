@@ -1,7 +1,6 @@
 ---
 title: "CSS 实现图片占位"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS"]
 date: "2020-03-27"

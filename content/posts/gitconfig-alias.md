@@ -1,7 +1,6 @@
 ---
 title: "在 .gitconfig 中配置别名"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2020-03-27"

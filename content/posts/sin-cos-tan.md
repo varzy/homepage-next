@@ -1,7 +1,6 @@
 ---
 title: "sin, cos, tan"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2024-06-05"

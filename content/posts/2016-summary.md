@@ -2,7 +2,6 @@
 page_id: "a65902e3-cfbd-4bf3-8980-bd1b2624681e"
 title: "2016 年度总结"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2016-12-31"

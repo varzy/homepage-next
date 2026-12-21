@@ -1,7 +1,6 @@
 ---
 title: "我的新版主页设计"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["个人主页"]
 date: "2025-08-09"

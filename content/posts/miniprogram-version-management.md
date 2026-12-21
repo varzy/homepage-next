@@ -1,7 +1,6 @@
 ---
 title: "如何更优雅得管理小程序版本"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序", "Node.js", "工程化", "CICD"]
 date: "2021-03-12"

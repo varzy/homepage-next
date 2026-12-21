@@ -1,7 +1,6 @@
 ---
 title: "逼仄感"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2026-02-09"

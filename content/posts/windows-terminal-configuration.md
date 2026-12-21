@@ -1,7 +1,6 @@
 ---
 title: "Windows Terminal 自用配置"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows", "Terminal"]
 date: "2020-04-07"

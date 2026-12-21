@@ -1,7 +1,6 @@
 ---
 title: "27 岁，我要重新活一遍"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2023-03-31"

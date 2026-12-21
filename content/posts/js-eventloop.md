@@ -1,7 +1,6 @@
 ---
 title: "JS 事件循环；宏任务，微任务，setTimeout"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript", "八股文"]
 date: "2020-04-07"

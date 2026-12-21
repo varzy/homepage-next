@@ -1,7 +1,6 @@
 ---
 title: "快速添加 ssh key 到指定服务器"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux", "Terminal"]
 date: "2020-03-27"

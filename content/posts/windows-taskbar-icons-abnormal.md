@@ -1,7 +1,6 @@
 ---
 title: "修复 Windows 任务栏图标异常"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows"]
 date: "2020-03-27"

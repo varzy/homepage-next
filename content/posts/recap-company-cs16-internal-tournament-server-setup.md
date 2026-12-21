@@ -1,7 +1,6 @@
 ---
 title: "回顾公司的 CS1.6 内部赛：服务器架设"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "Windows"]
 date: "2026-09-23"

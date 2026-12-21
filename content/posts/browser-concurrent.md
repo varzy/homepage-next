@@ -1,7 +1,6 @@
 ---
 title: "浏览器允许的并发请求数"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["浏览器", "八股文"]
 date: "2020-04-03"

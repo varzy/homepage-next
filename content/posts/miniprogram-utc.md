@@ -2,7 +2,6 @@
 page_id: "df57b98c-74de-4187-9f07-21c15fc68c70"
 title: "从微信小程序里的 UTC 日期说起"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序", "JavaScript"]
 date: "2021-03-15"

@@ -1,7 +1,6 @@
 ---
 title: "聊聊 Cursor 和 AI"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["软件", "随想", "AI", "生产力"]
 date: "2024-09-28"

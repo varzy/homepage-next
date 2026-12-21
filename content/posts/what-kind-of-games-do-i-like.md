@@ -1,7 +1,6 @@
 ---
 title: "我喜欢什么样的游戏"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "随想"]
 date: "2024-07-25"

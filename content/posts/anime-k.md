@@ -1,7 +1,6 @@
 ---
 title: "《K》"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["动画"]
 date: "2022-05-11"

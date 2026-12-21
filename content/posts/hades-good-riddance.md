@@ -1,7 +1,6 @@
 ---
 title: "Hades 和《Good Riddance》背后的故事"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "音乐", "精选"]
 date: "2022-01-06"

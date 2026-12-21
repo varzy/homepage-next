@@ -1,7 +1,6 @@
 ---
 title: "Nuxt2 框架开发准备"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Nuxt"]
 date: "2022-04-11"

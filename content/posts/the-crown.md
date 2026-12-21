@@ -1,7 +1,6 @@
 ---
 title: "《王冠》观影笔记"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["剧"]
 date: "2022-01-17"

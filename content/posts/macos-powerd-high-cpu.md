@@ -1,7 +1,6 @@
 ---
 title: "解决 MacOS powerd 进程 CPU 占用过高"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS"]
 date: "2022-08-03"

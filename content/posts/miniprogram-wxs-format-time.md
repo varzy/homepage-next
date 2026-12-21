@@ -1,7 +1,6 @@
 ---
 title: "微信小程序中使用 wxs 格式化时间"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2021-03-18"

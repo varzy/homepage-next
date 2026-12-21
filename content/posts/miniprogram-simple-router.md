@@ -1,7 +1,6 @@
 ---
 title: "微信小程序构建简单的路由系统"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2021-01-28"

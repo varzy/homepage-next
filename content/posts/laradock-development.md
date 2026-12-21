@@ -1,7 +1,6 @@
 ---
 title: "搭建基于 Laradock 的开发环境"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Docker", "PHP"]
 date: "2020-03-27"

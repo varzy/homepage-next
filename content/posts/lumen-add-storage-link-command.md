@@ -1,7 +1,6 @@
 ---
 title: "为 Lumen 框架添加 storage:link 命令"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["PHP", "Laravel"]
 date: "2020-03-27"

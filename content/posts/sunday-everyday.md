@@ -1,7 +1,6 @@
 ---
 title: "世界需要七休日"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "随想"]
 date: "2025-08-12"

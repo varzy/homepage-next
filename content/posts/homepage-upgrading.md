@@ -1,7 +1,6 @@
 ---
 title: "升级了个人主页架构"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Nextjs", "个人主页", "Notion"]
 date: "2025-08-06"

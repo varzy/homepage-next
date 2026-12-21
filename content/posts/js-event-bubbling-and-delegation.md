@@ -1,7 +1,6 @@
 ---
 title: "冒泡，捕获；事件绑定，事件监听，事件委托"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript", "八股文"]
 date: "2020-05-11"

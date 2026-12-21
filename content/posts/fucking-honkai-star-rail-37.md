@@ -1,7 +1,6 @@
 ---
 title: "爆笑向锐评星穹铁道 3.7"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "评测"]
 date: "2026-04-17"

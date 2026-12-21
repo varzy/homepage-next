@@ -1,7 +1,6 @@
 ---
 title: "《天使爱美丽》"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["电影", "我记得"]
 date: "2023-04-24"

@@ -1,7 +1,6 @@
 ---
 title: "Apple Watch 7 初体验"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["评测", "Apple", "数码产品", "流水账"]
 date: "2021-12-13"

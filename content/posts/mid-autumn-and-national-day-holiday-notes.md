@@ -1,7 +1,6 @@
 ---
 title: "中秋国庆小记"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "流水账"]
 date: "2026-10-09"

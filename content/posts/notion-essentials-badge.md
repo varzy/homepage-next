@@ -1,7 +1,6 @@
 ---
 title: "拿到了 Notion Essentials Badge"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["软件", "Notion"]
 date: "2022-05-30"

@@ -1,7 +1,6 @@
 ---
 title: "回忆一份「痛苦」的工作经历"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "我记得", "工作"]
 date: "2022-08-02"

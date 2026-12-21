@@ -8,7 +8,6 @@ import type { FetchResult, FetchState, SyncMode } from './types';
 import { cleanupOrphanedFiles, generateFrontmatter } from './utils';
 
 type Query = Parameters<Client['dataSources']['query']>[0];
-type PropertyFilter = Extract<NonNullable<Query['filter']>, { property: string }>;
 
 /** 将一个 Notion 数据源同步到本地 Markdown 的配置。 */
 interface NotionFetcherConfig<T extends SyncMetadata> {
@@ -18,8 +17,6 @@ interface NotionFetcherConfig<T extends SyncMetadata> {
   collection: string;
   /** 同步日志的标签，也是 `.fetch-state.json` 中的检查点键名。 */
   label: string;
-  /** 追加到 Published 状态和增量时间条件的筛选规则。 */
-  filters?: PropertyFilter[];
   /** 传给 Notion 查询的排序规则。 */
   sorts?: Query['sorts'];
 
@@ -158,21 +155,18 @@ class NotionDatabaseFetcher<T extends SyncMetadata> {
   }
 
   private async queryAllEntries(since?: Date): Promise<T[]> {
-    const published: PropertyFilter = { property: 'status', select: { equals: 'Published' } };
-    const filters = [published, ...(this.config.filters ?? [])];
+    const published: Query['filter'] = { property: 'status', select: { equals: 'Published' } };
     const filter: Query['filter'] = since
       ? {
           and: [
-            ...filters,
+            published,
             {
               timestamp: 'last_edited_time',
               last_edited_time: { on_or_after: since.toISOString() },
             },
           ],
         }
-      : filters.length === 1
-        ? published
-        : { and: filters };
+      : published;
     const entries: T[] = [];
     let startCursor: string | undefined;
 

@@ -2,7 +2,6 @@
 page_id: "5c815442-8abb-4500-8492-a6f8d4febe25"
 title: "使用 Prettier 格式化微信小程序代码"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序", "工程化"]
 date: "2021-01-22"

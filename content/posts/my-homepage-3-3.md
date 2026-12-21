@@ -1,7 +1,6 @@
 ---
 title: "主页 3.3：Swiss Style"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["个人主页"]
 date: "2026-12-07"

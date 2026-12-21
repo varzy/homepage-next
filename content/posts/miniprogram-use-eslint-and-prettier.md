@@ -1,7 +1,6 @@
 ---
 title: "在微信小程序项目中引入 ESLint 和 Prettier"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2021-03-18"

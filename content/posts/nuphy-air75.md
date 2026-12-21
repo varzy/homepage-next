@@ -2,7 +2,6 @@
 page_id: "87eda1b8-08ff-424e-bb70-43f0cfcc00a8"
 title: "NuPhy Air75 上手体验"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["外设", "评测", "数码产品", "流水账"]
 date: "2022-11-27"

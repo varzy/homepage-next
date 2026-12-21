@@ -1,7 +1,6 @@
 ---
 title: "Git Merge & Rebase"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2020-04-09"

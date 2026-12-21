@@ -1,7 +1,6 @@
 ---
 title: "Git 命令速览"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2020-03-27"

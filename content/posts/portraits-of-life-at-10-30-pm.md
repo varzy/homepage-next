@@ -1,7 +1,6 @@
 ---
 title: "晚上十点半的众生相"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["流水账"]
 date: "2026-10-18"

@@ -1,7 +1,6 @@
 ---
 title: "Laravel / Lumen 构建一个简单的 RBAC 系统"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Laravel", "PHP"]
 date: "2020-03-27"

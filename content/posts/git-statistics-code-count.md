@@ -1,7 +1,6 @@
 ---
 title: "通过 Git 一键统计代码量"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Git"]
 date: "2020-03-27"

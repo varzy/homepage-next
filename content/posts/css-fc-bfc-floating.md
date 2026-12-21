@@ -1,7 +1,6 @@
 ---
 title: "FC，BFC，浮动，清除浮动"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS", "八股文"]
 date: "2020-04-03"

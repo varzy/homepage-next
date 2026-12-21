@@ -1,7 +1,6 @@
 ---
 title: "Vue3 中使用 ECharts"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Vue"]
 date: "2022-04-14"

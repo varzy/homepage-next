@@ -1,7 +1,6 @@
 ---
 title: "iPhone 18 Pro Max 上手体验"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["评测", "Apple", "数码产品"]
 date: "2026-10-09"

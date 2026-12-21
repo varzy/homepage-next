@@ -1,7 +1,6 @@
 ---
 title: "老照片"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["我记得", "流水账", "精选"]
 date: "2024-08-13"

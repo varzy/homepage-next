@@ -1,7 +1,6 @@
 ---
 title: "Wake down"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦"]
 date: "2026-07-26"

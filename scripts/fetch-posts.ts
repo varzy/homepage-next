@@ -14,7 +14,6 @@ void runNotionFetch<PostMetadata>({
   databaseId: process.env.NOTION_POSTS_DATABASE_ID,
   collection: 'posts',
   label: 'posts',
-  filters: [{ property: 'type', select: { equals: 'Post' } }],
   sorts: [{ property: 'date', direction: 'descending' }],
   extractMetadata(page) {
     const properties = page.properties;
@@ -23,7 +22,6 @@ void runNotionFetch<PostMetadata>({
       page_id: page.id,
       title: getTextProperty(properties.title),
       category: getSelectProperty(properties.category),
-      type: getSelectProperty(properties.type),
       status: getSelectProperty(properties.status),
       tags: getMultiSelectProperty(properties.tags),
       date: getDateProperty(properties.date),

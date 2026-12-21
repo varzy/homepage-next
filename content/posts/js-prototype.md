@@ -1,7 +1,6 @@
 ---
 title: "JS 的继承和原型链；new；instanceOf"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript", "八股文"]
 date: "2020-04-21"

@@ -1,7 +1,6 @@
 ---
 title: "自定义文件上传文本域的样式"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS"]
 date: "2020-03-27"

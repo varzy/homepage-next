@@ -1,7 +1,6 @@
 ---
 title: "使用脚本在 Github Pages 部署静态页面"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CICD"]
 date: "2020-03-28"

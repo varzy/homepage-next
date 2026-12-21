@@ -1,7 +1,6 @@
 ---
 title: "Spiritfarer 零日评测"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "评测"]
 date: "2021-09-04"

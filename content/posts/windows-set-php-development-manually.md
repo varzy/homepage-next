@@ -1,7 +1,6 @@
 ---
 title: "Windows 下纯动手搭建 PHP 开发环境"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows", "PHP"]
 date: "2020-03-27"

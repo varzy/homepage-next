@@ -2,7 +2,6 @@
 page_id: "45fbf175-7b59-4884-8ed5-d071b86b7aed"
 title: "打工人如何应付 PPT"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["软件", "生产力"]
 date: "2022-05-31"

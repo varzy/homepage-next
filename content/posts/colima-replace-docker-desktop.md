@@ -1,7 +1,6 @@
 ---
 title: "使用 Colima 替代 Docker Desktop"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Docker", "MacOS"]
 date: "2022-06-09"

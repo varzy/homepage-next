@@ -1,7 +1,6 @@
 ---
 title: "前后端不分离，也要优雅得写前端！"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript", "工程化"]
 date: "2021-03-13"

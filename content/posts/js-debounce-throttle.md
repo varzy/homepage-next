@@ -1,7 +1,6 @@
 ---
 title: "节流，防抖"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript"]
 date: "2020-05-11"

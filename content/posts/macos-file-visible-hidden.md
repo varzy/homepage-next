@@ -1,7 +1,6 @@
 ---
 title: "Mac OS 设置文件显隐"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS"]
 date: "2020-03-27"

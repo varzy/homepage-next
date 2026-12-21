@@ -1,7 +1,6 @@
 ---
 title: "微信小程序中定制「加入群聊」插件的样式"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2023-07-20"

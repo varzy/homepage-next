@@ -1,7 +1,6 @@
 ---
 title: "开启 iMac 风格的独特主题色"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS"]
 date: "2022-11-25"

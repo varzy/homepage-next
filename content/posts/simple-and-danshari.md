@@ -1,7 +1,6 @@
 ---
 title: "当极简和断舍离成为一种习惯"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "极简主义"]
 date: "2021-08-24"

@@ -2,7 +2,6 @@
 page_id: "43b3ffce-7a7b-4afd-9054-4693951e5b54"
 title: "小结 2022"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2022-12-31"

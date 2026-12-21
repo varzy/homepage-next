@@ -1,7 +1,6 @@
 ---
 title: "我为什么喜欢看魔兽团本首杀"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想", "游戏人生"]
 date: "2026-09-04"

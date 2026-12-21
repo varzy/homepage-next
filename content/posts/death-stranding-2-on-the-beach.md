@@ -1,7 +1,6 @@
 ---
 title: "死亡搁浅2：好玩，且让一代跌上神坛"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["游戏人生", "评测"]
 date: "2025-08-11"

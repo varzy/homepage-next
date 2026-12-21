@@ -1,7 +1,6 @@
 ---
 title: "我的迪拜极简行李（打包篇）"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["极简主义", "小形迹"]
 date: "2026-11-02"

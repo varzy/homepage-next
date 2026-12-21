@@ -1,7 +1,6 @@
 ---
 title: "老家轶事"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "流水账", "精选"]
 date: "2025-09-02"

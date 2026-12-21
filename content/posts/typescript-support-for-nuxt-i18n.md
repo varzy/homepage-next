@@ -1,7 +1,6 @@
 ---
 title: "Nuxt I18n 支持类型推导"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Nuxt", "工程化"]
 date: "2025-09-03"

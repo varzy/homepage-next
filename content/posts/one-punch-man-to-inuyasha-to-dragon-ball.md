@@ -1,7 +1,6 @@
 ---
 title: "从一拳超人，到犬夜叉，再到龙珠"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["我记得", "漫画"]
 date: "2021-12-20"

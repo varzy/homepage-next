@@ -1,7 +1,6 @@
 ---
 title: "作用域 (执行上下文)；闭包；this"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript", "八股文"]
 date: "2020-04-10"

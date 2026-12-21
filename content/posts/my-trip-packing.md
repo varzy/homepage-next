@@ -1,7 +1,6 @@
 ---
 title: "我的差旅打包方案"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "极简主义"]
 date: "2025-09-24"

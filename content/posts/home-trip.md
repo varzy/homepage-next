@@ -1,7 +1,6 @@
 ---
 title: "周末闪现回了趟家"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹", "流水账"]
 date: "2023-09-04"

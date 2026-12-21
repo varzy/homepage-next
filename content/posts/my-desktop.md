@@ -2,7 +2,6 @@
 page_id: "45c832f0-49a6-46b8-9285-e28315fd9dbb"
 title: "我的桌面工程学"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["软件", "生产力", "外设"]
 date: "2019-12-22"

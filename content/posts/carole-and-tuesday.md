@@ -1,7 +1,6 @@
 ---
 title: "《卡罗尔与星期二》"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["动画", "音乐"]
 date: "2022-01-21"

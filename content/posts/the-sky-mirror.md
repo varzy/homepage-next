@@ -2,7 +2,6 @@
 page_id: "299dc9c0-364a-8090-b485-c666fe0e439b"
 title: "天空之镜"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦"]
 date: "2026-12-08"

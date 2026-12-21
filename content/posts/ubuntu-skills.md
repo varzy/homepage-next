@@ -1,7 +1,6 @@
 ---
 title: "Ubuntu 使用技巧及软件"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux"]
 date: "2020-03-27"

@@ -2,7 +2,6 @@
 page_id: "122dc9c0-364a-80f4-a150-ced50d592781"
 title: "二〇二四：无法长大"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["年终总结"]
 date: "2024-12-28"

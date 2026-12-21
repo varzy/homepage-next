@@ -1,7 +1,6 @@
 ---
 title: "再寻 Through The Dark"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["音乐", "精选"]
 date: "2021-09-27"

@@ -1,7 +1,6 @@
 ---
 title: "Braid"
 category: "Nebulous"
-type: "Post"
 status: "Published"
 tags: ["梦", "精选"]
 date: "2024-05-19"

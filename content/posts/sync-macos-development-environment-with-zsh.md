@@ -1,7 +1,6 @@
 ---
 title: "使用 zsh 脚本同步 MacOS 开发环境"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["生产力", "MacOS", "Terminal"]
 date: "2026-10-27"

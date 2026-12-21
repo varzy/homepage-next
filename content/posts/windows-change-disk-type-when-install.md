@@ -1,7 +1,6 @@
 ---
 title: "Windows 安装系统时进行硬盘分区格式转换"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Windows"]
 date: "2020-03-27"

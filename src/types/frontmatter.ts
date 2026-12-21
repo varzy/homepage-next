@@ -14,7 +14,6 @@ export interface SyncMetadata {
 export interface PostMetadata extends SyncMetadata {
   title: string;
   category: string;
-  type: string;
   status: string;
   tags: string[];
   date: string;

@@ -1,7 +1,6 @@
 ---
 title: "更改 Chrome 进度条样式"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["CSS", "浏览器"]
 date: "2020-06-11"

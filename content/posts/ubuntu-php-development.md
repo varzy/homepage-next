@@ -1,7 +1,6 @@
 ---
 title: "手工初始化一个基于 Ubuntu 的 PHP 开发环境"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["Linux"]
 date: "2020-03-27"

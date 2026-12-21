@@ -1,7 +1,6 @@
 ---
 title: "修改 Mac 主机名称 (终端首行)"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["MacOS", "Terminal"]
 date: "2020-03-27"

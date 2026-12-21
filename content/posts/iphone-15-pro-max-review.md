@@ -2,7 +2,6 @@
 page_id: "6c254a86-acb8-4734-acda-b366569c781c"
 title: "iPhone 15 Pro Max 极简上手体验"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["评测", "Apple", "数码产品", "流水账"]
 date: "2023-09-23"

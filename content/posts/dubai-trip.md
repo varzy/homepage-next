@@ -1,7 +1,6 @@
 ---
 title: "迪拜差旅"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["小形迹"]
 date: "2026-01-20"

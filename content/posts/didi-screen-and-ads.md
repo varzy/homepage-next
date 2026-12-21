@@ -1,7 +1,6 @@
 ---
 title: "网约车副驾后面的屏幕"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["流水账"]
 date: "2021-08-27"

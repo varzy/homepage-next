@@ -1,7 +1,6 @@
 ---
 title: "微信小程序中使用 page-container 拦截返回操作"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["微信小程序"]
 date: "2022-02-21"

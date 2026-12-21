@@ -1,7 +1,6 @@
 ---
 title: "我总是做梦"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["梦", "随想"]
 date: "2024-03-22"

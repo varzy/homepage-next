@@ -1,7 +1,6 @@
 ---
 title: "“开门后先下后上”"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["随想"]
 date: "2026-11-25"

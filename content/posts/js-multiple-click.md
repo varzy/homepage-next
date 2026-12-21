@@ -1,7 +1,6 @@
 ---
 title: "JS 多次点击后触发，可用来制作彩蛋"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["JavaScript"]
 date: "2020-09-17"

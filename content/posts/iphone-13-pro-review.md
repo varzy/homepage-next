@@ -1,7 +1,6 @@
 ---
 title: "iPhone 13 Pro 上手试玩"
 category: "Nichijou"
-type: "Post"
 status: "Published"
 tags: ["Apple", "评测", "数码产品", "流水账"]
 date: "2021-09-24"

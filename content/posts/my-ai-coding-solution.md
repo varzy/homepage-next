@@ -1,7 +1,6 @@
 ---
 title: "我当下的 AI Coding 方案"
 category: "Coding"
-type: "Post"
 status: "Published"
 tags: ["AI", "软件"]
 date: "2026-05-27"

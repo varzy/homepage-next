@@ -1,4 +1,5 @@
 ---
+page_id: "6c254a86-acb8-4734-acda-b366569c781c"
 title: "iPhone 15 Pro Max 极简上手体验"
 category: "Nichijou"
 type: "Post"
@@ -7,9 +8,8 @@ tags: ["评测", "Apple", "数码产品", "流水账"]
 date: "2023-09-23"
 slug: "iphone-15-pro-max-review"
 summary: "距离今年的攒钱目标又坚实得后退了一步呢"
-last_edited_time: "2026-08-18T17:43:00.000Z"
-last_fetched_time: "2026-08-18T18:01:04.301Z"
-page_id: "6c254a86-acb8-4734-acda-b366569c781c"
+last_edited_time: "2026-12-21T05:32:00.000Z"
+last_fetched_time: "2026-12-21T05:33:27.250Z"
 icon: "😊"
 ---
 
@@ -63,7 +63,7 @@ TypeC！！！你让我好等啊 🫠
 
 ![WuhZAP6IKGV5lk3.jpg](https://cdn.varzy.me/legacy/2024/03/16/WuhZAP6IKGV5lk3.jpg)
 
-## **灵动岛**
+## 灵动岛
 
 无感，真无感，我不是说这玩意存在感低，而是我对这个功能着实一点都不感冒。目前唯一能稍微打动我的就是播放音乐时可以长按呼出音乐播放界面了，不用像以前一样需要下拉控制中心，再长按右上角的媒体组件了。
 

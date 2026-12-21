@@ -1,4 +1,5 @@
 ---
+page_id: "5c815442-8abb-4500-8492-a6f8d4febe25"
 title: "使用 Prettier 格式化微信小程序代码"
 category: "Coding"
 type: "Post"
@@ -7,9 +8,8 @@ tags: ["微信小程序", "工程化"]
 date: "2021-01-22"
 slug: "use-prettier-to-format-miniprogram"
 summary: ""
-last_edited_time: "2026-08-18T14:55:00.000Z"
-last_fetched_time: "2026-08-18T18:03:09.077Z"
-page_id: "5c815442-8abb-4500-8492-a6f8d4febe25"
+last_edited_time: "2026-12-21T05:33:00.000Z"
+last_fetched_time: "2026-12-21T05:33:44.362Z"
 icon: "🏆"
 ---
 
@@ -26,7 +26,7 @@ icon: "🏆"
 
 接着修改 `project.config.json` 中的 `miniprogramRoot` 为 `src/`。
 
-## **安装 Prettier**
+## 安装 Prettier
 
 首先我们需要创建一个 `package.json` 文件:
 

@@ -1,4 +1,5 @@
 ---
+page_id: "2b7bca57-7909-491c-b113-7231512caff7"
 title: "聊聊 Hamilton 音乐剧里的爱情故事"
 category: "Nichijou"
 type: "Post"
@@ -7,9 +8,8 @@ tags: ["音乐", "音乐剧"]
 date: "2022-11-17"
 slug: "hamilton-musical"
 summary: "假如这篇文章能让你对这部剧，这些人，这段历史产生丝毫的兴趣，那我也算是别样的 Tell his story 了，我想，That would be enough。"
-last_edited_time: "2026-08-18T17:45:00.000Z"
-last_fetched_time: "2026-08-18T18:01:33.873Z"
-page_id: "2b7bca57-7909-491c-b113-7231512caff7"
+last_edited_time: "2026-12-21T05:32:00.000Z"
+last_fetched_time: "2026-12-21T05:33:36.232Z"
 icon: "💵"
 ---
 
@@ -89,7 +89,7 @@ Angelica 太聪明了，她知道自己和 Ham 并非不能，而是不合适，
 
 我没有考证这三人之间的关系究竟如何，不过据说原著传记中还提到 Eliza 其实很乐于与 Angelica 分享 Ham😅
 
-## [**Say No to This**](https://music.163.com/song?id=35804625&userid=45403592)
+## [Say No to This](https://music.163.com/song?id=35804625&userid=45403592)
 
 美国建国后，Ham 任职财务部长，提出了国债法案，但国会一直不予通过 ([Cabinet Battle #1](https://music.163.com/song?id=35804623&userid=45403592))。总统华盛顿要求他必须想办法说服国会，这让亚历山大压力山大，怕不是嘴角都要起好几个泡。
 
@@ -103,7 +103,7 @@ Eliza 回老家期间，Ham 开始和一个叫 [Maria Reynolds](https://en.wikip
 
 最后一句「Nobody needs to know」，指的是 Ham 和 Reynolds 两口子达成协议，要求对方保密。但纸终究是包不住火的（除了博人传
 
-## [**The Reynolds Pamphlet**](https://music.163.com/song?id=35804635&userid=45403592)
+## [The Reynolds Pamphlet](https://music.163.com/song?id=35804635&userid=45403592)
 
 后来 James Reynolds 因为不正当投资入狱，结果这货在狱中疯狂暗示 Ham 也有参与。Ham 的政敌也确实查到了他和 Reynolds 之间的款项记录，便以此质疑身为财政部长的 Ham 贪污公款。
 
@@ -141,7 +141,7 @@ Ham 请求 Eliza 的原谅，他宁愿用自己的命换 Philip 的命，他知�
 
 这首歌里，Never be satisfied 的 Ham 终于第一次说出「That would be enough」。家庭终于不再是跳板，而是成为了归宿。
 
-## [**Best of Wives and Best of Women**](https://music.163.com/song?id=35804642&userid=45403592)
+## [Best of Wives and Best of Women](https://music.163.com/song?id=35804642&userid=45403592)
 
 1800 年第四届总统选举，Thomas Jefferson (托马斯·杰斐逊) 和 Arron Burr (阿龙·伯尔) 获得了同样多的选票，而决定权落在了 Ham 手上，何等机缘巧合。虽然这是本文第一次提到 Burr，但 Burr 说是剧里的男二也不为过，他是 Ham 最初的朋友，也是最后的敌人。
 

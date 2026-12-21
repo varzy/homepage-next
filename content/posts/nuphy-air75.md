@@ -1,4 +1,5 @@
 ---
+page_id: "87eda1b8-08ff-424e-bb70-43f0cfcc00a8"
 title: "NuPhy Air75 上手体验"
 category: "Nichijou"
 type: "Post"
@@ -7,13 +8,12 @@ tags: ["外设", "评测", "数码产品", "流水账"]
 date: "2022-11-27"
 slug: "nuphy-air75"
 summary: "我可别就此掉入客制化的坑吧？"
-last_edited_time: "2026-08-18T17:44:00.000Z"
-last_fetched_time: "2026-08-18T18:01:29.132Z"
-page_id: "87eda1b8-08ff-424e-bb70-43f0cfcc00a8"
+last_edited_time: "2026-12-21T05:33:00.000Z"
+last_fetched_time: "2026-12-21T05:33:33.041Z"
 icon: "🛷"
 ---
 
-## **TL;DR**
+## TL;DR
 
 - 做工不错，颜值颇高 (直男审美)，用户体验上乘
 - 有 R！G！B！

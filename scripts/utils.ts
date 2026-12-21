@@ -113,3 +113,16 @@ export function cleanupOrphanedFiles(
     console.error('❌ Failed during orphaned files cleanup:', err);
   }
 }
+
+// ─── Rich text helpers ────────────────────────────────────────────────────────
+
+/** 去掉 rich text 的加粗，转成可回写 Notion 的请求格式；没有加粗时返回 null。 */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function unboldRichText(items: any[]): any[] | null {
+  if (!items.some((t) => t.annotations?.bold)) return null;
+  return items.map((t) => ({
+    type: t.type,
+    [t.type]: t[t.type],
+    annotations: { ...t.annotations, bold: false },
+  }));
+}

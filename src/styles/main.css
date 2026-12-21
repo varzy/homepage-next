@@ -97,7 +97,7 @@
   /* code */
   @apply prose-code:font-normal prose-code:before:content-none prose-code:after:content-none;
   /* img */
-  @apply prose-img:block prose-img:h-auto prose-img:w-full;
+  @apply prose-img:m-0 prose-img:block prose-img:h-auto prose-img:w-full;
   /* blockquote */
   @apply prose-blockquote:[&_p]:before:content-none prose-blockquote:[&_p]:after:content-none;
 }

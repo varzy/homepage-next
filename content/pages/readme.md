@@ -3,8 +3,8 @@ page_id: "263dc9c0-364a-8032-9368-cc0f8f18d4e9"
 title: "Readme"
 slug: "readme"
 status: "Published"
-last_edited_time: "2026-12-07T08:45:00.000Z"
-last_fetched_time: "2026-12-07T08:47:31.446Z"
+last_edited_time: "2026-12-21T23:55:00.000Z"
+last_fetched_time: "2026-12-22T00:00:43.947Z"
 ---
 
 ## 我
@@ -19,7 +19,7 @@ last_fetched_time: "2026-12-07T08:47:31.446Z"
 
 「贼歪」即 ZY，是我名字首字母的音译，域名的含义是 `var zy = me`。
 
-网站由 Next.js 驱动，Vercel 部署，Notion 作为 CMS，Cloudfalre R2 作为图床，并使用 giscus 作为评论系统。网站主题由本人设计。没有在大陆备案的计划。代码已开源：[varzy/homepage-next](https://github.com/varzy/homepage-next)。
+网站由 Next.js 驱动，Vercel 部署，Notion 作为 CMS，Cloudflare R2 作为图床，并使用 giscus 作为评论系统。网站主题由本人设计。没有在大陆备案的计划。代码已开源：[varzy/homepage-next](https://github.com/varzy/homepage-next)。
 
 ## 内容
 

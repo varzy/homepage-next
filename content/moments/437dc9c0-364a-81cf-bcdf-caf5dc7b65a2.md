@@ -16,7 +16,7 @@ aperture: 1.9
 shutter_speed: "1/1058"
 iso: 20
 focal_length: 23
-favorite: true
-last_edited_time: "2026-12-18T11:04:00.000Z"
-last_fetched_time: "2026-12-18T11:29:36.762Z"
+favorite: false
+last_edited_time: "2026-12-22T08:41:00.000Z"
+last_fetched_time: "2026-12-22T09:00:48.785Z"
 ---

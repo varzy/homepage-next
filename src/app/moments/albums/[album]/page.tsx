@@ -19,7 +19,7 @@ export async function generateStaticParams(): Promise<Params[]> {
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const album = await findAlbum((await params).album);
-  return { title: album?.title, icons: getEmojiFavicon('🧶') };
+  return { title: album?.title, icons: getEmojiFavicon('🖼️') };
 }
 
 export default async function MomentAlbumPage({ params }: { params: Promise<Params> }) {

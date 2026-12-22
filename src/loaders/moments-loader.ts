@@ -163,6 +163,11 @@ export async function getAllMoments(): Promise<MomentMeta[]> {
   return moments;
 }
 
+export async function getFavoriteMoments(): Promise<MomentMeta[]> {
+  const allPhotos = await getAllMoments();
+  return allPhotos.filter((p) => p.favorite);
+}
+
 /** 按相册聚合，再按年份分组：无日期相册在最前，其后年份倒序。无相册的照片忽略。 */
 export function groupAlbums(moments: MomentMeta[]): AlbumGroup[] {
   const byAlbum = Map.groupBy(

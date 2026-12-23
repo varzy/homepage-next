@@ -16,26 +16,9 @@ export default function KotobaCard({ post }: KotobaCardProps) {
   const publishedTimeLabel = formatAbsoluteDate(post.publishedDate, 'YYYY.MM.DD HH:mm');
 
   return (
-    <article className="bg-surface mb-4 p-4.5 last:mb-0" id={post.page_id.replaceAll('-', '')}>
-      <div className="text-secondary mb-3 flex flex-wrap items-baseline text-xs">
-        {publishedTimeLabel && (
-          <time className="g-label" dateTime={post.publishedDate}>
-            {publishedTimeLabel}
-          </time>
-        )}
-        {post.tags.map((tag) => (
-          <Link
-            key={tag}
-            href={`/kotoba/tags/${encodeURIComponent(tag)}`}
-            className="ms-4 hover:underline"
-          >
-            #{tag}
-          </Link>
-        ))}
-      </div>
-
+    <article className="bg-surface mb-5 p-4.5 last:mb-0" id={post.page_id.replaceAll('-', '')}>
       {post.withTitle && post.title && (
-        <h2 className="my-4">
+        <h2 className="mb-4 font-medium">
           {post.titleUrl ? (
             <Link
               href={post.titleUrl}
@@ -58,6 +41,23 @@ export default function KotobaCard({ post }: KotobaCardProps) {
       )}
 
       <KotobaImageGrid images={images} />
+
+      <div className="text-secondary mt-4 flex flex-wrap items-baseline text-xs">
+        {publishedTimeLabel && (
+          <time className="g-label" dateTime={post.publishedDate}>
+            {publishedTimeLabel}
+          </time>
+        )}
+        {post.tags.map((tag) => (
+          <Link
+            key={tag}
+            href={`/kotoba/tags/${encodeURIComponent(tag)}`}
+            className="ms-4 hover:underline"
+          >
+            #{tag}
+          </Link>
+        ))}
+      </div>
     </article>
   );
 }

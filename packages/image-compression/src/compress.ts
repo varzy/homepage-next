@@ -3,6 +3,8 @@ import { heicToJpeg, isHeic } from './heic.ts';
 
 const DEFAULT_MAX_DIMENSION = 1920;
 const DEFAULT_QUALITY = 80;
+/** 写入输出图片 EXIF Software 字段的记号，auto 模式据此避免二次有损编码。 */
+const COMPRESSED_MARK = 'zy-compressed';
 
 /** 输出格式：浏览器（Notion）与 Telegram 都能直接显示的格式。 */
 export type OutputFormat = 'jpeg' | 'png' | 'webp' | 'gif' | 'avif' | 'tiff';
@@ -154,10 +156,24 @@ async function compressWithSharp(
   const image = sharp(source);
   const metadata = await image.metadata();
 
+  if (
+    opts.output === 'auto' &&
+    inputFormat !== 'heic' &&
+    inputFormat !== 'unknown' &&
+    metadata.exif?.includes(COMPRESSED_MARK) &&
+    Math.max(metadata.width ?? Infinity, metadata.height ?? Infinity) <= opts.maxDimension
+  ) {
+    console.log(`图片已压缩过，跳过: ${label} ${buffer.length}B`);
+    return result(buffer, inputFormat);
+  }
+
   // Apply EXIF orientation (e.g. phone photos taken in portrait) so the correct
   // orientation is baked into the pixels. Otherwise sharp strips the EXIF tag on
   // re-encode while leaving the pixels un-rotated, making the image appear sideways.
   image.rotate();
+
+  // 只写记号：原图的 EXIF（含 GPS）仍会被丢弃。
+  image.withExif({ IFD0: { Software: COMPRESSED_MARK } });
 
   // Resize only if the image exceeds max dimension
   if (

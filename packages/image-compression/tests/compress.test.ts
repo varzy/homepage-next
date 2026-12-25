@@ -47,6 +47,25 @@ describe('compressImage', () => {
     expect(out.ext).toBe('jpg');
   });
 
+  it('压缩过的图片不再二次编码，且不保留原 EXIF', async () => {
+    const source = await solid(100, 80)
+      .withExif({ IFD0: { Copyright: 'secret' } })
+      .jpeg()
+      .toBuffer();
+
+    for (const output of ['auto', 'webp'] as const) {
+      const first = await compressImage(source, 'a.jpg', { output, quality: 90 });
+      expect((await sharp(first.buffer).metadata()).exif?.includes('secret')).toBe(false);
+
+      const second = await compressImage(first.buffer, 'a');
+      expect(second.buffer).toBe(first.buffer);
+      expect(second.format).toBe(first.format);
+
+      const smaller = await compressImage(first.buffer, 'a', { maxDimension: 50 });
+      expect((await sharp(smaller.buffer).metadata()).width).toBe(50);
+    }
+  });
+
   it('PNG 保持 PNG，GIF 原样返回', async () => {
     const png = await compressImage(await solid(10, 10).png().toBuffer(), 'a.png');
     expect(png).toMatchObject({ format: 'png', ext: 'png' });

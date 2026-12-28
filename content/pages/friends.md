@@ -3,8 +3,8 @@ page_id: "2efdc9c0-364a-8077-9c62-e5c2e4ef1889"
 title: "Friends"
 slug: "friends"
 status: "Published"
-last_edited_time: "2026-11-18T07:09:00.000Z"
-last_fetched_time: "2026-11-18T12:45:29.923Z"
+last_edited_time: "2026-12-28T10:14:00.000Z"
+last_fetched_time: "2026-12-28T10:15:54.479Z"
 ---
 
 # 往来
@@ -26,7 +26,7 @@ avatar: https://cdn.varzy.me/static/zyavatar.png
 
 这些是与我互换了友链的朋友们。
 
-- [和光同尘](https://ikangjia.cn/)
+- [林深时觉寒](https://ikangjia.cn/)
 - [Airing 的小屋](https://blog.ursb.me/)
 - [RESTRIVE](https://yzhthinking.top/)
 - [天仙子](https://www.tianxianzi.me/)

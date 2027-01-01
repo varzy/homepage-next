@@ -3,8 +3,8 @@ page_id: "372dc9c0-364a-80f3-9b8a-e7cf3c61d44d"
 title: "Gear"
 slug: "gear"
 status: "Published"
-last_edited_time: "2026-12-16T07:50:00.000Z"
-last_fetched_time: "2026-12-16T08:00:37.748Z"
+last_edited_time: "2027-01-01T01:25:00.000Z"
+last_fetched_time: "2027-01-01T02:00:36.090Z"
 ---
 
 # 器用
@@ -88,7 +88,7 @@ Coding
 - VSCode + Vim Extension + Claude Code Extension + Catppuccin Theme
 - Maple Mono NF CN
 - iTerm + Dracula Theme
-- CC Switch + [Zenmux.ai](https://zenmux.ai/)
+- CC Switch + [Zenmux.ai](https://zenmux.ai/) + [Ponytail](https://ponytail.dev/)
 
 CLI
 
